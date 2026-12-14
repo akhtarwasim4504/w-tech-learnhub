@@ -1,0 +1,709 @@
+[
+  {
+    "id": "variables",
+    "title": "Variables and Types",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "JavaScript variables hold values and can use let or const. Values have types such as string, number, boolean, object, null and undefined.",
+    "learningPoints": [
+      "Explain the main idea of JavaScript: Variables and Types and why it matters.",
+      "Identify the rule that applies to JavaScript: Variables and Types and describe when it is useful.",
+      "Trace the JavaScript: Variables and Types example and explain what each important part contributes.",
+      "Store a learner name and score with appropriate declarations, then print a summary.",
+      "Test a typical and an edge case for JavaScript: Variables and Types, then compare the results."
+    ],
+    "syntax": "const name = \"Wasim\";\nlet score = 0;\nscore += 10;",
+    "examples": [
+      {
+        "title": "Variables and Types — practical example",
+        "code": "const name = \"Wasim\";\nlet score = 0;\nscore += 10;"
+      }
+    ],
+    "tryCode": "const name = \"Wasim\";\nlet score = 0;\nscore += 10;",
+    "mistakes": [
+      "In the JavaScript: Variables and Types example, identify each step before adapting it.",
+      "For JavaScript: Variables and Types, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging JavaScript: Variables and Types, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use JavaScript: Variables and Types for the problem it addresses, and explain why it fits.",
+      "For JavaScript: Variables and Types, verify one typical case and one edge case.",
+      "When a test for JavaScript: Variables and Types fails, use the error to guide one focused correction.",
+      "Adapt the JavaScript: Variables and Types example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Variables and Types in JavaScript?",
+      "options": [
+        "Functions package reusable behavior. Scope determines where a variable can be accessed, and closures allow functions to remember surrounding variables.",
+        "The DOM represents a page as objects that JavaScript can query and update. Safe DOM code changes text, attributes, classes and elements without rebuilding the…",
+        "JavaScript variables hold values and can use let or const. Values have types such as string, number, boolean, object, null and undefined.",
+        "Operators perform arithmetic, comparison, logical and assignment operations. JavaScript also has implicit type coercion, which can surprise beginners."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Variables and Types: JavaScript variables hold values and can use let or const. Values have types such as string, number, boolean, object, null and undefined."
+    },
+    "explanation": "<p><strong>What this means:</strong> JavaScript variables hold values and can use let or const. Values have types such as string, number, boolean, object, null and undefined.</p><p><strong>How to study it:</strong> In this JavaScript example, identify the input, the Variables and Types rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>const name = &quot;Wasim&quot;;\nlet score = 0;\nscore += 10;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Store a learner name and score with appropriate declarations, then print a summary.</p><p><strong>Self-check:</strong> Explain how the Variables and Types example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Store a learner name and score with appropriate declarations, then print a summary.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Variables and Types</h3><p><strong>What will you learn?</strong> In this lesson, you will learn javascript variables hold values and can use let or const. values have types such as string, number, boolean, object, null and undefined.</p><p><strong>Why is this useful?</strong> This JavaScript lesson shows how Variables and Types applies and what its result means.</p><p><strong>How should you study?</strong> For Variables and Types, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Store a learner name and score with appropriate declarations, then print a summary.</p></section>"
+  },
+  {
+    "id": "operators",
+    "title": "Operators and Coercion",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "Operators perform arithmetic, comparison, logical and assignment operations. JavaScript also has implicit type coercion, which can surprise beginners.",
+    "learningPoints": [
+      "Explain the main idea of JavaScript: Operators and Coercion and why it matters.",
+      "Identify the rule that applies to JavaScript: Operators and Coercion and describe when it is useful.",
+      "Trace the JavaScript: Operators and Coercion example and explain what each important part contributes.",
+      "Compare a number with a numeric string and explain the difference between strict and loose equality.",
+      "Test a typical and an edge case for JavaScript: Operators and Coercion, then compare the results."
+    ],
+    "syntax": "const age = Number(input);\nif (age === 18) console.log(\"Exactly 18\");",
+    "examples": [
+      {
+        "title": "Operators and Coercion — practical example",
+        "code": "const age = Number(input);\nif (age === 18) console.log(\"Exactly 18\");"
+      }
+    ],
+    "tryCode": "const age = Number(input);\nif (age === 18) console.log(\"Exactly 18\");",
+    "mistakes": [
+      "In the JavaScript: Operators and Coercion example, identify each step before adapting it.",
+      "For JavaScript: Operators and Coercion, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging JavaScript: Operators and Coercion, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use JavaScript: Operators and Coercion for the problem it addresses, and explain why it fits.",
+      "For JavaScript: Operators and Coercion, verify one typical case and one edge case.",
+      "When a test for JavaScript: Operators and Coercion fails, use the error to guide one focused correction.",
+      "Adapt the JavaScript: Operators and Coercion example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Operators and Coercion in JavaScript?",
+      "options": [
+        "Reliable JavaScript uses unit, integration and end-to-end tests plus browser debugging tools.",
+        "Operators perform arithmetic, comparison, logical and assignment operations. JavaScript also has implicit type coercion, which can surprise beginners.",
+        "Arrays store ordered collections while objects store named properties. Modern JavaScript provides map, filter, reduce, destructuring and spread for working…",
+        "Promises represent future results. async/await makes asynchronous flows easier to read while still requiring error handling."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Operators and Coercion: Operators perform arithmetic, comparison, logical and assignment operations. JavaScript also has implicit type coercion, which can surprise beginners."
+    },
+    "explanation": "<p><strong>What this means:</strong> Operators perform arithmetic, comparison, logical and assignment operations. JavaScript also has implicit type coercion, which can surprise beginners.</p><p><strong>How to study it:</strong> In this JavaScript example, identify the input, the Operators and Coercion rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>const age = Number(input);\nif (age === 18) console.log(&quot;Exactly 18&quot;);</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Compare a number with a numeric string and explain the difference between strict and loose equality.</p><p><strong>Self-check:</strong> Explain how the Operators and Coercion example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Compare a number with a numeric string and explain the difference between strict and loose equality.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Operators and Coercion</h3><p><strong>What will you learn?</strong> In this lesson, you will learn operators perform arithmetic, comparison, logical and assignment operations. javascript also has implicit type coercion, which can surprise beginners.</p><p><strong>Why is this useful?</strong> This JavaScript lesson shows how Operators and Coercion applies and what its result means.</p><p><strong>How should you study?</strong> For Operators and Coercion, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Compare a number with a numeric string and explain the difference between strict and loose equality.</p></section>"
+  },
+  {
+    "id": "conditions",
+    "title": "Conditions and Control Flow",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "if, else, switch and conditional expressions choose which code runs based on values.",
+    "learningPoints": [
+      "Explain the main idea of JavaScript: Conditions and Control Flow and why it matters.",
+      "Identify the rule that applies to JavaScript: Conditions and Control Flow and describe when it is useful.",
+      "Trace the JavaScript: Conditions and Control Flow example and explain what each important part contributes.",
+      "Display a pass/fail message and test scores just below, at, and above the passing mark.",
+      "Test a typical and an edge case for JavaScript: Conditions and Control Flow, then compare the results."
+    ],
+    "syntax": "if (user?.isAdmin) {\n  showAdminPanel();\n} else {\n  showHome();\n}",
+    "examples": [
+      {
+        "title": "Conditions and Control Flow — practical example",
+        "code": "if (user?.isAdmin) {\n  showAdminPanel();\n} else {\n  showHome();\n}"
+      }
+    ],
+    "tryCode": "if (user?.isAdmin) {\n  showAdminPanel();\n} else {\n  showHome();\n}",
+    "mistakes": [
+      "In the JavaScript: Conditions and Control Flow example, identify each step before adapting it.",
+      "For JavaScript: Conditions and Control Flow, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging JavaScript: Conditions and Control Flow, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use JavaScript: Conditions and Control Flow for the problem it addresses, and explain why it fits.",
+      "For JavaScript: Conditions and Control Flow, verify one typical case and one edge case.",
+      "When a test for JavaScript: Conditions and Control Flow fails, use the error to guide one focused correction.",
+      "Adapt the JavaScript: Conditions and Control Flow example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Conditions and Control Flow in JavaScript?",
+      "options": [
+        "if, else, switch and conditional expressions choose which code runs based on values.",
+        "Forms collect user input and should validate it before processing. Client-side validation improves UX but does not replace server-side validation.",
+        "Performance involves network cost, JavaScript execution, rendering and memory. Measure first, then optimize the real bottleneck.",
+        "Operators perform arithmetic, comparison, logical and assignment operations. JavaScript also has implicit type coercion, which can surprise beginners."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Conditions and Control Flow: if, else, switch and conditional expressions choose which code runs based on values."
+    },
+    "explanation": "<p><strong>What this means:</strong> if, else, switch and conditional expressions choose which code runs based on values.</p><p><strong>How to study it:</strong> In this JavaScript example, identify the input, the Conditions and Control Flow rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>if (user?.isAdmin) {\n  showAdminPanel();\n} else {\n  showHome();\n}</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Display a pass/fail message and test scores just below, at, and above the passing mark.</p><p><strong>Self-check:</strong> Explain how the Conditions and Control Flow example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Display a pass/fail message and test scores just below, at, and above the passing mark.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Conditions and Control Flow</h3><p><strong>What will you learn?</strong> In this lesson, you will learn if, else, switch and conditional expressions choose which code runs based on values.</p><p><strong>Why is this useful?</strong> This JavaScript lesson shows how Conditions and Control Flow applies and what its result means.</p><p><strong>How should you study?</strong> For Conditions and Control Flow, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Display a pass/fail message and test scores just below, at, and above the passing mark.</p></section>"
+  },
+  {
+    "id": "functions",
+    "title": "Functions and Scope",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "Functions package reusable behavior. Scope determines where a variable can be accessed, and closures allow functions to remember surrounding variables.",
+    "learningPoints": [
+      "Explain the main idea of JavaScript: Functions and Scope and why it matters.",
+      "Identify the rule that applies to JavaScript: Functions and Scope and describe when it is useful.",
+      "Trace the JavaScript: Functions and Scope example and explain what each important part contributes.",
+      "Write a function that formats a user name and test an empty string as input.",
+      "Test a typical and an edge case for JavaScript: Functions and Scope, then compare the results."
+    ],
+    "syntax": "function add(a, b) { return a + b; }\nconst result = add(4, 6);",
+    "examples": [
+      {
+        "title": "Functions and Scope — practical example",
+        "code": "function add(a, b) { return a + b; }\nconst result = add(4, 6);"
+      }
+    ],
+    "tryCode": "function add(a, b) { return a + b; }\nconst result = add(4, 6);",
+    "mistakes": [
+      "In the JavaScript: Functions and Scope example, identify each step before adapting it.",
+      "For JavaScript: Functions and Scope, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging JavaScript: Functions and Scope, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use JavaScript: Functions and Scope for the problem it addresses, and explain why it fits.",
+      "For JavaScript: Functions and Scope, verify one typical case and one edge case.",
+      "When a test for JavaScript: Functions and Scope fails, use the error to guide one focused correction.",
+      "Adapt the JavaScript: Functions and Scope example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Functions and Scope in JavaScript?",
+      "options": [
+        "localStorage persists strings in the browser, while sessionStorage lasts for a tab session. Neither should store sensitive secrets.",
+        "JavaScript variables hold values and can use let or const. Values have types such as string, number, boolean, object, null and undefined.",
+        "ES modules split code into files with explicit imports and exports. Build tools can bundle, transform and optimize modern applications.",
+        "Functions package reusable behavior. Scope determines where a variable can be accessed, and closures allow functions to remember surrounding variables."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Functions and Scope: Functions package reusable behavior. Scope determines where a variable can be accessed, and closures allow functions to remember surrounding variables."
+    },
+    "explanation": "<p><strong>What this means:</strong> Functions package reusable behavior. Scope determines where a variable can be accessed, and closures allow functions to remember surrounding variables.</p><p><strong>How to study it:</strong> In this JavaScript example, identify the input, the Functions and Scope rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>function add(a, b) { return a + b; }\nconst result = add(4, 6);</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Write a function that formats a user name and test an empty string as input.</p><p><strong>Self-check:</strong> Explain how the Functions and Scope example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Write a function that formats a user name and test an empty string as input.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Functions and Scope</h3><p><strong>What will you learn?</strong> In this lesson, you will learn functions package reusable behavior. scope determines where a variable can be accessed, and closures allow functions to remember surrounding variables.</p><p><strong>Why is this useful?</strong> This JavaScript lesson shows how Functions and Scope applies and what its result means.</p><p><strong>How should you study?</strong> For Functions and Scope, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Write a function that formats a user name and test an empty string as input.</p></section>"
+  },
+  {
+    "id": "arrays-objects",
+    "title": "Arrays and Objects",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Arrays store ordered collections while objects store named properties. Modern JavaScript provides map, filter, reduce, destructuring and spread for working with data.",
+    "learningPoints": [
+      "Explain the main idea of JavaScript: Arrays and Objects and why it matters.",
+      "Identify the rule that applies to JavaScript: Arrays and Objects and describe when it is useful.",
+      "Trace the JavaScript: Arrays and Objects example and explain what each important part contributes.",
+      "Store three products in an array of objects and display each product name.",
+      "Test a typical and an edge case for JavaScript: Arrays and Objects, then compare the results."
+    ],
+    "syntax": "const users = [{name:\"A\"},{name:\"B\"}];\nconst names = users.map(user => user.name);",
+    "examples": [
+      {
+        "title": "Arrays and Objects — practical example",
+        "code": "const users = [{name:\"A\"},{name:\"B\"}];\nconst names = users.map(user => user.name);"
+      }
+    ],
+    "tryCode": "const users = [{name:\"A\"},{name:\"B\"}];\nconst names = users.map(user => user.name);",
+    "mistakes": [
+      "In the JavaScript: Arrays and Objects example, identify each step before adapting it.",
+      "For JavaScript: Arrays and Objects, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging JavaScript: Arrays and Objects, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use JavaScript: Arrays and Objects for the problem it addresses, and explain why it fits.",
+      "For JavaScript: Arrays and Objects, verify one typical case and one edge case.",
+      "When a test for JavaScript: Arrays and Objects fails, use the error to guide one focused correction.",
+      "Adapt the JavaScript: Arrays and Objects example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Arrays and Objects in JavaScript?",
+      "options": [
+        "Events let code respond to clicks, keyboard input, form submission and other browser actions. Event delegation can handle many dynamic children efficiently.",
+        "This approach changes styling only; it does not change the program's data or logic.",
+        "Arrays store ordered collections while objects store named properties. Modern JavaScript provides map, filter, reduce, destructuring and spread for working with data.",
+        "Performance involves network cost, JavaScript execution, rendering and memory. Measure first, then optimize the real bottleneck."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Arrays and Objects: Arrays store ordered collections while objects store named properties. Modern JavaScript provides map, filter, reduce, destructuring and spread for working with data."
+    },
+    "explanation": "<p><strong>What this means:</strong> Arrays store ordered collections while objects store named properties. Modern JavaScript provides map, filter, reduce, destructuring and spread for working with data.</p><p><strong>How to study it:</strong> In this JavaScript example, identify the input, the Arrays and Objects rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>const users = [{name:&quot;A&quot;},{name:&quot;B&quot;}];\nconst names = users.map(user =&gt; user.name);</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Store three products in an array of objects and display each product name.</p><p><strong>Self-check:</strong> Explain how the Arrays and Objects example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Store three products in an array of objects and display each product name.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Arrays and Objects</h3><p><strong>What will you learn?</strong> In this lesson, you will learn arrays store ordered collections while objects store named properties. modern javascript provides map, filter, reduce, destructuring and spread for working with data.</p><p><strong>Why is this useful?</strong> This JavaScript lesson shows how Arrays and Objects applies and what its result means.</p><p><strong>How should you study?</strong> For Arrays and Objects, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Store three products in an array of objects and display each product name.</p></section>"
+  },
+  {
+    "id": "dom",
+    "title": "DOM Selection and Updates",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "The DOM represents a page as objects that JavaScript can query and update. Safe DOM code changes text, attributes, classes and elements without rebuilding the page.",
+    "learningPoints": [
+      "Explain the main idea of JavaScript: DOM Selection and Updates and why it matters.",
+      "Identify the rule that applies to JavaScript: DOM Selection and Updates and describe when it is useful.",
+      "Trace the JavaScript: DOM Selection and Updates example and explain what each important part contributes.",
+      "Select a heading and change its text after checking that the element exists.",
+      "Test a typical and an edge case for JavaScript: DOM Selection and Updates, then compare the results."
+    ],
+    "syntax": "const title = document.querySelector(\"h1\");\ntitle.textContent = \"Welcome\";",
+    "examples": [
+      {
+        "title": "DOM Selection and Updates — practical example",
+        "code": "const title = document.querySelector(\"h1\");\ntitle.textContent = \"Welcome\";"
+      }
+    ],
+    "tryCode": "const title = document.querySelector(\"h1\");\ntitle.textContent = \"Welcome\";",
+    "mistakes": [
+      "In the JavaScript: DOM Selection and Updates example, identify each step before adapting it.",
+      "For JavaScript: DOM Selection and Updates, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging JavaScript: DOM Selection and Updates, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use JavaScript: DOM Selection and Updates for the problem it addresses, and explain why it fits.",
+      "For JavaScript: DOM Selection and Updates, verify one typical case and one edge case.",
+      "When a test for JavaScript: DOM Selection and Updates fails, use the error to guide one focused correction.",
+      "Adapt the JavaScript: DOM Selection and Updates example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of DOM Selection and Updates in JavaScript?",
+      "options": [
+        "Events let code respond to clicks, keyboard input, form submission and other browser actions. Event delegation can handle many dynamic children efficiently.",
+        "The DOM represents a page as objects that JavaScript can query and update. Safe DOM code changes text, attributes, classes and elements without rebuilding the page.",
+        "This approach changes styling only; it does not change the program's data or logic.",
+        "Classes provide a readable syntax over JavaScript prototypes. Inheritance is possible, but composition is often easier to maintain."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of DOM Selection and Updates: The DOM represents a page as objects that JavaScript can query and update. Safe DOM code changes text, attributes, classes and elements without rebuilding the page."
+    },
+    "explanation": "<p><strong>What this means:</strong> The DOM represents a page as objects that JavaScript can query and update. Safe DOM code changes text, attributes, classes and elements without rebuilding the page.</p><p><strong>How to study it:</strong> In this JavaScript example, identify the input, the DOM Selection and Updates rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>const title = document.querySelector(&quot;h1&quot;);\ntitle.textContent = &quot;Welcome&quot;;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Select a heading and change its text after checking that the element exists.</p><p><strong>Self-check:</strong> Explain how the DOM Selection and Updates example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Select a heading and change its text after checking that the element exists.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to DOM Selection and Updates</h3><p><strong>What will you learn?</strong> In this lesson, you will learn the dom represents a page as objects that javascript can query and update. safe dom code changes text, attributes, classes and elements without rebuilding the page.</p><p><strong>Why is this useful?</strong> This JavaScript lesson shows how DOM Selection and Updates applies and what its result means.</p><p><strong>How should you study?</strong> For DOM Selection and Updates, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Select a heading and change its text after checking that the element exists.</p></section>"
+  },
+  {
+    "id": "events",
+    "title": "Events",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Events let code respond to clicks, keyboard input, form submission and other browser actions. Event delegation can handle many dynamic children efficiently.",
+    "learningPoints": [
+      "Explain the main idea of JavaScript: Events and why it matters.",
+      "Identify the rule that applies to JavaScript: Events and describe when it is useful.",
+      "Trace the JavaScript: Events example and explain what each important part contributes.",
+      "Attach a click handler to a button and update a visible counter.",
+      "Test a typical and an edge case for JavaScript: Events, then compare the results."
+    ],
+    "syntax": "document.addEventListener(\"click\", event => {\n  if (event.target.matches(\".delete\")) removeItem(event.target);\n});",
+    "examples": [
+      {
+        "title": "Events — practical example",
+        "code": "document.addEventListener(\"click\", event => {\n  if (event.target.matches(\".delete\")) removeItem(event.target);\n});"
+      }
+    ],
+    "tryCode": "document.addEventListener(\"click\", event => {\n  if (event.target.matches(\".delete\")) removeItem(event.target);\n});",
+    "mistakes": [
+      "In the JavaScript: Events example, identify each step before adapting it.",
+      "For JavaScript: Events, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging JavaScript: Events, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use JavaScript: Events for the problem it addresses, and explain why it fits.",
+      "For JavaScript: Events, verify one typical case and one edge case.",
+      "When a test for JavaScript: Events fails, use the error to guide one focused correction.",
+      "Adapt the JavaScript: Events example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Events in JavaScript?",
+      "options": [
+        "Events let code respond to clicks, keyboard input, form submission and other browser actions. Event delegation can handle many dynamic children efficiently.",
+        "Operators perform arithmetic, comparison, logical and assignment operations. JavaScript also has implicit type coercion, which can surprise beginners.",
+        "This approach changes styling only; it does not change the program's data or logic.",
+        "Performance involves network cost, JavaScript execution, rendering and memory. Measure first, then optimize the real bottleneck."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Events: Events let code respond to clicks, keyboard input, form submission and other browser actions. Event delegation can handle many dynamic children efficiently."
+    },
+    "explanation": "<p><strong>What this means:</strong> Events let code respond to clicks, keyboard input, form submission and other browser actions. Event delegation can handle many dynamic children efficiently.</p><p><strong>How to study it:</strong> In this JavaScript example, identify the input, the Events rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>document.addEventListener(&quot;click&quot;, event =&gt; {\n  if (event.target.matches(&quot;.delete&quot;)) removeItem(event.target);\n});</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Attach a click handler to a button and update a visible counter.</p><p><strong>Self-check:</strong> Explain how the Events example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Attach a click handler to a button and update a visible counter.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Events</h3><p><strong>What will you learn?</strong> In this lesson, you will learn events let code respond to clicks, keyboard input, form submission and other browser actions. event delegation can handle many dynamic children efficiently.</p><p><strong>Why is this useful?</strong> This JavaScript lesson shows how Events applies and what its result means.</p><p><strong>How should you study?</strong> For Events, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Attach a click handler to a button and update a visible counter.</p></section>"
+  },
+  {
+    "id": "forms",
+    "title": "Forms and Validation",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Forms collect user input and should validate it before processing. Client-side validation improves UX but does not replace server-side validation.",
+    "learningPoints": [
+      "Explain the main idea of JavaScript: Forms and Validation and why it matters.",
+      "Identify the rule that applies to JavaScript: Forms and Validation and describe when it is useful.",
+      "Trace the JavaScript: Forms and Validation example and explain what each important part contributes.",
+      "Validate a required name field and show a useful message without losing the user input.",
+      "Test a typical and an edge case for JavaScript: Forms and Validation, then compare the results."
+    ],
+    "syntax": "const form = document.querySelector(\"form\");\nif (!form.checkValidity()) form.reportValidity();",
+    "examples": [
+      {
+        "title": "Forms and Validation — practical example",
+        "code": "const form = document.querySelector(\"form\");\nif (!form.checkValidity()) form.reportValidity();"
+      }
+    ],
+    "tryCode": "const form = document.querySelector(\"form\");\nif (!form.checkValidity()) form.reportValidity();",
+    "mistakes": [
+      "In the JavaScript: Forms and Validation example, identify each step before adapting it.",
+      "For JavaScript: Forms and Validation, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging JavaScript: Forms and Validation, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use JavaScript: Forms and Validation for the problem it addresses, and explain why it fits.",
+      "For JavaScript: Forms and Validation, verify one typical case and one edge case.",
+      "When a test for JavaScript: Forms and Validation fails, use the error to guide one focused correction.",
+      "Adapt the JavaScript: Forms and Validation example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Forms and Validation in JavaScript?",
+      "options": [
+        "Arrays store ordered collections while objects store named properties. Modern JavaScript provides map, filter, reduce, destructuring and spread for working…",
+        "Functions package reusable behavior. Scope determines where a variable can be accessed, and closures allow functions to remember surrounding variables.",
+        "if, else, switch and conditional expressions choose which code runs based on values.",
+        "Forms collect user input and should validate it before processing. Client-side validation improves UX but does not replace server-side validation."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Forms and Validation: Forms collect user input and should validate it before processing. Client-side validation improves UX but does not replace server-side validation."
+    },
+    "explanation": "<p><strong>What this means:</strong> Forms collect user input and should validate it before processing. Client-side validation improves UX but does not replace server-side validation.</p><p><strong>How to study it:</strong> In this JavaScript example, identify the input, the Forms and Validation rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>const form = document.querySelector(&quot;form&quot;);\nif (!form.checkValidity()) form.reportValidity();</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Validate a required name field and show a useful message without losing the user input.</p><p><strong>Self-check:</strong> Explain how the Forms and Validation example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Validate a required name field and show a useful message without losing the user input.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Forms and Validation</h3><p><strong>What will you learn?</strong> In this lesson, you will learn forms collect user input and should validate it before processing. client-side validation improves ux but does not replace server-side validation.</p><p><strong>Why is this useful?</strong> This JavaScript lesson shows how Forms and Validation applies and what its result means.</p><p><strong>How should you study?</strong> For Forms and Validation, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Validate a required name field and show a useful message without losing the user input.</p></section>"
+  },
+  {
+    "id": "async",
+    "title": "Promises and Async/Await",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Promises represent future results. async/await makes asynchronous flows easier to read while still requiring error handling.",
+    "learningPoints": [
+      "Explain the main idea of JavaScript: Promises and Async/Await and why it matters.",
+      "Identify the rule that applies to JavaScript: Promises and Async/Await and describe when it is useful.",
+      "Trace the JavaScript: Promises and Async/Await example and explain what each important part contributes.",
+      "Use async/await with a try/catch block to handle a successful request and a failed request.",
+      "Test a typical and an edge case for JavaScript: Promises and Async/Await, then compare the results."
+    ],
+    "syntax": "async function loadUsers() {\n  const res = await fetch(\"/api/users\");\n  if (!res.ok) throw new Error(\"Request failed\");\n  return res.json();\n}",
+    "examples": [
+      {
+        "title": "Promises and Async/Await — practical example",
+        "code": "async function loadUsers() {\n  const res = await fetch(\"/api/users\");\n  if (!res.ok) throw new Error(\"Request failed\");\n  return res.json();\n}"
+      }
+    ],
+    "tryCode": "async function loadUsers() {\n  const res = await fetch(\"/api/users\");\n  if (!res.ok) throw new Error(\"Request failed\");\n  return res.json();\n}",
+    "mistakes": [
+      "In the JavaScript: Promises and Async/Await example, identify each step before adapting it.",
+      "For JavaScript: Promises and Async/Await, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging JavaScript: Promises and Async/Await, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use JavaScript: Promises and Async/Await for the problem it addresses, and explain why it fits.",
+      "For JavaScript: Promises and Async/Await, verify one typical case and one edge case.",
+      "When a test for JavaScript: Promises and Async/Await fails, use the error to guide one focused correction.",
+      "Adapt the JavaScript: Promises and Async/Await example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Promises and Async/Await in JavaScript?",
+      "options": [
+        "ES modules split code into files with explicit imports and exports. Build tools can bundle, transform and optimize modern applications.",
+        "localStorage persists strings in the browser, while sessionStorage lasts for a tab session. Neither should store sensitive secrets.",
+        "Promises represent future results. async/await makes asynchronous flows easier to read while still requiring error handling.",
+        "Forms collect user input and should validate it before processing. Client-side validation improves UX but does not replace server-side validation."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Promises and Async/Await: Promises represent future results. async/await makes asynchronous flows easier to read while still requiring error handling."
+    },
+    "explanation": "<p><strong>What this means:</strong> Promises represent future results. async/await makes asynchronous flows easier to read while still requiring error handling.</p><p><strong>How to study it:</strong> In this JavaScript example, identify the input, the Promises and Async/Await rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>async function loadUsers() {\n  const res = await fetch(&quot;/api/users&quot;);\n  if (!res.ok) throw new Error(&quot;Request failed&quot;);\n  return res.json();\n}</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Use async/await with a try/catch block to handle a successful request and a failed request.</p><p><strong>Self-check:</strong> Explain how the Promises and Async/Await example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Use async/await with a try/catch block to handle a successful request and a failed request.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Promises and Async/Await</h3><p><strong>What will you learn?</strong> In this lesson, you will learn promises represent future results. async/await makes asynchronous flows easier to read while still requiring error handling.</p><p><strong>Why is this useful?</strong> This JavaScript lesson shows how Promises and Async/Await applies and what its result means.</p><p><strong>How should you study?</strong> For Promises and Async/Await, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Use async/await with a try/catch block to handle a successful request and a failed request.</p></section>"
+  },
+  {
+    "id": "modules",
+    "title": "Modules and Tooling",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "ES modules split code into files with explicit imports and exports. Build tools can bundle, transform and optimize modern applications.",
+    "learningPoints": [
+      "Explain the main idea of JavaScript: Modules and Tooling and why it matters.",
+      "Identify the rule that applies to JavaScript: Modules and Tooling and describe when it is useful.",
+      "Trace the JavaScript: Modules and Tooling example and explain what each important part contributes.",
+      "Move a helper function into an exported module and import it where it is needed.",
+      "Test a typical and an edge case for JavaScript: Modules and Tooling, then compare the results."
+    ],
+    "syntax": "// math.js\nexport const add = (a,b) => a+b;\n// app.js\nimport { add } from \"./math.js\";",
+    "examples": [
+      {
+        "title": "Modules and Tooling — practical example",
+        "code": "// math.js\nexport const add = (a,b) => a+b;\n// app.js\nimport { add } from \"./math.js\";"
+      }
+    ],
+    "tryCode": "const moduleSource = \"export const add = (a, b) => a + b;\";\nconst moduleUrl = URL.createObjectURL(new Blob([moduleSource], { type: \"text/javascript\" }));\ntry {\n  const { add } = await import(moduleUrl);\n  console.log(\"2 + 3 =\", add(2, 3));\n} finally {\n  URL.revokeObjectURL(moduleUrl);\n}",
+    "mistakes": [
+      "In the JavaScript: Modules and Tooling example, identify each step before adapting it.",
+      "For JavaScript: Modules and Tooling, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging JavaScript: Modules and Tooling, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use JavaScript: Modules and Tooling for the problem it addresses, and explain why it fits.",
+      "For JavaScript: Modules and Tooling, verify one typical case and one edge case.",
+      "When a test for JavaScript: Modules and Tooling fails, use the error to guide one focused correction.",
+      "Adapt the JavaScript: Modules and Tooling example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Modules and Tooling in JavaScript?",
+      "options": [
+        "This code does not execute. It only organizes content in the document.",
+        "ES modules split code into files with explicit imports and exports. Build tools can bundle, transform and optimize modern applications.",
+        "Classes provide a readable syntax over JavaScript prototypes. Inheritance is possible, but composition is often easier to maintain.",
+        "Browser code must defend against unsafe HTML, insecure storage, weak validation and untrusted data."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Modules and Tooling: ES modules split code into files with explicit imports and exports. Build tools can bundle, transform and optimize modern applications."
+    },
+    "explanation": "<p><strong>What this means:</strong> ES modules split code into files with explicit imports and exports. Build tools can bundle, transform and optimize modern applications.</p><p><strong>How to study it:</strong> In this JavaScript example, identify the input, the Modules and Tooling rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>// math.js\nexport const add = (a,b) =&gt; a+b;\n// app.js\nimport { add } from &quot;./math.js&quot;;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Move a helper function into an exported module and import it where it is needed.</p><p><strong>Self-check:</strong> Explain how the Modules and Tooling example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Move a helper function into an exported module and import it where it is needed.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Modules and Tooling</h3><p><strong>What will you learn?</strong> In this lesson, you will learn es modules split code into files with explicit imports and exports. build tools can bundle, transform and optimize modern applications.</p><p><strong>Why is this useful?</strong> This JavaScript lesson shows how Modules and Tooling applies and what its result means.</p><p><strong>How should you study?</strong> For Modules and Tooling, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Move a helper function into an exported module and import it where it is needed.</p></section>",
+    "runMode": "javascript-module"
+  },
+  {
+    "id": "storage",
+    "title": "Browser Storage",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "localStorage persists strings in the browser, while sessionStorage lasts for a tab session. Neither should store sensitive secrets.",
+    "learningPoints": [
+      "Explain the main idea of JavaScript: Browser Storage and why it matters.",
+      "Identify the rule that applies to JavaScript: Browser Storage and describe when it is useful.",
+      "Trace the JavaScript: Browser Storage example and explain what each important part contributes.",
+      "Save a small preference in localStorage and read it back after refreshing the page.",
+      "Test a typical and an edge case for JavaScript: Browser Storage, then compare the results."
+    ],
+    "syntax": "localStorage.setItem(\"theme\", \"dark\");\nconst theme = localStorage.getItem(\"theme\");",
+    "examples": [
+      {
+        "title": "Browser Storage — practical example",
+        "code": "localStorage.setItem(\"theme\", \"dark\");\nconst theme = localStorage.getItem(\"theme\");"
+      }
+    ],
+    "tryCode": "localStorage.setItem(\"theme\", \"dark\");\nconst theme = localStorage.getItem(\"theme\");",
+    "mistakes": [
+      "In the JavaScript: Browser Storage example, identify each step before adapting it.",
+      "For JavaScript: Browser Storage, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging JavaScript: Browser Storage, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use JavaScript: Browser Storage for the problem it addresses, and explain why it fits.",
+      "For JavaScript: Browser Storage, verify one typical case and one edge case.",
+      "When a test for JavaScript: Browser Storage fails, use the error to guide one focused correction.",
+      "Adapt the JavaScript: Browser Storage example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Browser Storage in JavaScript?",
+      "options": [
+        "localStorage persists strings in the browser, while sessionStorage lasts for a tab session. Neither should store sensitive secrets.",
+        "Browser code must defend against unsafe HTML, insecure storage, weak validation and untrusted data.",
+        "Operators perform arithmetic, comparison, logical and assignment operations. JavaScript also has implicit type coercion, which can surprise beginners.",
+        "Events let code respond to clicks, keyboard input, form submission and other browser actions. Event delegation can handle many dynamic children efficiently."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Browser Storage: localStorage persists strings in the browser, while sessionStorage lasts for a tab session. Neither should store sensitive secrets."
+    },
+    "explanation": "<p><strong>What this means:</strong> localStorage persists strings in the browser, while sessionStorage lasts for a tab session. Neither should store sensitive secrets.</p><p><strong>How to study it:</strong> In this JavaScript example, identify the input, the Browser Storage rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>localStorage.setItem(&quot;theme&quot;, &quot;dark&quot;);\nconst theme = localStorage.getItem(&quot;theme&quot;);</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Save a small preference in localStorage and read it back after refreshing the page.</p><p><strong>Self-check:</strong> Explain how the Browser Storage example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Save a small preference in localStorage and read it back after refreshing the page.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Browser Storage</h3><p><strong>What will you learn?</strong> In this lesson, you will learn localstorage persists strings in the browser, while sessionstorage lasts for a tab session. neither should store sensitive secrets.</p><p><strong>Why is this useful?</strong> This JavaScript lesson shows how Browser Storage applies and what its result means.</p><p><strong>How should you study?</strong> For Browser Storage, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Save a small preference in localStorage and read it back after refreshing the page.</p></section>"
+  },
+  {
+    "id": "classes",
+    "title": "Classes and Prototypes",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Classes provide a readable syntax over JavaScript prototypes. Inheritance is possible, but composition is often easier to maintain.",
+    "learningPoints": [
+      "Explain the main idea of JavaScript: Classes and Prototypes and why it matters.",
+      "Identify the rule that applies to JavaScript: Classes and Prototypes and describe when it is useful.",
+      "Trace the JavaScript: Classes and Prototypes example and explain what each important part contributes.",
+      "Create a class with a constructor and method, then instantiate two separate objects.",
+      "Test a typical and an edge case for JavaScript: Classes and Prototypes, then compare the results."
+    ],
+    "syntax": "class User {\n  constructor(name) { this.name = name; }\n  greet() { return `Hi ${this.name}`; }\n}",
+    "examples": [
+      {
+        "title": "Classes and Prototypes — practical example",
+        "code": "class User {\n  constructor(name) { this.name = name; }\n  greet() { return `Hi ${this.name}`; }\n}"
+      }
+    ],
+    "tryCode": "class User {\n  constructor(name) { this.name = name; }\n  greet() { return `Hi ${this.name}`; }\n}",
+    "mistakes": [
+      "In the JavaScript: Classes and Prototypes example, identify each step before adapting it.",
+      "For JavaScript: Classes and Prototypes, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging JavaScript: Classes and Prototypes, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use JavaScript: Classes and Prototypes for the problem it addresses, and explain why it fits.",
+      "For JavaScript: Classes and Prototypes, verify one typical case and one edge case.",
+      "When a test for JavaScript: Classes and Prototypes fails, use the error to guide one focused correction.",
+      "Adapt the JavaScript: Classes and Prototypes example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Classes and Prototypes in JavaScript?",
+      "options": [
+        "This code does not execute. It only organizes content in the document.",
+        "Events let code respond to clicks, keyboard input, form submission and other browser actions. Event delegation can handle many dynamic children efficiently.",
+        "Browser code must defend against unsafe HTML, insecure storage, weak validation and untrusted data.",
+        "Classes provide a readable syntax over JavaScript prototypes. Inheritance is possible, but composition is often easier to maintain."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Classes and Prototypes: Classes provide a readable syntax over JavaScript prototypes. Inheritance is possible, but composition is often easier to maintain."
+    },
+    "explanation": "<p><strong>What this means:</strong> Classes provide a readable syntax over JavaScript prototypes. Inheritance is possible, but composition is often easier to maintain.</p><p><strong>How to study it:</strong> In this JavaScript example, identify the input, the Classes and Prototypes rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>class User {\n  constructor(name) { this.name = name; }\n  greet() { return `Hi ${this.name}`; }\n}</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create a class with a constructor and method, then instantiate two separate objects.</p><p><strong>Self-check:</strong> Explain how the Classes and Prototypes example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Create a class with a constructor and method, then instantiate two separate objects.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Classes and Prototypes</h3><p><strong>What will you learn?</strong> In this lesson, you will learn classes provide a readable syntax over javascript prototypes. inheritance is possible, but composition is often easier to maintain.</p><p><strong>Why is this useful?</strong> This JavaScript lesson shows how Classes and Prototypes applies and what its result means.</p><p><strong>How should you study?</strong> For Classes and Prototypes, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Create a class with a constructor and method, then instantiate two separate objects.</p></section>"
+  },
+  {
+    "id": "testing",
+    "title": "Testing and Debugging",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Reliable JavaScript uses unit, integration and end-to-end tests plus browser debugging tools.",
+    "learningPoints": [
+      "Explain the main idea of JavaScript: Testing and Debugging and why it matters.",
+      "Identify the rule that applies to JavaScript: Testing and Debugging and describe when it is useful.",
+      "Trace the JavaScript: Testing and Debugging example and explain what each important part contributes.",
+      "Test a utility function with a normal value, an empty value, and an unexpected value.",
+      "Test a typical and an edge case for JavaScript: Testing and Debugging, then compare the results."
+    ],
+    "syntax": "function clamp(n, min, max) { return Math.min(max, Math.max(min, n)); }\nconsole.assert(clamp(12,0,10) === 10);",
+    "examples": [
+      {
+        "title": "Testing and Debugging — practical example",
+        "code": "function clamp(n, min, max) { return Math.min(max, Math.max(min, n)); }\nconsole.assert(clamp(12,0,10) === 10);"
+      }
+    ],
+    "tryCode": "function clamp(n, min, max) { return Math.min(max, Math.max(min, n)); }\nconsole.assert(clamp(12,0,10) === 10);",
+    "mistakes": [
+      "In the JavaScript: Testing and Debugging example, identify each step before adapting it.",
+      "For JavaScript: Testing and Debugging, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging JavaScript: Testing and Debugging, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use JavaScript: Testing and Debugging for the problem it addresses, and explain why it fits.",
+      "For JavaScript: Testing and Debugging, verify one typical case and one edge case.",
+      "When a test for JavaScript: Testing and Debugging fails, use the error to guide one focused correction.",
+      "Adapt the JavaScript: Testing and Debugging example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Testing and Debugging in JavaScript?",
+      "options": [
+        "Classes provide a readable syntax over JavaScript prototypes. Inheritance is possible, but composition is often easier to maintain.",
+        "Functions package reusable behavior. Scope determines where a variable can be accessed, and closures allow functions to remember surrounding variables.",
+        "Reliable JavaScript uses unit, integration and end-to-end tests plus browser debugging tools.",
+        "if, else, switch and conditional expressions choose which code runs based on values."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Testing and Debugging: Reliable JavaScript uses unit, integration and end-to-end tests plus browser debugging tools."
+    },
+    "explanation": "<p><strong>What this means:</strong> Reliable JavaScript uses unit, integration and end-to-end tests plus browser debugging tools.</p><p><strong>How to study it:</strong> In this JavaScript example, identify the input, the Testing and Debugging rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>function clamp(n, min, max) { return Math.min(max, Math.max(min, n)); }\nconsole.assert(clamp(12,0,10) === 10);</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Test a utility function with a normal value, an empty value, and an unexpected value.</p><p><strong>Self-check:</strong> Explain how the Testing and Debugging example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Test a utility function with a normal value, an empty value, and an unexpected value.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Testing and Debugging</h3><p><strong>What will you learn?</strong> In this lesson, you will learn reliable javascript uses unit, integration and end-to-end tests plus browser debugging tools.</p><p><strong>Why is this useful?</strong> This JavaScript lesson shows how Testing and Debugging applies and what its result means.</p><p><strong>How should you study?</strong> For Testing and Debugging, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Test a utility function with a normal value, an empty value, and an unexpected value.</p></section>"
+  },
+  {
+    "id": "performance",
+    "title": "Performance Optimization",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Performance involves network cost, JavaScript execution, rendering and memory. Measure first, then optimize the real bottleneck.",
+    "learningPoints": [
+      "Explain the main idea of JavaScript: Performance Optimization and why it matters.",
+      "Identify the rule that applies to JavaScript: Performance Optimization and describe when it is useful.",
+      "Trace the JavaScript: Performance Optimization example and explain what each important part contributes.",
+      "Measure a repeated DOM update and reduce unnecessary work inside the loop.",
+      "Test a typical and an edge case for JavaScript: Performance Optimization, then compare the results."
+    ],
+    "syntax": "const module = await import(\"./heavy-feature.js\");\nmodule.start();",
+    "examples": [
+      {
+        "title": "Performance Optimization — practical example",
+        "code": "const module = await import(\"./heavy-feature.js\");\nmodule.start();"
+      }
+    ],
+    "tryCode": "const values = Array.from({ length: 10000 }, (_, index) => index);\nconst started = performance.now();\nconst evenDoubled = values.filter(value => value % 2 === 0).map(value => value * 2);\nconst elapsed = performance.now() - started;\nconsole.log(`Processed ${evenDoubled.length} values in ${elapsed.toFixed(2)} ms.`);",
+    "mistakes": [
+      "In the JavaScript: Performance Optimization example, identify each step before adapting it.",
+      "For JavaScript: Performance Optimization, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging JavaScript: Performance Optimization, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use JavaScript: Performance Optimization for the problem it addresses, and explain why it fits.",
+      "For JavaScript: Performance Optimization, verify one typical case and one edge case.",
+      "When a test for JavaScript: Performance Optimization fails, use the error to guide one focused correction.",
+      "Adapt the JavaScript: Performance Optimization example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Performance Optimization in JavaScript?",
+      "options": [
+        "localStorage persists strings in the browser, while sessionStorage lasts for a tab session. Neither should store sensitive secrets.",
+        "Performance involves network cost, JavaScript execution, rendering and memory. Measure first, then optimize the real bottleneck.",
+        "The DOM represents a page as objects that JavaScript can query and update. Safe DOM code changes text, attributes, classes and elements without rebuilding the…",
+        "This code does not execute. It only organizes content in the document."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Performance Optimization: Performance involves network cost, JavaScript execution, rendering and memory. Measure first, then optimize the real bottleneck."
+    },
+    "explanation": "<p><strong>What this means:</strong> Performance involves network cost, JavaScript execution, rendering and memory. Measure first, then optimize the real bottleneck.</p><p><strong>How to study it:</strong> In this JavaScript example, identify the input, the Performance Optimization rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>const module = await import(&quot;./heavy-feature.js&quot;);\nmodule.start();</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Measure a repeated DOM update and reduce unnecessary work inside the loop.</p><p><strong>Self-check:</strong> Explain how the Performance Optimization example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Measure a repeated DOM update and reduce unnecessary work inside the loop.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Performance Optimization</h3><p><strong>What will you learn?</strong> In this lesson, you will learn performance involves network cost, javascript execution, rendering and memory. measure first, then optimize the real bottleneck.</p><p><strong>Why is this useful?</strong> This JavaScript lesson shows how Performance Optimization applies and what its result means.</p><p><strong>How should you study?</strong> For Performance Optimization, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Measure a repeated DOM update and reduce unnecessary work inside the loop.</p></section>",
+    "runMode": "javascript-module"
+  },
+  {
+    "id": "security",
+    "title": "Web Security Basics",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Browser code must defend against unsafe HTML, insecure storage, weak validation and untrusted data.",
+    "learningPoints": [
+      "Explain the main idea of JavaScript: Web Security Basics and why it matters.",
+      "Identify the rule that applies to JavaScript: Web Security Basics and describe when it is useful.",
+      "Trace the JavaScript: Web Security Basics example and explain what each important part contributes.",
+      "Render untrusted text using textContent and compare it with unsafe HTML insertion.",
+      "Test a typical and an edge case for JavaScript: Web Security Basics, then compare the results."
+    ],
+    "syntax": "const safe = document.createTextNode(userInput);\ncontainer.replaceChildren(safe);",
+    "examples": [
+      {
+        "title": "Web Security Basics — practical example",
+        "code": "const safe = document.createTextNode(userInput);\ncontainer.replaceChildren(safe);"
+      }
+    ],
+    "tryCode": "const safe = document.createTextNode(userInput);\ncontainer.replaceChildren(safe);",
+    "mistakes": [
+      "In the JavaScript: Web Security Basics example, identify each step before adapting it.",
+      "For JavaScript: Web Security Basics, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging JavaScript: Web Security Basics, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use JavaScript: Web Security Basics for the problem it addresses, and explain why it fits.",
+      "For JavaScript: Web Security Basics, verify one typical case and one edge case.",
+      "When a test for JavaScript: Web Security Basics fails, use the error to guide one focused correction.",
+      "Adapt the JavaScript: Web Security Basics example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Web Security Basics in JavaScript?",
+      "options": [
+        "Browser code must defend against unsafe HTML, insecure storage, weak validation and untrusted data.",
+        "Promises represent future results. async/await makes asynchronous flows easier to read while still requiring error handling.",
+        "Arrays store ordered collections while objects store named properties. Modern JavaScript provides map, filter, reduce, destructuring and spread for working…",
+        "JavaScript variables hold values and can use let or const. Values have types such as string, number, boolean, object, null and undefined."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Web Security Basics: Browser code must defend against unsafe HTML, insecure storage, weak validation and untrusted data."
+    },
+    "explanation": "<p><strong>What this means:</strong> Browser code must defend against unsafe HTML, insecure storage, weak validation and untrusted data.</p><p><strong>How to study it:</strong> In this JavaScript example, identify the input, the Web Security Basics rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>const safe = document.createTextNode(userInput);\ncontainer.replaceChildren(safe);</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Render untrusted text using textContent and compare it with unsafe HTML insertion.</p><p><strong>Self-check:</strong> Explain how the Web Security Basics example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Render untrusted text using textContent and compare it with unsafe HTML insertion.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Web Security Basics</h3><p><strong>What will you learn?</strong> In this lesson, you will learn browser code must defend against unsafe html, insecure storage, weak validation and untrusted data.</p><p><strong>Why is this useful?</strong> This JavaScript lesson shows how Web Security Basics applies and what its result means.</p><p><strong>How should you study?</strong> For Web Security Basics, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Render untrusted text using textContent and compare it with unsafe HTML insertion.</p></section>"
+  }
+]

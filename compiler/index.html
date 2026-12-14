@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="../themes/theme.js"></script>
+  <title>Online Compiler | WTech Wasim</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../themes/theme.css">
+  <link rel="stylesheet" href="compiler.css">
+</head>
+<body class="compiler-page">
+  <header class="header">
+    <a href="../index.html#home" class="logo" aria-label="W.Tech LearnHub home"><img src="../assets/wtech-wasim-3d-logo.png" alt="W.Tech LearnHub logo"></a>
+    <nav class="navbar" id="navbar">
+      <a href="../index.html#home">Home</a>
+      <a href="../courses.html">Courses</a>
+      <a href="../index.html#projects">Projects</a>
+      <a href="../login.html">Student Dashboard</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu">☰</button>
+    <a class="header-login-btn" href="../login.html">Login <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main class="compiler-shell">
+    <div class="compiler-heading">
+      <div>
+        <span class="eyebrow" style="color:#00e5b0;font-weight:800;letter-spacing:2px">LEARN • WRITE • RUN</span>
+        <h1>Online <span style="color:#00e5b0">Compiler</span></h1>
+        <p>Select any course and practise code in its editor.</p>
+      </div>
+      <select class="compiler-select" id="compilerLanguage" aria-label="Select course language">
+        <option value="html">HTML</option>
+        <option value="css">CSS</option>
+        <option value="javascript">JavaScript</option>
+        <option value="python">Python</option>
+        <option value="java">Java</option>
+        <option value="php">PHP</option>
+        <option value="c">C</option>
+        <option value="cpp">C++</option>
+        <option value="csharp">C#</option>
+        <option value="django">Django / Python</option>
+        <option value="backend">Backend Development</option>
+        <option value="advanced-web">Advanced Web</option>
+        <option value="excel">Excel</option>
+      </select>
+    </div>
+
+    <div class="compiler-workspace">
+      <section class="compiler-editor" aria-label="Code editor">
+        <div class="compiler-toolbar">
+          <strong>Code Editor</strong>
+          <div class="compiler-actions">
+            <button id="runCompilerCode" type="button">▶ Run</button>
+            <button id="copyCompilerCode" type="button">📋 Copy</button>
+            <button id="resetCompilerCode" type="button">↻ Reset</button>
+          </div>
+        </div>
+        <div class="compiler-editor-syntax">
+          <textarea id="compilerCode" spellcheck="false" aria-label="Code"></textarea>
+        </div>
+      </section>
+      <section class="compiler-output" aria-label="Code output">
+        <div class="compiler-output-header">
+          <strong>Output <span id="compilerStatus" class="compiler-status">Ready</span></strong>
+        </div>
+        <iframe id="compilerFrame" title="Compiler output"></iframe>
+      </section>
+    </div>
+  </main>
+
+  <script src="compiler.js"></script>
+</body>
+</html>

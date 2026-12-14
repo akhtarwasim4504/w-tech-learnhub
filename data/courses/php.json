@@ -1,0 +1,660 @@
+[
+  {
+    "id": "basics",
+    "title": "PHP Basics",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "PHP runs on the server and generates dynamic responses. A PHP request can read input, run business logic and render HTML or return JSON.",
+    "learningPoints": [
+      "Explain the main idea of PHP: PHP Basics and why it matters.",
+      "Identify the rule that applies to PHP: PHP Basics and describe when it is useful.",
+      "Trace the PHP: PHP Basics example and explain what each important part contributes.",
+      "Build a small PHP example for PHP Basics. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for PHP: PHP Basics, then compare the results."
+    ],
+    "syntax": "<?php\ndeclare(strict_types=1);\necho \"Hello, Wasim\";",
+    "examples": [
+      {
+        "title": "PHP Basics — practical example",
+        "code": "<?php\ndeclare(strict_types=1);\necho \"Hello, Wasim\";"
+      }
+    ],
+    "tryCode": "<?php\ndeclare(strict_types=1);\necho \"Hello, Wasim\";",
+    "mistakes": [
+      "In the PHP: PHP Basics example, identify each step before adapting it.",
+      "For PHP: PHP Basics, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging PHP: PHP Basics, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use PHP: PHP Basics for the problem it addresses, and explain why it fits.",
+      "For PHP: PHP Basics, verify one typical case and one edge case.",
+      "When a test for PHP: PHP Basics fails, use the error to guide one focused correction.",
+      "Adapt the PHP: PHP Basics example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of PHP Basics in PHP?",
+      "options": [
+        "Forms send user input through GET or POST. Server-side validation is mandatory because client-side checks can be bypassed.",
+        "PHP runs on the server and generates dynamic responses. A PHP request can read input, run business logic and render HTML or return JSON.",
+        "PHP variables begin with $ and can hold strings, integers, floats, booleans, arrays, objects and null.",
+        "Functions encapsulate reusable behavior and can declare parameter and return types."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of PHP Basics: PHP runs on the server and generates dynamic responses. A PHP request can read input, run business logic and render HTML or return JSON."
+    },
+    "explanation": "<p><strong>What this means:</strong> PHP runs on the server and generates dynamic responses. A PHP request can read input, run business logic and render HTML or return JSON.</p><p><strong>How to study it:</strong> In this PHP example, identify the input, the PHP Basics rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>&lt;?php\ndeclare(strict_types=1);\necho &quot;Hello, Wasim&quot;;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small PHP example for PHP Basics. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the PHP Basics example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small PHP example for PHP Basics. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to PHP Basics</h3><p><strong>What will you learn?</strong> In this lesson, you will learn php runs on the server and generates dynamic responses. a php request can read input, run business logic and render html or return json.</p><p><strong>Why is this useful?</strong> This PHP lesson shows how PHP Basics applies and what its result means.</p><p><strong>How should you study?</strong> For PHP Basics, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small PHP example for PHP Basics. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "types",
+    "title": "Variables and Data Types",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "PHP variables begin with $ and can hold strings, integers, floats, booleans, arrays, objects and null.",
+    "learningPoints": [
+      "Explain the main idea of PHP: Variables and Data Types and why it matters.",
+      "Identify the rule that applies to PHP: Variables and Data Types and describe when it is useful.",
+      "Trace the PHP: Variables and Data Types example and explain what each important part contributes.",
+      "Build a small PHP example for Variables and Data Types. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for PHP: Variables and Data Types, then compare the results."
+    ],
+    "syntax": "$name = \"Wasim\";\n$age = 20;\n$isStudent = true;",
+    "examples": [
+      {
+        "title": "Variables and Data Types — practical example",
+        "code": "$name = \"Wasim\";\n$age = 20;\n$isStudent = true;"
+      }
+    ],
+    "tryCode": "$name = \"Wasim\";\n$age = 20;\n$isStudent = true;",
+    "mistakes": [
+      "In the PHP: Variables and Data Types example, identify each step before adapting it.",
+      "For PHP: Variables and Data Types, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging PHP: Variables and Data Types, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use PHP: Variables and Data Types for the problem it addresses, and explain why it fits.",
+      "For PHP: Variables and Data Types, verify one typical case and one edge case.",
+      "When a test for PHP: Variables and Data Types fails, use the error to guide one focused correction.",
+      "Adapt the PHP: Variables and Data Types example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Variables and Data Types in PHP?",
+      "options": [
+        "PHP variables begin with $ and can hold strings, integers, floats, booleans, arrays, objects and null.",
+        "PHP arrays act as ordered maps and can represent lists or key-value data.",
+        "Sessions can maintain authenticated state between requests. Passwords should be hashed, never stored as plain text.",
+        "Common risks include SQL injection, XSS, CSRF, insecure file uploads and weak authorization."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Variables and Data Types: PHP variables begin with $ and can hold strings, integers, floats, booleans, arrays, objects and null."
+    },
+    "explanation": "<p><strong>What this means:</strong> PHP variables begin with $ and can hold strings, integers, floats, booleans, arrays, objects and null.</p><p><strong>How to study it:</strong> In this PHP example, identify the input, the Variables and Data Types rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>$name = &quot;Wasim&quot;;\n$age = 20;\n$isStudent = true;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small PHP example for Variables and Data Types. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Variables and Data Types example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small PHP example for Variables and Data Types. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Variables and Data Types</h3><p><strong>What will you learn?</strong> In this lesson, you will learn php variables begin with $ and can hold strings, integers, floats, booleans, arrays, objects and null.</p><p><strong>Why is this useful?</strong> This PHP lesson shows how Variables and Data Types applies and what its result means.</p><p><strong>How should you study?</strong> For Variables and Data Types, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small PHP example for Variables and Data Types. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "control",
+    "title": "Conditions and Loops",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "if, match and loops control execution. match is useful for clear value-to-result mappings.",
+    "learningPoints": [
+      "Explain the main idea of PHP: Conditions and Loops and why it matters.",
+      "Identify the rule that applies to PHP: Conditions and Loops and describe when it is useful.",
+      "Trace the PHP: Conditions and Loops example and explain what each important part contributes.",
+      "Build a small PHP example for Conditions and Loops. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for PHP: Conditions and Loops, then compare the results."
+    ],
+    "syntax": "if ($age >= 18) {\n    echo \"Adult\";\n}\n",
+    "examples": [
+      {
+        "title": "Conditions and Loops — practical example",
+        "code": "if ($age >= 18) {\n    echo \"Adult\";\n}\n"
+      }
+    ],
+    "tryCode": "if ($age >= 18) {\n    echo \"Adult\";\n}\n",
+    "mistakes": [
+      "In the PHP: Conditions and Loops example, identify each step before adapting it.",
+      "For PHP: Conditions and Loops, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging PHP: Conditions and Loops, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use PHP: Conditions and Loops for the problem it addresses, and explain why it fits.",
+      "For PHP: Conditions and Loops, verify one typical case and one edge case.",
+      "When a test for PHP: Conditions and Loops fails, use the error to guide one focused correction.",
+      "Adapt the PHP: Conditions and Loops example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Conditions and Loops in PHP?",
+      "options": [
+        "PDO provides a consistent interface for database access and supports prepared statements.",
+        "Production PHP needs environment configuration, logging, caching, migrations and repeatable deployment.",
+        "Functions encapsulate reusable behavior and can declare parameter and return types.",
+        "if, match and loops control execution. match is useful for clear value-to-result mappings."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Conditions and Loops: if, match and loops control execution. match is useful for clear value-to-result mappings."
+    },
+    "explanation": "<p><strong>What this means:</strong> if, match and loops control execution. match is useful for clear value-to-result mappings.</p><p><strong>How to study it:</strong> In this PHP example, identify the input, the Conditions and Loops rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>if ($age &gt;= 18) {\n    echo &quot;Adult&quot;;\n}</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small PHP example for Conditions and Loops. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Conditions and Loops example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small PHP example for Conditions and Loops. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Conditions and Loops</h3><p><strong>What will you learn?</strong> In this lesson, you will learn if, match and loops control execution. match is useful for clear value-to-result mappings.</p><p><strong>Why is this useful?</strong> This PHP lesson shows how Conditions and Loops applies and what its result means.</p><p><strong>How should you study?</strong> For Conditions and Loops, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small PHP example for Conditions and Loops. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "functions",
+    "title": "Functions",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Functions encapsulate reusable behavior and can declare parameter and return types.",
+    "learningPoints": [
+      "Explain the main idea of PHP: Functions and why it matters.",
+      "Identify the rule that applies to PHP: Functions and describe when it is useful.",
+      "Trace the PHP: Functions example and explain what each important part contributes.",
+      "Build a small PHP example for Functions. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for PHP: Functions, then compare the results."
+    ],
+    "syntax": "function add(int $a, int $b): int {\n    return $a + $b;\n}",
+    "examples": [
+      {
+        "title": "Functions — practical example",
+        "code": "function add(int $a, int $b): int {\n    return $a + $b;\n}"
+      }
+    ],
+    "tryCode": "function add(int $a, int $b): int {\n    return $a + $b;\n}",
+    "mistakes": [
+      "In the PHP: Functions example, identify each step before adapting it.",
+      "For PHP: Functions, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging PHP: Functions, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use PHP: Functions for the problem it addresses, and explain why it fits.",
+      "For PHP: Functions, verify one typical case and one edge case.",
+      "When a test for PHP: Functions fails, use the error to guide one focused correction.",
+      "Adapt the PHP: Functions example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Functions in PHP?",
+      "options": [
+        "PHP variables begin with $ and can hold strings, integers, floats, booleans, arrays, objects and null.",
+        "PHP runs on the server and generates dynamic responses. A PHP request can read input, run business logic and render HTML or return JSON.",
+        "Functions encapsulate reusable behavior and can declare parameter and return types.",
+        "Namespaces prevent class-name collisions, while Composer autoloading loads classes without manual require chains."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Functions: Functions encapsulate reusable behavior and can declare parameter and return types."
+    },
+    "explanation": "<p><strong>What this means:</strong> Functions encapsulate reusable behavior and can declare parameter and return types.</p><p><strong>How to study it:</strong> In this PHP example, identify the input, the Functions rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>function add(int $a, int $b): int {\n    return $a + $b;\n}</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small PHP example for Functions. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Functions example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small PHP example for Functions. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Functions</h3><p><strong>What will you learn?</strong> In this lesson, you will learn functions encapsulate reusable behavior and can declare parameter and return types.</p><p><strong>Why is this useful?</strong> This PHP lesson shows how Functions applies and what its result means.</p><p><strong>How should you study?</strong> For Functions, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small PHP example for Functions. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "arrays",
+    "title": "Arrays and Iteration",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "PHP arrays act as ordered maps and can represent lists or key-value data.",
+    "learningPoints": [
+      "Explain the main idea of PHP: Arrays and Iteration and why it matters.",
+      "Identify the rule that applies to PHP: Arrays and Iteration and describe when it is useful.",
+      "Trace the PHP: Arrays and Iteration example and explain what each important part contributes.",
+      "Build a small PHP example for Arrays and Iteration. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for PHP: Arrays and Iteration, then compare the results."
+    ],
+    "syntax": "$skills = [\"HTML\", \"PHP\"];\n$upper = array_map(\"strtoupper\", $skills);",
+    "examples": [
+      {
+        "title": "Arrays and Iteration — practical example",
+        "code": "$skills = [\"HTML\", \"PHP\"];\n$upper = array_map(\"strtoupper\", $skills);"
+      }
+    ],
+    "tryCode": "$skills = [\"HTML\", \"PHP\"];\n$upper = array_map(\"strtoupper\", $skills);",
+    "mistakes": [
+      "In the PHP: Arrays and Iteration example, identify each step before adapting it.",
+      "For PHP: Arrays and Iteration, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging PHP: Arrays and Iteration, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use PHP: Arrays and Iteration for the problem it addresses, and explain why it fits.",
+      "For PHP: Arrays and Iteration, verify one typical case and one edge case.",
+      "When a test for PHP: Arrays and Iteration fails, use the error to guide one focused correction.",
+      "Adapt the PHP: Arrays and Iteration example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Arrays and Iteration in PHP?",
+      "options": [
+        "PHP runs on the server and generates dynamic responses. A PHP request can read input, run business logic and render HTML or return JSON.",
+        "PHP arrays act as ordered maps and can represent lists or key-value data.",
+        "Production PHP needs environment configuration, logging, caching, migrations and repeatable deployment.",
+        "PDO provides a consistent interface for database access and supports prepared statements."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Arrays and Iteration: PHP arrays act as ordered maps and can represent lists or key-value data."
+    },
+    "explanation": "<p><strong>What this means:</strong> PHP arrays act as ordered maps and can represent lists or key-value data.</p><p><strong>How to study it:</strong> In this PHP example, identify the input, the Arrays and Iteration rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>$skills = [&quot;HTML&quot;, &quot;PHP&quot;];\n$upper = array_map(&quot;strtoupper&quot;, $skills);</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small PHP example for Arrays and Iteration. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Arrays and Iteration example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small PHP example for Arrays and Iteration. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Arrays and Iteration</h3><p><strong>What will you learn?</strong> In this lesson, you will learn php arrays act as ordered maps and can represent lists or key-value data.</p><p><strong>Why is this useful?</strong> This PHP lesson shows how Arrays and Iteration applies and what its result means.</p><p><strong>How should you study?</strong> For Arrays and Iteration, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small PHP example for Arrays and Iteration. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "forms",
+    "title": "Forms and Input",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Forms send user input through GET or POST. Server-side validation is mandatory because client-side checks can be bypassed.",
+    "learningPoints": [
+      "Explain the main idea of PHP: Forms and Input and why it matters.",
+      "Identify the rule that applies to PHP: Forms and Input and describe when it is useful.",
+      "Trace the PHP: Forms and Input example and explain what each important part contributes.",
+      "Build a small PHP example for Forms and Input. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for PHP: Forms and Input, then compare the results."
+    ],
+    "syntax": "$email = filter_input(INPUT_POST, \"email\", FILTER_VALIDATE_EMAIL);",
+    "examples": [
+      {
+        "title": "Forms and Input — practical example",
+        "code": "$email = filter_input(INPUT_POST, \"email\", FILTER_VALIDATE_EMAIL);"
+      }
+    ],
+    "tryCode": "$email = filter_input(INPUT_POST, \"email\", FILTER_VALIDATE_EMAIL);",
+    "mistakes": [
+      "In the PHP: Forms and Input example, identify each step before adapting it.",
+      "For PHP: Forms and Input, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging PHP: Forms and Input, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use PHP: Forms and Input for the problem it addresses, and explain why it fits.",
+      "For PHP: Forms and Input, verify one typical case and one edge case.",
+      "When a test for PHP: Forms and Input fails, use the error to guide one focused correction.",
+      "Adapt the PHP: Forms and Input example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Forms and Input in PHP?",
+      "options": [
+        "Forms send user input through GET or POST. Server-side validation is mandatory because client-side checks can be bypassed.",
+        "This code does not execute. It only organizes content in the document.",
+        "Common risks include SQL injection, XSS, CSRF, insecure file uploads and weak authorization.",
+        "Sessions can maintain authenticated state between requests. Passwords should be hashed, never stored as plain text."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Forms and Input: Forms send user input through GET or POST. Server-side validation is mandatory because client-side checks can be bypassed."
+    },
+    "explanation": "<p><strong>What this means:</strong> Forms send user input through GET or POST. Server-side validation is mandatory because client-side checks can be bypassed.</p><p><strong>How to study it:</strong> In this PHP example, identify the input, the Forms and Input rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>$email = filter_input(INPUT_POST, &quot;email&quot;, FILTER_VALIDATE_EMAIL);</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small PHP example for Forms and Input. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Forms and Input example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small PHP example for Forms and Input. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Forms and Input</h3><p><strong>What will you learn?</strong> In this lesson, you will learn forms send user input through get or post. server-side validation is mandatory because client-side checks can be bypassed.</p><p><strong>Why is this useful?</strong> This PHP lesson shows how Forms and Input applies and what its result means.</p><p><strong>How should you study?</strong> For Forms and Input, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small PHP example for Forms and Input. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "oop",
+    "title": "Object-Oriented PHP",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "PHP supports classes, interfaces, traits, inheritance and visibility.",
+    "learningPoints": [
+      "Explain the main idea of PHP: Object-Oriented PHP and why it matters.",
+      "Identify the rule that applies to PHP: Object-Oriented PHP and describe when it is useful.",
+      "Trace the PHP: Object-Oriented PHP example and explain what each important part contributes.",
+      "Build a small PHP example for Object-Oriented PHP. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for PHP: Object-Oriented PHP, then compare the results."
+    ],
+    "syntax": "interface Logger { public function log(string $msg): void; }\nclass FileLogger implements Logger { public function log(string $msg): void {} }",
+    "examples": [
+      {
+        "title": "Object-Oriented PHP — practical example",
+        "code": "interface Logger { public function log(string $msg): void; }\nclass FileLogger implements Logger { public function log(string $msg): void {} }"
+      }
+    ],
+    "tryCode": "interface Logger { public function log(string $msg): void; }\nclass FileLogger implements Logger { public function log(string $msg): void {} }",
+    "mistakes": [
+      "In the PHP: Object-Oriented PHP example, identify each step before adapting it.",
+      "For PHP: Object-Oriented PHP, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging PHP: Object-Oriented PHP, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use PHP: Object-Oriented PHP for the problem it addresses, and explain why it fits.",
+      "For PHP: Object-Oriented PHP, verify one typical case and one edge case.",
+      "When a test for PHP: Object-Oriented PHP fails, use the error to guide one focused correction.",
+      "Adapt the PHP: Object-Oriented PHP example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Object-Oriented PHP in PHP?",
+      "options": [
+        "if, match and loops control execution. match is useful for clear value-to-result mappings.",
+        "PHP runs on the server and generates dynamic responses. A PHP request can read input, run business logic and render HTML or return JSON.",
+        "This approach changes styling only; it does not change the program's data or logic.",
+        "PHP supports classes, interfaces, traits, inheritance and visibility."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Object-Oriented PHP: PHP supports classes, interfaces, traits, inheritance and visibility."
+    },
+    "explanation": "<p><strong>What this means:</strong> PHP supports classes, interfaces, traits, inheritance and visibility.</p><p><strong>How to study it:</strong> In this PHP example, identify the input, the Object-Oriented PHP rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>interface Logger { public function log(string $msg): void; }\nclass FileLogger implements Logger { public function log(string $msg): void {} }</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small PHP example for Object-Oriented PHP. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Object-Oriented PHP example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small PHP example for Object-Oriented PHP. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Object-Oriented PHP</h3><p><strong>What will you learn?</strong> In this lesson, you will learn php supports classes, interfaces, traits, inheritance and visibility.</p><p><strong>Why is this useful?</strong> This PHP lesson shows how Object-Oriented PHP applies and what its result means.</p><p><strong>How should you study?</strong> For Object-Oriented PHP, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small PHP example for Object-Oriented PHP. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "database",
+    "title": "PDO and Databases",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "PDO provides a consistent interface for database access and supports prepared statements.",
+    "learningPoints": [
+      "Explain the main idea of PHP: PDO and Databases and why it matters.",
+      "Identify the rule that applies to PHP: PDO and Databases and describe when it is useful.",
+      "Trace the PHP: PDO and Databases example and explain what each important part contributes.",
+      "Build a small PHP example for PDO and Databases. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for PHP: PDO and Databases, then compare the results."
+    ],
+    "syntax": "$stmt = $pdo->prepare(\"SELECT * FROM users WHERE id = ?\");\n$stmt->execute([$id]);",
+    "examples": [
+      {
+        "title": "PDO and Databases — practical example",
+        "code": "$stmt = $pdo->prepare(\"SELECT * FROM users WHERE id = ?\");\n$stmt->execute([$id]);"
+      }
+    ],
+    "tryCode": "$stmt = $pdo->prepare(\"SELECT * FROM users WHERE id = ?\");\n$stmt->execute([$id]);",
+    "mistakes": [
+      "In the PHP: PDO and Databases example, identify each step before adapting it.",
+      "For PHP: PDO and Databases, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging PHP: PDO and Databases, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use PHP: PDO and Databases for the problem it addresses, and explain why it fits.",
+      "For PHP: PDO and Databases, verify one typical case and one edge case.",
+      "When a test for PHP: PDO and Databases fails, use the error to guide one focused correction.",
+      "Adapt the PHP: PDO and Databases example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of PDO and Databases in PHP?",
+      "options": [
+        "PHP runs on the server and generates dynamic responses. A PHP request can read input, run business logic and render HTML or return JSON.",
+        "PHP variables begin with $ and can hold strings, integers, floats, booleans, arrays, objects and null.",
+        "PDO provides a consistent interface for database access and supports prepared statements.",
+        "Forms send user input through GET or POST. Server-side validation is mandatory because client-side checks can be bypassed."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of PDO and Databases: PDO provides a consistent interface for database access and supports prepared statements."
+    },
+    "explanation": "<p><strong>What this means:</strong> PDO provides a consistent interface for database access and supports prepared statements.</p><p><strong>How to study it:</strong> In this PHP example, identify the input, the PDO and Databases rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>$stmt = $pdo-&gt;prepare(&quot;SELECT * FROM users WHERE id = ?&quot;);\n$stmt-&gt;execute([$id]);</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small PHP example for PDO and Databases. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the PDO and Databases example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small PHP example for PDO and Databases. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to PDO and Databases</h3><p><strong>What will you learn?</strong> In this lesson, you will learn pdo provides a consistent interface for database access and supports prepared statements.</p><p><strong>Why is this useful?</strong> This PHP lesson shows how PDO and Databases applies and what its result means.</p><p><strong>How should you study?</strong> For PDO and Databases, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small PHP example for PDO and Databases. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "sessions",
+    "title": "Sessions and Authentication",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Sessions can maintain authenticated state between requests. Passwords should be hashed, never stored as plain text.",
+    "learningPoints": [
+      "Explain the main idea of PHP: Sessions and Authentication and why it matters.",
+      "Identify the rule that applies to PHP: Sessions and Authentication and describe when it is useful.",
+      "Trace the PHP: Sessions and Authentication example and explain what each important part contributes.",
+      "Build a small PHP example for Sessions and Authentication. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for PHP: Sessions and Authentication, then compare the results."
+    ],
+    "syntax": "$hash = password_hash($password, PASSWORD_DEFAULT);\nif (password_verify($password, $hash)) { /* login */ }",
+    "examples": [
+      {
+        "title": "Sessions and Authentication — practical example",
+        "code": "$hash = password_hash($password, PASSWORD_DEFAULT);\nif (password_verify($password, $hash)) { /* login */ }"
+      }
+    ],
+    "tryCode": "$hash = password_hash($password, PASSWORD_DEFAULT);\nif (password_verify($password, $hash)) { /* login */ }",
+    "mistakes": [
+      "In the PHP: Sessions and Authentication example, identify each step before adapting it.",
+      "For PHP: Sessions and Authentication, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging PHP: Sessions and Authentication, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use PHP: Sessions and Authentication for the problem it addresses, and explain why it fits.",
+      "For PHP: Sessions and Authentication, verify one typical case and one edge case.",
+      "When a test for PHP: Sessions and Authentication fails, use the error to guide one focused correction.",
+      "Adapt the PHP: Sessions and Authentication example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Sessions and Authentication in PHP?",
+      "options": [
+        "Production PHP needs environment configuration, logging, caching, migrations and repeatable deployment.",
+        "Sessions can maintain authenticated state between requests. Passwords should be hashed, never stored as plain text.",
+        "PHP can serve JSON APIs with correct status codes, validation and consistent response shapes.",
+        "Composer manages PHP packages and generates an autoloader for modern applications."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Sessions and Authentication: Sessions can maintain authenticated state between requests. Passwords should be hashed, never stored as plain text."
+    },
+    "explanation": "<p><strong>What this means:</strong> Sessions can maintain authenticated state between requests. Passwords should be hashed, never stored as plain text.</p><p><strong>How to study it:</strong> In this PHP example, identify the input, the Sessions and Authentication rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>$hash = password_hash($password, PASSWORD_DEFAULT);\nif (password_verify($password, $hash)) { /* login */ }</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small PHP example for Sessions and Authentication. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Sessions and Authentication example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small PHP example for Sessions and Authentication. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Sessions and Authentication</h3><p><strong>What will you learn?</strong> In this lesson, you will learn sessions can maintain authenticated state between requests. passwords should be hashed, never stored as plain text.</p><p><strong>Why is this useful?</strong> This PHP lesson shows how Sessions and Authentication applies and what its result means.</p><p><strong>How should you study?</strong> For Sessions and Authentication, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small PHP example for Sessions and Authentication. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "api",
+    "title": "REST APIs and JSON",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "PHP can serve JSON APIs with correct status codes, validation and consistent response shapes.",
+    "learningPoints": [
+      "Explain the main idea of PHP: REST APIs and JSON and why it matters.",
+      "Identify the rule that applies to PHP: REST APIs and JSON and describe when it is useful.",
+      "Trace the PHP: REST APIs and JSON example and explain what each important part contributes.",
+      "Build a small PHP example for REST APIs and JSON. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for PHP: REST APIs and JSON, then compare the results."
+    ],
+    "syntax": "header(\"Content-Type: application/json\");\necho json_encode([\"ok\" => true]);",
+    "examples": [
+      {
+        "title": "REST APIs and JSON — practical example",
+        "code": "header(\"Content-Type: application/json\");\necho json_encode([\"ok\" => true]);"
+      }
+    ],
+    "tryCode": "header(\"Content-Type: application/json\");\necho json_encode([\"ok\" => true]);",
+    "mistakes": [
+      "In the PHP: REST APIs and JSON example, identify each step before adapting it.",
+      "For PHP: REST APIs and JSON, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging PHP: REST APIs and JSON, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use PHP: REST APIs and JSON for the problem it addresses, and explain why it fits.",
+      "For PHP: REST APIs and JSON, verify one typical case and one edge case.",
+      "When a test for PHP: REST APIs and JSON fails, use the error to guide one focused correction.",
+      "Adapt the PHP: REST APIs and JSON example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of REST APIs and JSON in PHP?",
+      "options": [
+        "PHP can serve JSON APIs with correct status codes, validation and consistent response shapes.",
+        "Common risks include SQL injection, XSS, CSRF, insecure file uploads and weak authorization.",
+        "This code does not execute. It only organizes content in the document.",
+        "Functions encapsulate reusable behavior and can declare parameter and return types."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of REST APIs and JSON: PHP can serve JSON APIs with correct status codes, validation and consistent response shapes."
+    },
+    "explanation": "<p><strong>What this means:</strong> PHP can serve JSON APIs with correct status codes, validation and consistent response shapes.</p><p><strong>How to study it:</strong> In this PHP example, identify the input, the REST APIs and JSON rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>header(&quot;Content-Type: application/json&quot;);\necho json_encode([&quot;ok&quot; =&gt; true]);</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small PHP example for REST APIs and JSON. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the REST APIs and JSON example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small PHP example for REST APIs and JSON. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to REST APIs and JSON</h3><p><strong>What will you learn?</strong> In this lesson, you will learn php can serve json apis with correct status codes, validation and consistent response shapes.</p><p><strong>Why is this useful?</strong> This PHP lesson shows how REST APIs and JSON applies and what its result means.</p><p><strong>How should you study?</strong> For REST APIs and JSON, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small PHP example for REST APIs and JSON. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "namespaces",
+    "title": "Namespaces and Autoloading",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Namespaces prevent class-name collisions, while Composer autoloading loads classes without manual require chains.",
+    "learningPoints": [
+      "Explain the main idea of PHP: Namespaces and Autoloading and why it matters.",
+      "Identify the rule that applies to PHP: Namespaces and Autoloading and describe when it is useful.",
+      "Trace the PHP: Namespaces and Autoloading example and explain what each important part contributes.",
+      "Build a small PHP example for Namespaces and Autoloading. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for PHP: Namespaces and Autoloading, then compare the results."
+    ],
+    "syntax": "namespace App\\Services;\n\nclass UserService {}",
+    "examples": [
+      {
+        "title": "Namespaces and Autoloading — practical example",
+        "code": "namespace App\\Services;\n\nclass UserService {}"
+      }
+    ],
+    "tryCode": "namespace App\\Services;\n\nclass UserService {}",
+    "mistakes": [
+      "In the PHP: Namespaces and Autoloading example, identify each step before adapting it.",
+      "For PHP: Namespaces and Autoloading, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging PHP: Namespaces and Autoloading, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use PHP: Namespaces and Autoloading for the problem it addresses, and explain why it fits.",
+      "For PHP: Namespaces and Autoloading, verify one typical case and one edge case.",
+      "When a test for PHP: Namespaces and Autoloading fails, use the error to guide one focused correction.",
+      "Adapt the PHP: Namespaces and Autoloading example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Namespaces and Autoloading in PHP?",
+      "options": [
+        "This approach changes styling only; it does not change the program's data or logic.",
+        "PHP arrays act as ordered maps and can represent lists or key-value data.",
+        "Composer manages PHP packages and generates an autoloader for modern applications.",
+        "Namespaces prevent class-name collisions, while Composer autoloading loads classes without manual require chains."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Namespaces and Autoloading: Namespaces prevent class-name collisions, while Composer autoloading loads classes without manual require chains."
+    },
+    "explanation": "<p><strong>What this means:</strong> Namespaces prevent class-name collisions, while Composer autoloading loads classes without manual require chains.</p><p><strong>How to study it:</strong> In this PHP example, identify the input, the Namespaces and Autoloading rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>namespace App\\Services;\n\nclass UserService {}</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small PHP example for Namespaces and Autoloading. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Namespaces and Autoloading example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small PHP example for Namespaces and Autoloading. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Namespaces and Autoloading</h3><p><strong>What will you learn?</strong> In this lesson, you will learn namespaces prevent class-name collisions, while composer autoloading loads classes without manual require chains.</p><p><strong>Why is this useful?</strong> This PHP lesson shows how Namespaces and Autoloading applies and what its result means.</p><p><strong>How should you study?</strong> For Namespaces and Autoloading, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small PHP example for Namespaces and Autoloading. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "composer",
+    "title": "Composer and Dependency Management",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Composer manages PHP packages and generates an autoloader for modern applications.",
+    "learningPoints": [
+      "Explain the main idea of PHP: Composer and Dependency Management and why it matters.",
+      "Identify the rule that applies to PHP: Composer and Dependency Management and describe when it is useful.",
+      "Trace the PHP: Composer and Dependency Management example and explain what each important part contributes.",
+      "Build a small PHP example for Composer and Dependency Management. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for PHP: Composer and Dependency Management, then compare the results."
+    ],
+    "syntax": "composer require monolog/monolog\ncomposer install",
+    "examples": [
+      {
+        "title": "Composer and Dependency Management — practical example",
+        "code": "composer require monolog/monolog\ncomposer install"
+      }
+    ],
+    "tryCode": "composer require monolog/monolog\ncomposer install",
+    "mistakes": [
+      "In the PHP: Composer and Dependency Management example, identify each step before adapting it.",
+      "For PHP: Composer and Dependency Management, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging PHP: Composer and Dependency Management, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use PHP: Composer and Dependency Management for the problem it addresses, and explain why it fits.",
+      "For PHP: Composer and Dependency Management, verify one typical case and one edge case.",
+      "When a test for PHP: Composer and Dependency Management fails, use the error to guide one focused correction.",
+      "Adapt the PHP: Composer and Dependency Management example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Composer and Dependency Management in PHP?",
+      "options": [
+        "PHP can serve JSON APIs with correct status codes, validation and consistent response shapes.",
+        "PHP runs on the server and generates dynamic responses. A PHP request can read input, run business logic and render HTML or return JSON.",
+        "Composer manages PHP packages and generates an autoloader for modern applications.",
+        "PHP variables begin with $ and can hold strings, integers, floats, booleans, arrays, objects and null."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Composer and Dependency Management: Composer manages PHP packages and generates an autoloader for modern applications."
+    },
+    "explanation": "<p><strong>What this means:</strong> Composer manages PHP packages and generates an autoloader for modern applications.</p><p><strong>How to study it:</strong> In this PHP example, identify the input, the Composer and Dependency Management rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>composer require monolog/monolog\ncomposer install</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small PHP example for Composer and Dependency Management. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Composer and Dependency Management example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small PHP example for Composer and Dependency Management. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Composer and Dependency Management</h3><p><strong>What will you learn?</strong> In this lesson, you will learn composer manages php packages and generates an autoloader for modern applications.</p><p><strong>Why is this useful?</strong> This PHP lesson shows how Composer and Dependency Management applies and what its result means.</p><p><strong>How should you study?</strong> For Composer and Dependency Management, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small PHP example for Composer and Dependency Management. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "security",
+    "title": "PHP Security",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Common risks include SQL injection, XSS, CSRF, insecure file uploads and weak authorization.",
+    "learningPoints": [
+      "Explain the main idea of PHP: PHP Security and why it matters.",
+      "Identify the rule that applies to PHP: PHP Security and describe when it is useful.",
+      "Trace the PHP: PHP Security example and explain what each important part contributes.",
+      "Build a small PHP example for PHP Security. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for PHP: PHP Security, then compare the results."
+    ],
+    "syntax": "$safe = htmlspecialchars($name, ENT_QUOTES, \"UTF-8\");",
+    "examples": [
+      {
+        "title": "PHP Security — practical example",
+        "code": "$safe = htmlspecialchars($name, ENT_QUOTES, \"UTF-8\");"
+      }
+    ],
+    "tryCode": "$safe = htmlspecialchars($name, ENT_QUOTES, \"UTF-8\");",
+    "mistakes": [
+      "In the PHP: PHP Security example, identify each step before adapting it.",
+      "For PHP: PHP Security, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging PHP: PHP Security, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use PHP: PHP Security for the problem it addresses, and explain why it fits.",
+      "For PHP: PHP Security, verify one typical case and one edge case.",
+      "When a test for PHP: PHP Security fails, use the error to guide one focused correction.",
+      "Adapt the PHP: PHP Security example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of PHP Security in PHP?",
+      "options": [
+        "Sessions can maintain authenticated state between requests. Passwords should be hashed, never stored as plain text.",
+        "Common risks include SQL injection, XSS, CSRF, insecure file uploads and weak authorization.",
+        "PHP arrays act as ordered maps and can represent lists or key-value data.",
+        "This approach changes styling only; it does not change the program's data or logic."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of PHP Security: Common risks include SQL injection, XSS, CSRF, insecure file uploads and weak authorization."
+    },
+    "explanation": "<p><strong>What this means:</strong> Common risks include SQL injection, XSS, CSRF, insecure file uploads and weak authorization.</p><p><strong>How to study it:</strong> In this PHP example, identify the input, the PHP Security rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>$safe = htmlspecialchars($name, ENT_QUOTES, &quot;UTF-8&quot;);</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small PHP example for PHP Security. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the PHP Security example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small PHP example for PHP Security. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to PHP Security</h3><p><strong>What will you learn?</strong> In this lesson, you will learn common risks include sql injection, xss, csrf, insecure file uploads and weak authorization.</p><p><strong>Why is this useful?</strong> This PHP lesson shows how PHP Security applies and what its result means.</p><p><strong>How should you study?</strong> For PHP Security, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small PHP example for PHP Security. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "deployment",
+    "title": "Testing and Deployment",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Production PHP needs environment configuration, logging, caching, migrations and repeatable deployment.",
+    "learningPoints": [
+      "Explain the main idea of PHP: Testing and Deployment and why it matters.",
+      "Identify the rule that applies to PHP: Testing and Deployment and describe when it is useful.",
+      "Trace the PHP: Testing and Deployment example and explain what each important part contributes.",
+      "Build a small PHP example for Testing and Deployment. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for PHP: Testing and Deployment, then compare the results."
+    ],
+    "syntax": "php -S localhost:8000\n# production: PHP-FPM + a web server",
+    "examples": [
+      {
+        "title": "Testing and Deployment — practical example",
+        "code": "php -S localhost:8000\n# production: PHP-FPM + a web server"
+      }
+    ],
+    "tryCode": "php -S localhost:8000\n# production: PHP-FPM + a web server",
+    "mistakes": [
+      "In the PHP: Testing and Deployment example, identify each step before adapting it.",
+      "For PHP: Testing and Deployment, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging PHP: Testing and Deployment, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use PHP: Testing and Deployment for the problem it addresses, and explain why it fits.",
+      "For PHP: Testing and Deployment, verify one typical case and one edge case.",
+      "When a test for PHP: Testing and Deployment fails, use the error to guide one focused correction.",
+      "Adapt the PHP: Testing and Deployment example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Testing and Deployment in PHP?",
+      "options": [
+        "Production PHP needs environment configuration, logging, caching, migrations and repeatable deployment.",
+        "PDO provides a consistent interface for database access and supports prepared statements.",
+        "Functions encapsulate reusable behavior and can declare parameter and return types.",
+        "This code does not execute. It only organizes content in the document."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Testing and Deployment: Production PHP needs environment configuration, logging, caching, migrations and repeatable deployment."
+    },
+    "explanation": "<p><strong>What this means:</strong> Production PHP needs environment configuration, logging, caching, migrations and repeatable deployment.</p><p><strong>How to study it:</strong> In this PHP example, identify the input, the Testing and Deployment rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>php -S localhost:8000\n# production: PHP-FPM + a web server</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small PHP example for Testing and Deployment. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Testing and Deployment example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small PHP example for Testing and Deployment. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Testing and Deployment</h3><p><strong>What will you learn?</strong> In this lesson, you will learn production php needs environment configuration, logging, caching, migrations and repeatable deployment.</p><p><strong>Why is this useful?</strong> This PHP lesson shows how Testing and Deployment applies and what its result means.</p><p><strong>How should you study?</strong> For Testing and Deployment, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small PHP example for Testing and Deployment. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  }
+]

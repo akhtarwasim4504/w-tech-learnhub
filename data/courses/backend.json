@@ -1,0 +1,686 @@
+[
+  {
+    "id": "web",
+    "title": "How Web Backends Work",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "A backend receives requests, validates input, runs business logic, accesses data and returns a response.",
+    "learningPoints": [
+      "Explain the main idea of Backend Development: How Web Backends Work and why it matters.",
+      "Identify the rule that applies to Backend Development: How Web Backends Work and describe when it is useful.",
+      "Trace the Backend Development: How Web Backends Work example and explain what each important part contributes.",
+      "Build a small Backend Development example for How Web Backends Work. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Backend Development: How Web Backends Work, then compare the results."
+    ],
+    "syntax": "const request = { method: \"GET\", path: \"/api/users\" };\nconsole.log(\"Incoming request:\", request);",
+    "examples": [
+      {
+        "title": "How Web Backends Work — practical example",
+        "code": "const request = { method: \"GET\", path: \"/api/users\" };\nconsole.log(\"Incoming request:\", request);"
+      }
+    ],
+    "tryCode": "const request = { method: \"GET\", path: \"/api/users\" };\nconsole.log(\"Incoming request:\", request);",
+    "mistakes": [
+      "In the Backend Development: How Web Backends Work example, identify each step before adapting it.",
+      "For Backend Development: How Web Backends Work, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Backend Development: How Web Backends Work, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Backend Development: How Web Backends Work for the problem it addresses, and explain why it fits.",
+      "For Backend Development: How Web Backends Work, verify one typical case and one edge case.",
+      "When a test for Backend Development: How Web Backends Work fails, use the error to guide one focused correction.",
+      "Adapt the Backend Development: How Web Backends Work example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of How Web Backends Work in Backend Development?",
+      "options": [
+        "Authorization determines which actions an authenticated identity may perform.",
+        "A backend receives requests, validates input, runs business logic, accesses data and returns a response.",
+        "HTTP methods, URLs, headers and status codes form the foundation of web APIs.",
+        "Input validation protects business rules and prevents malformed data from reaching deeper layers."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of How Web Backends Work: A backend receives requests, validates input, runs business logic, accesses data and returns a response."
+    },
+    "explanation": "<p><strong>What this means:</strong> A backend receives requests, validates input, runs business logic, accesses data and returns a response.</p><p><strong>How to study it:</strong> In this Backend Development example, identify the input, the How Web Backends Work rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>const request = { method: &quot;GET&quot;, path: &quot;/api/users&quot; };\nconsole.log(&quot;Incoming request:&quot;, request);</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Backend Development example for How Web Backends Work. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the How Web Backends Work example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Backend Development example for How Web Backends Work. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to How Web Backends Work</h3><p><strong>What will you learn?</strong> In this lesson, you will learn a backend receives requests, validates input, runs business logic, accesses data and returns a response.</p><p><strong>Why is this useful?</strong> This Backend Development lesson shows how How Web Backends Work applies and what its result means.</p><p><strong>How should you study?</strong> For How Web Backends Work, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Backend Development example for How Web Backends Work. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "javascript"
+  },
+  {
+    "id": "http",
+    "title": "HTTP and APIs",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "HTTP methods, URLs, headers and status codes form the foundation of web APIs.",
+    "learningPoints": [
+      "Explain the main idea of Backend Development: HTTP and APIs and why it matters.",
+      "Identify the rule that applies to Backend Development: HTTP and APIs and describe when it is useful.",
+      "Trace the Backend Development: HTTP and APIs example and explain what each important part contributes.",
+      "Build a small Backend Development example for HTTP and APIs. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Backend Development: HTTP and APIs, then compare the results."
+    ],
+    "syntax": "GET /api/users/42\n200 OK\nContent-Type: application/json",
+    "examples": [
+      {
+        "title": "HTTP and APIs — practical example",
+        "code": "GET /api/users/42\n200 OK\nContent-Type: application/json"
+      }
+    ],
+    "tryCode": "GET /api/users/42\n200 OK\nContent-Type: application/json",
+    "mistakes": [
+      "In the Backend Development: HTTP and APIs example, identify each step before adapting it.",
+      "For Backend Development: HTTP and APIs, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Backend Development: HTTP and APIs, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Backend Development: HTTP and APIs for the problem it addresses, and explain why it fits.",
+      "For Backend Development: HTTP and APIs, verify one typical case and one edge case.",
+      "When a test for Backend Development: HTTP and APIs fails, use the error to guide one focused correction.",
+      "Adapt the Backend Development: HTTP and APIs example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of HTTP and APIs in Backend Development?",
+      "options": [
+        "HTTP methods, URLs, headers and status codes form the foundation of web APIs.",
+        "Authentication identifies users through sessions, tokens or other credentials.",
+        "Queues move slow or retryable work outside the request path, such as emails, reports and image processing.",
+        "Scaling can involve caching, replicas, queues, horizontal processes, load balancing and partitioning."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of HTTP and APIs: HTTP methods, URLs, headers and status codes form the foundation of web APIs."
+    },
+    "explanation": "<p><strong>What this means:</strong> HTTP methods, URLs, headers and status codes form the foundation of web APIs.</p><p><strong>How to study it:</strong> In this Backend Development example, identify the input, the HTTP and APIs rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>GET /api/users/42\n200 OK\nContent-Type: application/json</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Backend Development example for HTTP and APIs. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the HTTP and APIs example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Backend Development example for HTTP and APIs. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTTP and APIs</h3><p><strong>What will you learn?</strong> In this lesson, you will learn http methods, urls, headers and status codes form the foundation of web apis.</p><p><strong>Why is this useful?</strong> This Backend Development lesson shows how HTTP and APIs applies and what its result means.</p><p><strong>How should you study?</strong> For HTTP and APIs, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Backend Development example for HTTP and APIs. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This protocol, SQL, or reference snippet is displayed as text; it is not executable JavaScript."
+  },
+  {
+    "id": "data",
+    "title": "Data and Persistence",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "Backends store data in relational or NoSQL databases and use repositories or data-access layers to isolate persistence details.",
+    "learningPoints": [
+      "Explain the main idea of Backend Development: Data and Persistence and why it matters.",
+      "Identify the rule that applies to Backend Development: Data and Persistence and describe when it is useful.",
+      "Trace the Backend Development: Data and Persistence example and explain what each important part contributes.",
+      "Build a small Backend Development example for Data and Persistence. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Backend Development: Data and Persistence, then compare the results."
+    ],
+    "syntax": "User { id, name, email }\nOrder { id, userId, total }",
+    "examples": [
+      {
+        "title": "Data and Persistence — practical example",
+        "code": "User { id, name, email }\nOrder { id, userId, total }"
+      }
+    ],
+    "tryCode": "User { id, name, email }\nOrder { id, userId, total }",
+    "mistakes": [
+      "In the Backend Development: Data and Persistence example, identify each step before adapting it.",
+      "For Backend Development: Data and Persistence, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Backend Development: Data and Persistence, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Backend Development: Data and Persistence for the problem it addresses, and explain why it fits.",
+      "For Backend Development: Data and Persistence, verify one typical case and one edge case.",
+      "When a test for Backend Development: Data and Persistence fails, use the error to guide one focused correction.",
+      "Adapt the Backend Development: Data and Persistence example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Data and Persistence in Backend Development?",
+      "options": [
+        "Caching stores frequently used results closer to the application or user.",
+        "Production backends need environment configuration, health checks, graceful shutdowns, CI/CD, backups and rollback plans.",
+        "Input validation protects business rules and prevents malformed data from reaching deeper layers.",
+        "Backends store data in relational or NoSQL databases and use repositories or data-access layers to isolate persistence details."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Data and Persistence: Backends store data in relational or NoSQL databases and use repositories or data-access layers to isolate persistence details."
+    },
+    "explanation": "<p><strong>What this means:</strong> Backends store data in relational or NoSQL databases and use repositories or data-access layers to isolate persistence details.</p><p><strong>How to study it:</strong> In this Backend Development example, identify the input, the Data and Persistence rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>User { id, name, email }\nOrder { id, userId, total }</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Backend Development example for Data and Persistence. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Data and Persistence example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Backend Development example for Data and Persistence. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Data and Persistence</h3><p><strong>What will you learn?</strong> In this lesson, you will learn backends store data in relational or nosql databases and use repositories or data-access layers to isolate persistence details.</p><p><strong>Why is this useful?</strong> This Backend Development lesson shows how Data and Persistence applies and what its result means.</p><p><strong>How should you study?</strong> For Data and Persistence, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Backend Development example for Data and Persistence. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This protocol, SQL, or reference snippet is displayed as text; it is not executable JavaScript."
+  },
+  {
+    "id": "validation",
+    "title": "Validation and Error Handling",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Input validation protects business rules and prevents malformed data from reaching deeper layers.",
+    "learningPoints": [
+      "Explain the main idea of Backend Development: Validation and Error Handling and why it matters.",
+      "Identify the rule that applies to Backend Development: Validation and Error Handling and describe when it is useful.",
+      "Trace the Backend Development: Validation and Error Handling example and explain what each important part contributes.",
+      "Build a small Backend Development example for Validation and Error Handling. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Backend Development: Validation and Error Handling, then compare the results."
+    ],
+    "syntax": "if (!email.includes(\"@\")) return res.status(400).json({error:\"Invalid email\"});",
+    "examples": [
+      {
+        "title": "Validation and Error Handling — practical example",
+        "code": "if (!email.includes(\"@\")) return res.status(400).json({error:\"Invalid email\"});"
+      }
+    ],
+    "tryCode": "if (!email.includes(\"@\")) return res.status(400).json({error:\"Invalid email\"});",
+    "mistakes": [
+      "In the Backend Development: Validation and Error Handling example, identify each step before adapting it.",
+      "For Backend Development: Validation and Error Handling, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Backend Development: Validation and Error Handling, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Backend Development: Validation and Error Handling for the problem it addresses, and explain why it fits.",
+      "For Backend Development: Validation and Error Handling, verify one typical case and one edge case.",
+      "When a test for Backend Development: Validation and Error Handling fails, use the error to guide one focused correction.",
+      "Adapt the Backend Development: Validation and Error Handling example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Validation and Error Handling in Backend Development?",
+      "options": [
+        "HTTP methods, URLs, headers and status codes form the foundation of web APIs.",
+        "A backend receives requests, validates input, runs business logic, accesses data and returns a response.",
+        "Input validation protects business rules and prevents malformed data from reaching deeper layers.",
+        "Unit, integration and API tests verify business rules, persistence and HTTP contracts."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Validation and Error Handling: Input validation protects business rules and prevents malformed data from reaching deeper layers."
+    },
+    "explanation": "<p><strong>What this means:</strong> Input validation protects business rules and prevents malformed data from reaching deeper layers.</p><p><strong>How to study it:</strong> In this Backend Development example, identify the input, the Validation and Error Handling rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>if (!email.includes(&quot;@&quot;)) return res.status(400).json({error:&quot;Invalid email&quot;});</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Backend Development example for Validation and Error Handling. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Validation and Error Handling example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Backend Development example for Validation and Error Handling. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Validation and Error Handling</h3><p><strong>What will you learn?</strong> In this lesson, you will learn input validation protects business rules and prevents malformed data from reaching deeper layers.</p><p><strong>Why is this useful?</strong> This Backend Development lesson shows how Validation and Error Handling applies and what its result means.</p><p><strong>How should you study?</strong> For Validation and Error Handling, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Backend Development example for Validation and Error Handling. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This protocol, SQL, or reference snippet is displayed as text; it is not executable JavaScript."
+  },
+  {
+    "id": "auth",
+    "title": "Authentication",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Authentication identifies users through sessions, tokens or other credentials.",
+    "learningPoints": [
+      "Explain the main idea of Backend Development: Authentication and why it matters.",
+      "Identify the rule that applies to Backend Development: Authentication and describe when it is useful.",
+      "Trace the Backend Development: Authentication example and explain what each important part contributes.",
+      "Build a small Backend Development example for Authentication. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Backend Development: Authentication, then compare the results."
+    ],
+    "syntax": "POST /login\n→ verify password\n→ create secure session\n→ return safe user data",
+    "examples": [
+      {
+        "title": "Authentication — practical example",
+        "code": "POST /login\n→ verify password\n→ create secure session\n→ return safe user data"
+      }
+    ],
+    "tryCode": "POST /login\n→ verify password\n→ create secure session\n→ return safe user data",
+    "mistakes": [
+      "In the Backend Development: Authentication example, identify each step before adapting it.",
+      "For Backend Development: Authentication, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Backend Development: Authentication, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Backend Development: Authentication for the problem it addresses, and explain why it fits.",
+      "For Backend Development: Authentication, verify one typical case and one edge case.",
+      "When a test for Backend Development: Authentication fails, use the error to guide one focused correction.",
+      "Adapt the Backend Development: Authentication example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Authentication in Backend Development?",
+      "options": [
+        "A backend receives requests, validates input, runs business logic, accesses data and returns a response.",
+        "Authentication identifies users through sessions, tokens or other credentials.",
+        "Production backends need environment configuration, health checks, graceful shutdowns, CI/CD, backups and rollback plans.",
+        "Caching stores frequently used results closer to the application or user."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Authentication: Authentication identifies users through sessions, tokens or other credentials."
+    },
+    "explanation": "<p><strong>What this means:</strong> Authentication identifies users through sessions, tokens or other credentials.</p><p><strong>How to study it:</strong> In this Backend Development example, identify the input, the Authentication rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>POST /login\n→ verify password\n→ create secure session\n→ return safe user data</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Backend Development example for Authentication. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Authentication example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Backend Development example for Authentication. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Authentication</h3><p><strong>What will you learn?</strong> In this lesson, you will learn authentication identifies users through sessions, tokens or other credentials.</p><p><strong>Why is this useful?</strong> This Backend Development lesson shows how Authentication applies and what its result means.</p><p><strong>How should you study?</strong> For Authentication, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Backend Development example for Authentication. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This protocol, SQL, or reference snippet is displayed as text; it is not executable JavaScript."
+  },
+  {
+    "id": "authorization",
+    "title": "Authorization",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Authorization determines which actions an authenticated identity may perform.",
+    "learningPoints": [
+      "Explain the main idea of Backend Development: Authorization and why it matters.",
+      "Identify the rule that applies to Backend Development: Authorization and describe when it is useful.",
+      "Trace the Backend Development: Authorization example and explain what each important part contributes.",
+      "Build a small Backend Development example for Authorization. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Backend Development: Authorization, then compare the results."
+    ],
+    "syntax": "if (!user.can(\"delete\", post)) return 403;",
+    "examples": [
+      {
+        "title": "Authorization — practical example",
+        "code": "if (!user.can(\"delete\", post)) return 403;"
+      }
+    ],
+    "tryCode": "if (!user.can(\"delete\", post)) return 403;",
+    "mistakes": [
+      "In the Backend Development: Authorization example, identify each step before adapting it.",
+      "For Backend Development: Authorization, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Backend Development: Authorization, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Backend Development: Authorization for the problem it addresses, and explain why it fits.",
+      "For Backend Development: Authorization, verify one typical case and one edge case.",
+      "When a test for Backend Development: Authorization fails, use the error to guide one focused correction.",
+      "Adapt the Backend Development: Authorization example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Authorization in Backend Development?",
+      "options": [
+        "Authorization determines which actions an authenticated identity may perform.",
+        "This code does not execute. It only organizes content in the document.",
+        "Scaling can involve caching, replicas, queues, horizontal processes, load balancing and partitioning.",
+        "Queues move slow or retryable work outside the request path, such as emails, reports and image processing."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Authorization: Authorization determines which actions an authenticated identity may perform."
+    },
+    "explanation": "<p><strong>What this means:</strong> Authorization determines which actions an authenticated identity may perform.</p><p><strong>How to study it:</strong> In this Backend Development example, identify the input, the Authorization rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>if (!user.can(&quot;delete&quot;, post)) return 403;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Backend Development example for Authorization. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Authorization example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Backend Development example for Authorization. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Authorization</h3><p><strong>What will you learn?</strong> In this lesson, you will learn authorization determines which actions an authenticated identity may perform.</p><p><strong>Why is this useful?</strong> This Backend Development lesson shows how Authorization applies and what its result means.</p><p><strong>How should you study?</strong> For Authorization, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Backend Development example for Authorization. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This protocol, SQL, or reference snippet is displayed as text; it is not executable JavaScript."
+  },
+  {
+    "id": "databases",
+    "title": "Transactions and Data Integrity",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Reliable backends use transactions and database constraints to keep related changes consistent.",
+    "learningPoints": [
+      "Explain the main idea of Backend Development: Transactions and Data Integrity and why it matters.",
+      "Identify the rule that applies to Backend Development: Transactions and Data Integrity and describe when it is useful.",
+      "Trace the Backend Development: Transactions and Data Integrity example and explain what each important part contributes.",
+      "Build a small Backend Development example for Transactions and Data Integrity. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Backend Development: Transactions and Data Integrity, then compare the results."
+    ],
+    "syntax": "BEGIN;\nUPDATE accounts SET balance = balance - 100 WHERE id = 1;\nCOMMIT;",
+    "examples": [
+      {
+        "title": "Transactions and Data Integrity — practical example",
+        "code": "BEGIN;\nUPDATE accounts SET balance = balance - 100 WHERE id = 1;\nCOMMIT;"
+      }
+    ],
+    "tryCode": "BEGIN;\nUPDATE accounts SET balance = balance - 100 WHERE id = 1;\nCOMMIT;",
+    "mistakes": [
+      "In the Backend Development: Transactions and Data Integrity example, identify each step before adapting it.",
+      "For Backend Development: Transactions and Data Integrity, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Backend Development: Transactions and Data Integrity, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Backend Development: Transactions and Data Integrity for the problem it addresses, and explain why it fits.",
+      "For Backend Development: Transactions and Data Integrity, verify one typical case and one edge case.",
+      "When a test for Backend Development: Transactions and Data Integrity fails, use the error to guide one focused correction.",
+      "Adapt the Backend Development: Transactions and Data Integrity example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Transactions and Data Integrity in Backend Development?",
+      "options": [
+        "Backends store data in relational or NoSQL databases and use repositories or data-access layers to isolate persistence details.",
+        "A backend receives requests, validates input, runs business logic, accesses data and returns a response.",
+        "This approach changes styling only; it does not change the program's data or logic.",
+        "Reliable backends use transactions and database constraints to keep related changes consistent."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Transactions and Data Integrity: Reliable backends use transactions and database constraints to keep related changes consistent."
+    },
+    "explanation": "<p><strong>What this means:</strong> Reliable backends use transactions and database constraints to keep related changes consistent.</p><p><strong>How to study it:</strong> In this Backend Development example, identify the input, the Transactions and Data Integrity rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>BEGIN;\nUPDATE accounts SET balance = balance - 100 WHERE id = 1;\nCOMMIT;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Backend Development example for Transactions and Data Integrity. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Transactions and Data Integrity example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Backend Development example for Transactions and Data Integrity. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Transactions and Data Integrity</h3><p><strong>What will you learn?</strong> In this lesson, you will learn reliable backends use transactions and database constraints to keep related changes consistent.</p><p><strong>Why is this useful?</strong> This Backend Development lesson shows how Transactions and Data Integrity applies and what its result means.</p><p><strong>How should you study?</strong> For Transactions and Data Integrity, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Backend Development example for Transactions and Data Integrity. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This protocol, SQL, or reference snippet is displayed as text; it is not executable JavaScript."
+  },
+  {
+    "id": "caching",
+    "title": "Caching",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Caching stores frequently used results closer to the application or user.",
+    "learningPoints": [
+      "Explain the main idea of Backend Development: Caching and why it matters.",
+      "Identify the rule that applies to Backend Development: Caching and describe when it is useful.",
+      "Trace the Backend Development: Caching example and explain what each important part contributes.",
+      "Build a small Backend Development example for Caching. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Backend Development: Caching, then compare the results."
+    ],
+    "syntax": "cache.set(`user:${id}`, user, 300);",
+    "examples": [
+      {
+        "title": "Caching — practical example",
+        "code": "cache.set(`user:${id}`, user, 300);"
+      }
+    ],
+    "tryCode": "const cache = new Map();\nconst user = { id: 1, name: \"Ada\" };\ncache.set(`user:${user.id}`, user);\nconsole.log(cache.get(\"user:1\"));",
+    "mistakes": [
+      "In the Backend Development: Caching example, identify each step before adapting it.",
+      "For Backend Development: Caching, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Backend Development: Caching, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Backend Development: Caching for the problem it addresses, and explain why it fits.",
+      "For Backend Development: Caching, verify one typical case and one edge case.",
+      "When a test for Backend Development: Caching fails, use the error to guide one focused correction.",
+      "Adapt the Backend Development: Caching example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Caching in Backend Development?",
+      "options": [
+        "A backend receives requests, validates input, runs business logic, accesses data and returns a response.",
+        "HTTP methods, URLs, headers and status codes form the foundation of web APIs.",
+        "Caching stores frequently used results closer to the application or user.",
+        "Authorization determines which actions an authenticated identity may perform."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Caching: Caching stores frequently used results closer to the application or user."
+    },
+    "explanation": "<p><strong>What this means:</strong> Caching stores frequently used results closer to the application or user.</p><p><strong>How to study it:</strong> In this Backend Development example, identify the input, the Caching rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>cache.set(`user:${id}`, user, 300);</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Backend Development example for Caching. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Caching example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Backend Development example for Caching. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Caching</h3><p><strong>What will you learn?</strong> In this lesson, you will learn caching stores frequently used results closer to the application or user.</p><p><strong>Why is this useful?</strong> This Backend Development lesson shows how Caching applies and what its result means.</p><p><strong>How should you study?</strong> For Caching, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Backend Development example for Caching. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "javascript"
+  },
+  {
+    "id": "queues",
+    "title": "Queues and Background Jobs",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Queues move slow or retryable work outside the request path, such as emails, reports and image processing.",
+    "learningPoints": [
+      "Explain the main idea of Backend Development: Queues and Background Jobs and why it matters.",
+      "Identify the rule that applies to Backend Development: Queues and Background Jobs and describe when it is useful.",
+      "Trace the Backend Development: Queues and Background Jobs example and explain what each important part contributes.",
+      "Build a small Backend Development example for Queues and Background Jobs. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Backend Development: Queues and Background Jobs, then compare the results."
+    ],
+    "syntax": "queue.add(\"send-email\", { userId }, { attempts: 3 });",
+    "examples": [
+      {
+        "title": "Queues and Background Jobs — practical example",
+        "code": "queue.add(\"send-email\", { userId }, { attempts: 3 });"
+      }
+    ],
+    "tryCode": "queue.add(\"send-email\", { userId }, { attempts: 3 });",
+    "mistakes": [
+      "In the Backend Development: Queues and Background Jobs example, identify each step before adapting it.",
+      "For Backend Development: Queues and Background Jobs, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Backend Development: Queues and Background Jobs, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Backend Development: Queues and Background Jobs for the problem it addresses, and explain why it fits.",
+      "For Backend Development: Queues and Background Jobs, verify one typical case and one edge case.",
+      "When a test for Backend Development: Queues and Background Jobs fails, use the error to guide one focused correction.",
+      "Adapt the Backend Development: Queues and Background Jobs example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Queues and Background Jobs in Backend Development?",
+      "options": [
+        "Production backends need environment configuration, health checks, graceful shutdowns, CI/CD, backups and rollback plans.",
+        "Queues move slow or retryable work outside the request path, such as emails, reports and image processing.",
+        "Backend security includes injection defense, rate limits, secure headers, secret management, SSRF protection and dependency hygiene.",
+        "Observability explains what a production system is doing through structured logs, metrics and traces."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Queues and Background Jobs: Queues move slow or retryable work outside the request path, such as emails, reports and image processing."
+    },
+    "explanation": "<p><strong>What this means:</strong> Queues move slow or retryable work outside the request path, such as emails, reports and image processing.</p><p><strong>How to study it:</strong> In this Backend Development example, identify the input, the Queues and Background Jobs rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>queue.add(&quot;send-email&quot;, { userId }, { attempts: 3 });</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Backend Development example for Queues and Background Jobs. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Queues and Background Jobs example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Backend Development example for Queues and Background Jobs. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Queues and Background Jobs</h3><p><strong>What will you learn?</strong> In this lesson, you will learn queues move slow or retryable work outside the request path, such as emails, reports and image processing.</p><p><strong>Why is this useful?</strong> This Backend Development lesson shows how Queues and Background Jobs applies and what its result means.</p><p><strong>How should you study?</strong> For Queues and Background Jobs, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Backend Development example for Queues and Background Jobs. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This protocol, SQL, or reference snippet is displayed as text; it is not executable JavaScript."
+  },
+  {
+    "id": "security",
+    "title": "Backend Security",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Backend security includes injection defense, rate limits, secure headers, secret management, SSRF protection and dependency hygiene.",
+    "learningPoints": [
+      "Explain the main idea of Backend Development: Backend Security and why it matters.",
+      "Identify the rule that applies to Backend Development: Backend Security and describe when it is useful.",
+      "Trace the Backend Development: Backend Security example and explain what each important part contributes.",
+      "Build a small Backend Development example for Backend Security. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Backend Development: Backend Security, then compare the results."
+    ],
+    "syntax": "const safeId = Number(req.params.id);\nif (!Number.isInteger(safeId)) return res.status(400).end();",
+    "examples": [
+      {
+        "title": "Backend Security — practical example",
+        "code": "const safeId = Number(req.params.id);\nif (!Number.isInteger(safeId)) return res.status(400).end();"
+      }
+    ],
+    "tryCode": "const safeId = Number(req.params.id);\nif (!Number.isInteger(safeId)) return res.status(400).end();",
+    "mistakes": [
+      "In the Backend Development: Backend Security example, identify each step before adapting it.",
+      "For Backend Development: Backend Security, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Backend Development: Backend Security, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Backend Development: Backend Security for the problem it addresses, and explain why it fits.",
+      "For Backend Development: Backend Security, verify one typical case and one edge case.",
+      "When a test for Backend Development: Backend Security fails, use the error to guide one focused correction.",
+      "Adapt the Backend Development: Backend Security example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Backend Security in Backend Development?",
+      "options": [
+        "Backend security includes injection defense, rate limits, secure headers, secret management, SSRF protection and dependency hygiene.",
+        "Scaling can involve caching, replicas, queues, horizontal processes, load balancing and partitioning.",
+        "This code does not execute. It only organizes content in the document.",
+        "Input validation protects business rules and prevents malformed data from reaching deeper layers."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Backend Security: Backend security includes injection defense, rate limits, secure headers, secret management, SSRF protection and dependency hygiene."
+    },
+    "explanation": "<p><strong>What this means:</strong> Backend security includes injection defense, rate limits, secure headers, secret management, SSRF protection and dependency hygiene.</p><p><strong>How to study it:</strong> In this Backend Development example, identify the input, the Backend Security rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>const safeId = Number(req.params.id);\nif (!Number.isInteger(safeId)) return res.status(400).end();</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Backend Development example for Backend Security. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Backend Security example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Backend Development example for Backend Security. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Backend Security</h3><p><strong>What will you learn?</strong> In this lesson, you will learn backend security includes injection defense, rate limits, secure headers, secret management, ssrf protection and dependency hygiene.</p><p><strong>Why is this useful?</strong> This Backend Development lesson shows how Backend Security applies and what its result means.</p><p><strong>How should you study?</strong> For Backend Security, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Backend Development example for Backend Security. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This protocol, SQL, or reference snippet is displayed as text; it is not executable JavaScript."
+  },
+  {
+    "id": "testing",
+    "title": "Backend Testing",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Unit, integration and API tests verify business rules, persistence and HTTP contracts.",
+    "learningPoints": [
+      "Explain the main idea of Backend Development: Backend Testing and why it matters.",
+      "Identify the rule that applies to Backend Development: Backend Testing and describe when it is useful.",
+      "Trace the Backend Development: Backend Testing example and explain what each important part contributes.",
+      "Build a small Backend Development example for Backend Testing. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Backend Development: Backend Testing, then compare the results."
+    ],
+    "syntax": "expect(await service.createUser(input)).toMatchObject({ email: input.email });",
+    "examples": [
+      {
+        "title": "Backend Testing — practical example",
+        "code": "expect(await service.createUser(input)).toMatchObject({ email: input.email });"
+      }
+    ],
+    "tryCode": "expect(await service.createUser(input)).toMatchObject({ email: input.email });",
+    "mistakes": [
+      "In the Backend Development: Backend Testing example, identify each step before adapting it.",
+      "For Backend Development: Backend Testing, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Backend Development: Backend Testing, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Backend Development: Backend Testing for the problem it addresses, and explain why it fits.",
+      "For Backend Development: Backend Testing, verify one typical case and one edge case.",
+      "When a test for Backend Development: Backend Testing fails, use the error to guide one focused correction.",
+      "Adapt the Backend Development: Backend Testing example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Backend Testing in Backend Development?",
+      "options": [
+        "This approach changes styling only; it does not change the program's data or logic.",
+        "Authentication identifies users through sessions, tokens or other credentials.",
+        "Observability explains what a production system is doing through structured logs, metrics and traces.",
+        "Unit, integration and API tests verify business rules, persistence and HTTP contracts."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Backend Testing: Unit, integration and API tests verify business rules, persistence and HTTP contracts."
+    },
+    "explanation": "<p><strong>What this means:</strong> Unit, integration and API tests verify business rules, persistence and HTTP contracts.</p><p><strong>How to study it:</strong> In this Backend Development example, identify the input, the Backend Testing rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>expect(await service.createUser(input)).toMatchObject({ email: input.email });</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Backend Development example for Backend Testing. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Backend Testing example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Backend Development example for Backend Testing. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Backend Testing</h3><p><strong>What will you learn?</strong> In this lesson, you will learn unit, integration and api tests verify business rules, persistence and http contracts.</p><p><strong>Why is this useful?</strong> This Backend Development lesson shows how Backend Testing applies and what its result means.</p><p><strong>How should you study?</strong> For Backend Testing, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Backend Development example for Backend Testing. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This protocol, SQL, or reference snippet is displayed as text; it is not executable JavaScript."
+  },
+  {
+    "id": "observability",
+    "title": "Logging, Metrics and Tracing",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Observability explains what a production system is doing through structured logs, metrics and traces.",
+    "learningPoints": [
+      "Explain the main idea of Backend Development: Logging, Metrics and Tracing and why it matters.",
+      "Identify the rule that applies to Backend Development: Logging, Metrics and Tracing and describe when it is useful.",
+      "Trace the Backend Development: Logging, Metrics and Tracing example and explain what each important part contributes.",
+      "Build a small Backend Development example for Logging, Metrics and Tracing. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Backend Development: Logging, Metrics and Tracing, then compare the results."
+    ],
+    "syntax": "logger.info({ requestId, route, durationMs }, \"request complete\");",
+    "examples": [
+      {
+        "title": "Logging, Metrics and Tracing — practical example",
+        "code": "logger.info({ requestId, route, durationMs }, \"request complete\");"
+      }
+    ],
+    "tryCode": "logger.info({ requestId, route, durationMs }, \"request complete\");",
+    "mistakes": [
+      "In the Backend Development: Logging, Metrics and Tracing example, identify each step before adapting it.",
+      "For Backend Development: Logging, Metrics and Tracing, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Backend Development: Logging, Metrics and Tracing, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Backend Development: Logging, Metrics and Tracing for the problem it addresses, and explain why it fits.",
+      "For Backend Development: Logging, Metrics and Tracing, verify one typical case and one edge case.",
+      "When a test for Backend Development: Logging, Metrics and Tracing fails, use the error to guide one focused correction.",
+      "Adapt the Backend Development: Logging, Metrics and Tracing example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Logging, Metrics and Tracing in Backend Development?",
+      "options": [
+        "Backend security includes injection defense, rate limits, secure headers, secret management, SSRF protection and dependency hygiene.",
+        "A backend receives requests, validates input, runs business logic, accesses data and returns a response.",
+        "Observability explains what a production system is doing through structured logs, metrics and traces.",
+        "HTTP methods, URLs, headers and status codes form the foundation of web APIs."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Logging, Metrics and Tracing: Observability explains what a production system is doing through structured logs, metrics and traces."
+    },
+    "explanation": "<p><strong>What this means:</strong> Observability explains what a production system is doing through structured logs, metrics and traces.</p><p><strong>How to study it:</strong> In this Backend Development example, identify the input, the Logging, Metrics and Tracing rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>logger.info({ requestId, route, durationMs }, &quot;request complete&quot;);</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Backend Development example for Logging, Metrics and Tracing. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Logging, Metrics and Tracing example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Backend Development example for Logging, Metrics and Tracing. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Logging, Metrics and Tracing</h3><p><strong>What will you learn?</strong> In this lesson, you will learn observability explains what a production system is doing through structured logs, metrics and traces.</p><p><strong>Why is this useful?</strong> This Backend Development lesson shows how Logging, Metrics and Tracing applies and what its result means.</p><p><strong>How should you study?</strong> For Logging, Metrics and Tracing, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Backend Development example for Logging, Metrics and Tracing. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This protocol, SQL, or reference snippet is displayed as text; it is not executable JavaScript."
+  },
+  {
+    "id": "scaling",
+    "title": "Scalability and Architecture",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Scaling can involve caching, replicas, queues, horizontal processes, load balancing and partitioning.",
+    "learningPoints": [
+      "Explain the main idea of Backend Development: Scalability and Architecture and why it matters.",
+      "Identify the rule that applies to Backend Development: Scalability and Architecture and describe when it is useful.",
+      "Trace the Backend Development: Scalability and Architecture example and explain what each important part contributes.",
+      "Build a small Backend Development example for Scalability and Architecture. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Backend Development: Scalability and Architecture, then compare the results."
+    ],
+    "syntax": "Client → Load Balancer → API instances → Cache/Queue → Database",
+    "examples": [
+      {
+        "title": "Scalability and Architecture — practical example",
+        "code": "Client → Load Balancer → API instances → Cache/Queue → Database"
+      }
+    ],
+    "tryCode": "Client → Load Balancer → API instances → Cache/Queue → Database",
+    "mistakes": [
+      "In the Backend Development: Scalability and Architecture example, identify each step before adapting it.",
+      "For Backend Development: Scalability and Architecture, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Backend Development: Scalability and Architecture, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Backend Development: Scalability and Architecture for the problem it addresses, and explain why it fits.",
+      "For Backend Development: Scalability and Architecture, verify one typical case and one edge case.",
+      "When a test for Backend Development: Scalability and Architecture fails, use the error to guide one focused correction.",
+      "Adapt the Backend Development: Scalability and Architecture example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Scalability and Architecture in Backend Development?",
+      "options": [
+        "Queues move slow or retryable work outside the request path, such as emails, reports and image processing.",
+        "Scaling can involve caching, replicas, queues, horizontal processes, load balancing and partitioning.",
+        "Authentication identifies users through sessions, tokens or other credentials.",
+        "This approach changes styling only; it does not change the program's data or logic."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Scalability and Architecture: Scaling can involve caching, replicas, queues, horizontal processes, load balancing and partitioning."
+    },
+    "explanation": "<p><strong>What this means:</strong> Scaling can involve caching, replicas, queues, horizontal processes, load balancing and partitioning.</p><p><strong>How to study it:</strong> In this Backend Development example, identify the input, the Scalability and Architecture rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>Client → Load Balancer → API instances → Cache/Queue → Database</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Backend Development example for Scalability and Architecture. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Scalability and Architecture example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Backend Development example for Scalability and Architecture. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Scalability and Architecture</h3><p><strong>What will you learn?</strong> In this lesson, you will learn scaling can involve caching, replicas, queues, horizontal processes, load balancing and partitioning.</p><p><strong>Why is this useful?</strong> This Backend Development lesson shows how Scalability and Architecture applies and what its result means.</p><p><strong>How should you study?</strong> For Scalability and Architecture, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Backend Development example for Scalability and Architecture. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This protocol, SQL, or reference snippet is displayed as text; it is not executable JavaScript."
+  },
+  {
+    "id": "deployment",
+    "title": "Deployment and Reliability",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Production backends need environment configuration, health checks, graceful shutdowns, CI/CD, backups and rollback plans.",
+    "learningPoints": [
+      "Explain the main idea of Backend Development: Deployment and Reliability and why it matters.",
+      "Identify the rule that applies to Backend Development: Deployment and Reliability and describe when it is useful.",
+      "Trace the Backend Development: Deployment and Reliability example and explain what each important part contributes.",
+      "Build a small Backend Development example for Deployment and Reliability. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Backend Development: Deployment and Reliability, then compare the results."
+    ],
+    "syntax": "CI → Test → Build → Deploy → Health Check → Monitor",
+    "examples": [
+      {
+        "title": "Deployment and Reliability — practical example",
+        "code": "CI → Test → Build → Deploy → Health Check → Monitor"
+      }
+    ],
+    "tryCode": "CI → Test → Build → Deploy → Health Check → Monitor",
+    "mistakes": [
+      "In the Backend Development: Deployment and Reliability example, identify each step before adapting it.",
+      "For Backend Development: Deployment and Reliability, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Backend Development: Deployment and Reliability, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Backend Development: Deployment and Reliability for the problem it addresses, and explain why it fits.",
+      "For Backend Development: Deployment and Reliability, verify one typical case and one edge case.",
+      "When a test for Backend Development: Deployment and Reliability fails, use the error to guide one focused correction.",
+      "Adapt the Backend Development: Deployment and Reliability example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Deployment and Reliability in Backend Development?",
+      "options": [
+        "Production backends need environment configuration, health checks, graceful shutdowns, CI/CD, backups and rollback plans.",
+        "Caching stores frequently used results closer to the application or user.",
+        "Input validation protects business rules and prevents malformed data from reaching deeper layers.",
+        "This code does not execute. It only organizes content in the document."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Deployment and Reliability: Production backends need environment configuration, health checks, graceful shutdowns, CI/CD, backups and rollback plans."
+    },
+    "explanation": "<p><strong>What this means:</strong> Production backends need environment configuration, health checks, graceful shutdowns, CI/CD, backups and rollback plans.</p><p><strong>How to study it:</strong> In this Backend Development example, identify the input, the Deployment and Reliability rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>CI → Test → Build → Deploy → Health Check → Monitor</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Backend Development example for Deployment and Reliability. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Deployment and Reliability example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Backend Development example for Deployment and Reliability. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Deployment and Reliability</h3><p><strong>What will you learn?</strong> In this lesson, you will learn production backends need environment configuration, health checks, graceful shutdowns, ci/cd, backups and rollback plans.</p><p><strong>Why is this useful?</strong> This Backend Development lesson shows how Deployment and Reliability applies and what its result means.</p><p><strong>How should you study?</strong> For Deployment and Reliability, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Backend Development example for Deployment and Reliability. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This protocol, SQL, or reference snippet is displayed as text; it is not executable JavaScript."
+  }
+]

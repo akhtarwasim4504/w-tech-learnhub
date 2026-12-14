@@ -1,0 +1,660 @@
+[
+  {
+    "id": "basics",
+    "title": "Program Structure",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "C programs are compiled from source into machine code. Execution starts in main and functions organize behavior.",
+    "learningPoints": [
+      "Explain the main idea of C: Program Structure and why it matters.",
+      "Identify the rule that applies to C: Program Structure and describe when it is useful.",
+      "Trace the C: Program Structure example and explain what each important part contributes.",
+      "Build a small C Programming example for Program Structure. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C: Program Structure, then compare the results."
+    ],
+    "syntax": "#include <stdio.h>\nint main(void) { printf(\"Hello\\n\"); return 0; }",
+    "examples": [
+      {
+        "title": "Program Structure — practical example",
+        "code": "#include <stdio.h>\nint main(void) { printf(\"Hello\\n\"); return 0; }"
+      }
+    ],
+    "tryCode": "#include <stdio.h>\nint main(void) { printf(\"Hello\\n\"); return 0; }",
+    "mistakes": [
+      "In the C: Program Structure example, identify each step before adapting it.",
+      "For C: Program Structure, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C: Program Structure, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C: Program Structure for the problem it addresses, and explain why it fits.",
+      "For C: Program Structure, verify one typical case and one edge case.",
+      "When a test for C: Program Structure fails, use the error to guide one focused correction.",
+      "Adapt the C: Program Structure example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Program Structure in C?",
+      "options": [
+        "C provides integer, floating-point, character and derived types. Memory representation and size matter.",
+        "Functions provide reusable behavior with declared parameter and return types.",
+        "Pointers store memory addresses and enable indirect access, dynamic memory and efficient APIs.",
+        "C programs are compiled from source into machine code. Execution starts in main and functions organize behavior."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Program Structure: C programs are compiled from source into machine code. Execution starts in main and functions organize behavior."
+    },
+    "explanation": "<p><strong>What this means:</strong> C programs are compiled from source into machine code. Execution starts in main and functions organize behavior.</p><p><strong>How to study it:</strong> In this C example, identify the input, the Program Structure rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>#include &lt;stdio.h&gt;\nint main(void) { printf(&quot;Hello\\n&quot;); return 0; }</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C Programming example for Program Structure. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Program Structure example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C Programming example for Program Structure. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Program Structure</h3><p><strong>What will you learn?</strong> In this lesson, you will learn c programs are compiled from source into machine code. execution starts in main and functions organize behavior.</p><p><strong>Why is this useful?</strong> This C lesson shows how Program Structure applies and what its result means.</p><p><strong>How should you study?</strong> For Program Structure, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C Programming example for Program Structure. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "types",
+    "title": "Variables and Types",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "C provides integer, floating-point, character and derived types. Memory representation and size matter.",
+    "learningPoints": [
+      "Explain the main idea of C: Variables and Types and why it matters.",
+      "Identify the rule that applies to C: Variables and Types and describe when it is useful.",
+      "Trace the C: Variables and Types example and explain what each important part contributes.",
+      "Build a small C Programming example for Variables and Types. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C: Variables and Types, then compare the results."
+    ],
+    "syntax": "int age = 20;\ndouble price = 99.5;\nchar grade = 'A';",
+    "examples": [
+      {
+        "title": "Variables and Types — practical example",
+        "code": "int age = 20;\ndouble price = 99.5;\nchar grade = 'A';"
+      }
+    ],
+    "tryCode": "int age = 20;\ndouble price = 99.5;\nchar grade = 'A';",
+    "mistakes": [
+      "In the C: Variables and Types example, identify each step before adapting it.",
+      "For C: Variables and Types, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C: Variables and Types, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C: Variables and Types for the problem it addresses, and explain why it fits.",
+      "For C: Variables and Types, verify one typical case and one edge case.",
+      "When a test for C: Variables and Types fails, use the error to guide one focused correction.",
+      "Adapt the C: Variables and Types example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Variables and Types in C?",
+      "options": [
+        "stdio functions open, read, write and close files. File operations can fail and should be checked.",
+        "C permits low-level control but invalid memory access, signed overflow and lifetime mistakes can create undefined behavior.",
+        "C provides integer, floating-point, character and derived types. Memory representation and size matter.",
+        "Arrays store contiguous elements. C strings are null-terminated character arrays."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Variables and Types: C provides integer, floating-point, character and derived types. Memory representation and size matter."
+    },
+    "explanation": "<p><strong>What this means:</strong> C provides integer, floating-point, character and derived types. Memory representation and size matter.</p><p><strong>How to study it:</strong> In this C example, identify the input, the Variables and Types rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>int age = 20;\ndouble price = 99.5;\nchar grade = &#x27;A&#x27;;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C Programming example for Variables and Types. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Variables and Types example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C Programming example for Variables and Types. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Variables and Types</h3><p><strong>What will you learn?</strong> In this lesson, you will learn c provides integer, floating-point, character and derived types. memory representation and size matter.</p><p><strong>Why is this useful?</strong> This C lesson shows how Variables and Types applies and what its result means.</p><p><strong>How should you study?</strong> For Variables and Types, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C Programming example for Variables and Types. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "control",
+    "title": "Conditions and Loops",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "if, switch, for, while and do-while control program flow.",
+    "learningPoints": [
+      "Explain the main idea of C: Conditions and Loops and why it matters.",
+      "Identify the rule that applies to C: Conditions and Loops and describe when it is useful.",
+      "Trace the C: Conditions and Loops example and explain what each important part contributes.",
+      "Build a small C Programming example for Conditions and Loops. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C: Conditions and Loops, then compare the results."
+    ],
+    "syntax": "for (int i = 0; i < 5; ++i) {\n    printf(\"%d\\n\", i);\n}",
+    "examples": [
+      {
+        "title": "Conditions and Loops — practical example",
+        "code": "for (int i = 0; i < 5; ++i) {\n    printf(\"%d\\n\", i);\n}"
+      }
+    ],
+    "tryCode": "for (int i = 0; i < 5; ++i) {\n    printf(\"%d\\n\", i);\n}",
+    "mistakes": [
+      "In the C: Conditions and Loops example, identify each step before adapting it.",
+      "For C: Conditions and Loops, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C: Conditions and Loops, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C: Conditions and Loops for the problem it addresses, and explain why it fits.",
+      "For C: Conditions and Loops, verify one typical case and one edge case.",
+      "When a test for C: Conditions and Loops fails, use the error to guide one focused correction.",
+      "Adapt the C: Conditions and Loops example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Conditions and Loops in C?",
+      "options": [
+        "Functions provide reusable behavior with declared parameter and return types.",
+        "if, switch, for, while and do-while control program flow.",
+        "malloc, calloc, realloc and free manage heap memory. Every successful allocation needs a matching ownership plan.",
+        "Larger C projects benefit from Make or CMake, unit tests and reproducible compiler flags."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Conditions and Loops: if, switch, for, while and do-while control program flow."
+    },
+    "explanation": "<p><strong>What this means:</strong> if, switch, for, while and do-while control program flow.</p><p><strong>How to study it:</strong> In this C example, identify the input, the Conditions and Loops rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>for (int i = 0; i &lt; 5; ++i) {\n    printf(&quot;%d\\n&quot;, i);\n}</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C Programming example for Conditions and Loops. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Conditions and Loops example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C Programming example for Conditions and Loops. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Conditions and Loops</h3><p><strong>What will you learn?</strong> In this lesson, you will learn if, switch, for, while and do-while control program flow.</p><p><strong>Why is this useful?</strong> This C lesson shows how Conditions and Loops applies and what its result means.</p><p><strong>How should you study?</strong> For Conditions and Loops, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C Programming example for Conditions and Loops. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "functions",
+    "title": "Functions",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Functions provide reusable behavior with declared parameter and return types.",
+    "learningPoints": [
+      "Explain the main idea of C: Functions and why it matters.",
+      "Identify the rule that applies to C: Functions and describe when it is useful.",
+      "Trace the C: Functions example and explain what each important part contributes.",
+      "Build a small C Programming example for Functions. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C: Functions, then compare the results."
+    ],
+    "syntax": "int add(int a, int b) { return a + b; }",
+    "examples": [
+      {
+        "title": "Functions — practical example",
+        "code": "int add(int a, int b) { return a + b; }"
+      }
+    ],
+    "tryCode": "int add(int a, int b) { return a + b; }",
+    "mistakes": [
+      "In the C: Functions example, identify each step before adapting it.",
+      "For C: Functions, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C: Functions, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C: Functions for the problem it addresses, and explain why it fits.",
+      "For C: Functions, verify one typical case and one edge case.",
+      "When a test for C: Functions fails, use the error to guide one focused correction.",
+      "Adapt the C: Functions example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Functions in C?",
+      "options": [
+        "Functions provide reusable behavior with declared parameter and return types.",
+        "C can implement linked lists, stacks, queues, hash tables and trees using structs and pointers.",
+        "C provides integer, floating-point, character and derived types. Memory representation and size matter.",
+        "C programs are compiled from source into machine code. Execution starts in main and functions organize behavior."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Functions: Functions provide reusable behavior with declared parameter and return types."
+    },
+    "explanation": "<p><strong>What this means:</strong> Functions provide reusable behavior with declared parameter and return types.</p><p><strong>How to study it:</strong> In this C example, identify the input, the Functions rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>int add(int a, int b) { return a + b; }</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C Programming example for Functions. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Functions example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C Programming example for Functions. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Functions</h3><p><strong>What will you learn?</strong> In this lesson, you will learn functions provide reusable behavior with declared parameter and return types.</p><p><strong>Why is this useful?</strong> This C lesson shows how Functions applies and what its result means.</p><p><strong>How should you study?</strong> For Functions, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C Programming example for Functions. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "arrays",
+    "title": "Arrays and Strings",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Arrays store contiguous elements. C strings are null-terminated character arrays.",
+    "learningPoints": [
+      "Explain the main idea of C: Arrays and Strings and why it matters.",
+      "Identify the rule that applies to C: Arrays and Strings and describe when it is useful.",
+      "Trace the C: Arrays and Strings example and explain what each important part contributes.",
+      "Build a small C Programming example for Arrays and Strings. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C: Arrays and Strings, then compare the results."
+    ],
+    "syntax": "char name[20] = \"Wasim\";\nprintf(\"%s\\n\", name);",
+    "examples": [
+      {
+        "title": "Arrays and Strings — practical example",
+        "code": "char name[20] = \"Wasim\";\nprintf(\"%s\\n\", name);"
+      }
+    ],
+    "tryCode": "char name[20] = \"Wasim\";\nprintf(\"%s\\n\", name);",
+    "mistakes": [
+      "In the C: Arrays and Strings example, identify each step before adapting it.",
+      "For C: Arrays and Strings, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C: Arrays and Strings, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C: Arrays and Strings for the problem it addresses, and explain why it fits.",
+      "For C: Arrays and Strings, verify one typical case and one edge case.",
+      "When a test for C: Arrays and Strings fails, use the error to guide one focused correction.",
+      "Adapt the C: Arrays and Strings example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Arrays and Strings in C?",
+      "options": [
+        "Larger C projects benefit from Make or CMake, unit tests and reproducible compiler flags.",
+        "malloc, calloc, realloc and free manage heap memory. Every successful allocation needs a matching ownership plan.",
+        "C programs are compiled from source into machine code. Execution starts in main and functions organize behavior.",
+        "Arrays store contiguous elements. C strings are null-terminated character arrays."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Arrays and Strings: Arrays store contiguous elements. C strings are null-terminated character arrays."
+    },
+    "explanation": "<p><strong>What this means:</strong> Arrays store contiguous elements. C strings are null-terminated character arrays.</p><p><strong>How to study it:</strong> In this C example, identify the input, the Arrays and Strings rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>char name[20] = &quot;Wasim&quot;;\nprintf(&quot;%s\\n&quot;, name);</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C Programming example for Arrays and Strings. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Arrays and Strings example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C Programming example for Arrays and Strings. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Arrays and Strings</h3><p><strong>What will you learn?</strong> In this lesson, you will learn arrays store contiguous elements. c strings are null-terminated character arrays.</p><p><strong>Why is this useful?</strong> This C lesson shows how Arrays and Strings applies and what its result means.</p><p><strong>How should you study?</strong> For Arrays and Strings, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C Programming example for Arrays and Strings. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "pointers",
+    "title": "Pointers",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Pointers store memory addresses and enable indirect access, dynamic memory and efficient APIs.",
+    "learningPoints": [
+      "Explain the main idea of C: Pointers and why it matters.",
+      "Identify the rule that applies to C: Pointers and describe when it is useful.",
+      "Trace the C: Pointers example and explain what each important part contributes.",
+      "Build a small C Programming example for Pointers. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C: Pointers, then compare the results."
+    ],
+    "syntax": "int value = 10;\nint *p = &value;\n*p = 20;",
+    "examples": [
+      {
+        "title": "Pointers — practical example",
+        "code": "int value = 10;\nint *p = &value;\n*p = 20;"
+      }
+    ],
+    "tryCode": "int value = 10;\nint *p = &value;\n*p = 20;",
+    "mistakes": [
+      "In the C: Pointers example, identify each step before adapting it.",
+      "For C: Pointers, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C: Pointers, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C: Pointers for the problem it addresses, and explain why it fits.",
+      "For C: Pointers, verify one typical case and one edge case.",
+      "When a test for C: Pointers fails, use the error to guide one focused correction.",
+      "Adapt the C: Pointers example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Pointers in C?",
+      "options": [
+        "C permits low-level control but invalid memory access, signed overflow and lifetime mistakes can create undefined behavior.",
+        "stdio functions open, read, write and close files. File operations can fail and should be checked.",
+        "Pointers store memory addresses and enable indirect access, dynamic memory and efficient APIs.",
+        "This code does not execute. It only organizes content in the document."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Pointers: Pointers store memory addresses and enable indirect access, dynamic memory and efficient APIs."
+    },
+    "explanation": "<p><strong>What this means:</strong> Pointers store memory addresses and enable indirect access, dynamic memory and efficient APIs.</p><p><strong>How to study it:</strong> In this C example, identify the input, the Pointers rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>int value = 10;\nint *p = &amp;value;\n*p = 20;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C Programming example for Pointers. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Pointers example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C Programming example for Pointers. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Pointers</h3><p><strong>What will you learn?</strong> In this lesson, you will learn pointers store memory addresses and enable indirect access, dynamic memory and efficient apis.</p><p><strong>Why is this useful?</strong> This C lesson shows how Pointers applies and what its result means.</p><p><strong>How should you study?</strong> For Pointers, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C Programming example for Pointers. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "structs",
+    "title": "Structs and Enums",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "struct groups related fields, while enum names a set of integer constants.",
+    "learningPoints": [
+      "Explain the main idea of C: Structs and Enums and why it matters.",
+      "Identify the rule that applies to C: Structs and Enums and describe when it is useful.",
+      "Trace the C: Structs and Enums example and explain what each important part contributes.",
+      "Build a small C Programming example for Structs and Enums. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C: Structs and Enums, then compare the results."
+    ],
+    "syntax": "struct User { char name[32]; int age; };\nstruct User u = {\"Wasim\",20};",
+    "examples": [
+      {
+        "title": "Structs and Enums — practical example",
+        "code": "struct User { char name[32]; int age; };\nstruct User u = {\"Wasim\",20};"
+      }
+    ],
+    "tryCode": "struct User { char name[32]; int age; };\nstruct User u = {\"Wasim\",20};",
+    "mistakes": [
+      "In the C: Structs and Enums example, identify each step before adapting it.",
+      "For C: Structs and Enums, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C: Structs and Enums, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C: Structs and Enums for the problem it addresses, and explain why it fits.",
+      "For C: Structs and Enums, verify one typical case and one edge case.",
+      "When a test for C: Structs and Enums fails, use the error to guide one focused correction.",
+      "Adapt the C: Structs and Enums example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Structs and Enums in C?",
+      "options": [
+        "This approach changes styling only; it does not change the program's data or logic.",
+        "struct groups related fields, while enum names a set of integer constants.",
+        "if, switch, for, while and do-while control program flow.",
+        "C programs are compiled from source into machine code. Execution starts in main and functions organize behavior."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Structs and Enums: struct groups related fields, while enum names a set of integer constants."
+    },
+    "explanation": "<p><strong>What this means:</strong> struct groups related fields, while enum names a set of integer constants.</p><p><strong>How to study it:</strong> In this C example, identify the input, the Structs and Enums rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>struct User { char name[32]; int age; };\nstruct User u = {&quot;Wasim&quot;,20};</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C Programming example for Structs and Enums. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Structs and Enums example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C Programming example for Structs and Enums. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Structs and Enums</h3><p><strong>What will you learn?</strong> In this lesson, you will learn struct groups related fields, while enum names a set of integer constants.</p><p><strong>Why is this useful?</strong> This C lesson shows how Structs and Enums applies and what its result means.</p><p><strong>How should you study?</strong> For Structs and Enums, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C Programming example for Structs and Enums. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "memory",
+    "title": "Dynamic Memory",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "malloc, calloc, realloc and free manage heap memory. Every successful allocation needs a matching ownership plan.",
+    "learningPoints": [
+      "Explain the main idea of C: Dynamic Memory and why it matters.",
+      "Identify the rule that applies to C: Dynamic Memory and describe when it is useful.",
+      "Trace the C: Dynamic Memory example and explain what each important part contributes.",
+      "Build a small C Programming example for Dynamic Memory. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C: Dynamic Memory, then compare the results."
+    ],
+    "syntax": "int *a = malloc(5 * sizeof *a);\nif (a) { /* use a */ free(a); }",
+    "examples": [
+      {
+        "title": "Dynamic Memory — practical example",
+        "code": "int *a = malloc(5 * sizeof *a);\nif (a) { /* use a */ free(a); }"
+      }
+    ],
+    "tryCode": "int *a = malloc(5 * sizeof *a);\nif (a) { /* use a */ free(a); }",
+    "mistakes": [
+      "In the C: Dynamic Memory example, identify each step before adapting it.",
+      "For C: Dynamic Memory, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C: Dynamic Memory, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C: Dynamic Memory for the problem it addresses, and explain why it fits.",
+      "For C: Dynamic Memory, verify one typical case and one edge case.",
+      "When a test for C: Dynamic Memory fails, use the error to guide one focused correction.",
+      "Adapt the C: Dynamic Memory example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Dynamic Memory in C?",
+      "options": [
+        "malloc, calloc, realloc and free manage heap memory. Every successful allocation needs a matching ownership plan.",
+        "Pointers store memory addresses and enable indirect access, dynamic memory and efficient APIs.",
+        "C programs are compiled from source into machine code. Execution starts in main and functions organize behavior.",
+        "C provides integer, floating-point, character and derived types. Memory representation and size matter."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Dynamic Memory: malloc, calloc, realloc and free manage heap memory. Every successful allocation needs a matching ownership plan."
+    },
+    "explanation": "<p><strong>What this means:</strong> malloc, calloc, realloc and free manage heap memory. Every successful allocation needs a matching ownership plan.</p><p><strong>How to study it:</strong> In this C example, identify the input, the Dynamic Memory rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>int *a = malloc(5 * sizeof *a);\nif (a) { /* use a */ free(a); }</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C Programming example for Dynamic Memory. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Dynamic Memory example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C Programming example for Dynamic Memory. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Dynamic Memory</h3><p><strong>What will you learn?</strong> In this lesson, you will learn malloc, calloc, realloc and free manage heap memory. every successful allocation needs a matching ownership plan.</p><p><strong>Why is this useful?</strong> This C lesson shows how Dynamic Memory applies and what its result means.</p><p><strong>How should you study?</strong> For Dynamic Memory, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C Programming example for Dynamic Memory. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "files",
+    "title": "File I/O",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "stdio functions open, read, write and close files. File operations can fail and should be checked.",
+    "learningPoints": [
+      "Explain the main idea of C: File I/O and why it matters.",
+      "Identify the rule that applies to C: File I/O and describe when it is useful.",
+      "Trace the C: File I/O example and explain what each important part contributes.",
+      "Build a small C Programming example for File I/O. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C: File I/O, then compare the results."
+    ],
+    "syntax": "FILE *f = fopen(\"notes.txt\", \"r\");\nif (f) { /* read */ fclose(f); }",
+    "examples": [
+      {
+        "title": "File I/O — practical example",
+        "code": "FILE *f = fopen(\"notes.txt\", \"r\");\nif (f) { /* read */ fclose(f); }"
+      }
+    ],
+    "tryCode": "FILE *f = fopen(\"notes.txt\", \"r\");\nif (f) { /* read */ fclose(f); }",
+    "mistakes": [
+      "In the C: File I/O example, identify each step before adapting it.",
+      "For C: File I/O, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C: File I/O, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C: File I/O for the problem it addresses, and explain why it fits.",
+      "For C: File I/O, verify one typical case and one edge case.",
+      "When a test for C: File I/O fails, use the error to guide one focused correction.",
+      "Adapt the C: File I/O example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of File I/O in C?",
+      "options": [
+        "The preprocessor handles includes, macros and conditional compilation before compilation.",
+        "Function pointers allow callbacks, strategy patterns and generic algorithms.",
+        "Larger C projects benefit from Make or CMake, unit tests and reproducible compiler flags.",
+        "stdio functions open, read, write and close files. File operations can fail and should be checked."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of File I/O: stdio functions open, read, write and close files. File operations can fail and should be checked."
+    },
+    "explanation": "<p><strong>What this means:</strong> stdio functions open, read, write and close files. File operations can fail and should be checked.</p><p><strong>How to study it:</strong> In this C example, identify the input, the File I/O rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>FILE *f = fopen(&quot;notes.txt&quot;, &quot;r&quot;);\nif (f) { /* read */ fclose(f); }</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C Programming example for File I/O. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the File I/O example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C Programming example for File I/O. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to File I/O</h3><p><strong>What will you learn?</strong> In this lesson, you will learn stdio functions open, read, write and close files. file operations can fail and should be checked.</p><p><strong>Why is this useful?</strong> This C lesson shows how File I/O applies and what its result means.</p><p><strong>How should you study?</strong> For File I/O, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C Programming example for File I/O. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "preprocessor",
+    "title": "Preprocessor and Headers",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "The preprocessor handles includes, macros and conditional compilation before compilation.",
+    "learningPoints": [
+      "Explain the main idea of C: Preprocessor and Headers and why it matters.",
+      "Identify the rule that applies to C: Preprocessor and Headers and describe when it is useful.",
+      "Trace the C: Preprocessor and Headers example and explain what each important part contributes.",
+      "Build a small C Programming example for Preprocessor and Headers. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C: Preprocessor and Headers, then compare the results."
+    ],
+    "syntax": "#ifndef USER_H\n#define USER_H\nstruct User;\n#endif",
+    "examples": [
+      {
+        "title": "Preprocessor and Headers — practical example",
+        "code": "#ifndef USER_H\n#define USER_H\nstruct User;\n#endif"
+      }
+    ],
+    "tryCode": "#ifndef USER_H\n#define USER_H\nstruct User;\n#endif",
+    "mistakes": [
+      "In the C: Preprocessor and Headers example, identify each step before adapting it.",
+      "For C: Preprocessor and Headers, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C: Preprocessor and Headers, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C: Preprocessor and Headers for the problem it addresses, and explain why it fits.",
+      "For C: Preprocessor and Headers, verify one typical case and one edge case.",
+      "When a test for C: Preprocessor and Headers fails, use the error to guide one focused correction.",
+      "Adapt the C: Preprocessor and Headers example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Preprocessor and Headers in C?",
+      "options": [
+        "This code does not execute. It only organizes content in the document.",
+        "Functions provide reusable behavior with declared parameter and return types.",
+        "The preprocessor handles includes, macros and conditional compilation before compilation.",
+        "C permits low-level control but invalid memory access, signed overflow and lifetime mistakes can create undefined behavior."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Preprocessor and Headers: The preprocessor handles includes, macros and conditional compilation before compilation."
+    },
+    "explanation": "<p><strong>What this means:</strong> The preprocessor handles includes, macros and conditional compilation before compilation.</p><p><strong>How to study it:</strong> In this C example, identify the input, the Preprocessor and Headers rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>#ifndef USER_H\n#define USER_H\nstruct User;\n#endif</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C Programming example for Preprocessor and Headers. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Preprocessor and Headers example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C Programming example for Preprocessor and Headers. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Preprocessor and Headers</h3><p><strong>What will you learn?</strong> In this lesson, you will learn the preprocessor handles includes, macros and conditional compilation before compilation.</p><p><strong>Why is this useful?</strong> This C lesson shows how Preprocessor and Headers applies and what its result means.</p><p><strong>How should you study?</strong> For Preprocessor and Headers, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C Programming example for Preprocessor and Headers. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "data-structures",
+    "title": "Data Structures",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "C can implement linked lists, stacks, queues, hash tables and trees using structs and pointers.",
+    "learningPoints": [
+      "Explain the main idea of C: Data Structures and why it matters.",
+      "Identify the rule that applies to C: Data Structures and describe when it is useful.",
+      "Trace the C: Data Structures example and explain what each important part contributes.",
+      "Build a small C Programming example for Data Structures. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C: Data Structures, then compare the results."
+    ],
+    "syntax": "typedef struct Node { int value; struct Node *next; } Node;",
+    "examples": [
+      {
+        "title": "Data Structures — practical example",
+        "code": "typedef struct Node { int value; struct Node *next; } Node;"
+      }
+    ],
+    "tryCode": "typedef struct Node { int value; struct Node *next; } Node;",
+    "mistakes": [
+      "In the C: Data Structures example, identify each step before adapting it.",
+      "For C: Data Structures, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C: Data Structures, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C: Data Structures for the problem it addresses, and explain why it fits.",
+      "For C: Data Structures, verify one typical case and one edge case.",
+      "When a test for C: Data Structures fails, use the error to guide one focused correction.",
+      "Adapt the C: Data Structures example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Data Structures in C?",
+      "options": [
+        "Function pointers allow callbacks, strategy patterns and generic algorithms.",
+        "C can implement linked lists, stacks, queues, hash tables and trees using structs and pointers.",
+        "This approach changes styling only; it does not change the program's data or logic.",
+        "Arrays store contiguous elements. C strings are null-terminated character arrays."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Data Structures: C can implement linked lists, stacks, queues, hash tables and trees using structs and pointers."
+    },
+    "explanation": "<p><strong>What this means:</strong> C can implement linked lists, stacks, queues, hash tables and trees using structs and pointers.</p><p><strong>How to study it:</strong> In this C example, identify the input, the Data Structures rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>typedef struct Node { int value; struct Node *next; } Node;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C Programming example for Data Structures. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Data Structures example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C Programming example for Data Structures. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Data Structures</h3><p><strong>What will you learn?</strong> In this lesson, you will learn c can implement linked lists, stacks, queues, hash tables and trees using structs and pointers.</p><p><strong>Why is this useful?</strong> This C lesson shows how Data Structures applies and what its result means.</p><p><strong>How should you study?</strong> For Data Structures, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C Programming example for Data Structures. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "function-pointers",
+    "title": "Function Pointers",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Function pointers allow callbacks, strategy patterns and generic algorithms.",
+    "learningPoints": [
+      "Explain the main idea of C: Function Pointers and why it matters.",
+      "Identify the rule that applies to C: Function Pointers and describe when it is useful.",
+      "Trace the C: Function Pointers example and explain what each important part contributes.",
+      "Build a small C Programming example for Function Pointers. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C: Function Pointers, then compare the results."
+    ],
+    "syntax": "int compare(int a,int b){ return a-b; }\nint (*cmp)(int,int) = compare;",
+    "examples": [
+      {
+        "title": "Function Pointers — practical example",
+        "code": "int compare(int a,int b){ return a-b; }\nint (*cmp)(int,int) = compare;"
+      }
+    ],
+    "tryCode": "int compare(int a,int b){ return a-b; }\nint (*cmp)(int,int) = compare;",
+    "mistakes": [
+      "In the C: Function Pointers example, identify each step before adapting it.",
+      "For C: Function Pointers, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C: Function Pointers, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C: Function Pointers for the problem it addresses, and explain why it fits.",
+      "For C: Function Pointers, verify one typical case and one edge case.",
+      "When a test for C: Function Pointers fails, use the error to guide one focused correction.",
+      "Adapt the C: Function Pointers example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Function Pointers in C?",
+      "options": [
+        "Function pointers allow callbacks, strategy patterns and generic algorithms.",
+        "C provides integer, floating-point, character and derived types. Memory representation and size matter.",
+        "The preprocessor handles includes, macros and conditional compilation before compilation.",
+        "C programs are compiled from source into machine code. Execution starts in main and functions organize behavior."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Function Pointers: Function pointers allow callbacks, strategy patterns and generic algorithms."
+    },
+    "explanation": "<p><strong>What this means:</strong> Function pointers allow callbacks, strategy patterns and generic algorithms.</p><p><strong>How to study it:</strong> In this C example, identify the input, the Function Pointers rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>int compare(int a,int b){ return a-b; }\nint (*cmp)(int,int) = compare;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C Programming example for Function Pointers. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Function Pointers example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C Programming example for Function Pointers. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Function Pointers</h3><p><strong>What will you learn?</strong> In this lesson, you will learn function pointers allow callbacks, strategy patterns and generic algorithms.</p><p><strong>Why is this useful?</strong> This C lesson shows how Function Pointers applies and what its result means.</p><p><strong>How should you study?</strong> For Function Pointers, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C Programming example for Function Pointers. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "undefined",
+    "title": "Undefined Behavior and Safety",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "C permits low-level control but invalid memory access, signed overflow and lifetime mistakes can create undefined behavior.",
+    "learningPoints": [
+      "Explain the main idea of C: Undefined Behavior and Safety and why it matters.",
+      "Identify the rule that applies to C: Undefined Behavior and Safety and describe when it is useful.",
+      "Trace the C: Undefined Behavior and Safety example and explain what each important part contributes.",
+      "Build a small C Programming example for Undefined Behavior and Safety. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C: Undefined Behavior and Safety, then compare the results."
+    ],
+    "syntax": "// build with: cc -Wall -Wextra -fsanitize=address,undefined main.c",
+    "examples": [
+      {
+        "title": "Undefined Behavior and Safety — practical example",
+        "code": "// build with: cc -Wall -Wextra -fsanitize=address,undefined main.c"
+      }
+    ],
+    "tryCode": "// build with: cc -Wall -Wextra -fsanitize=address,undefined main.c",
+    "mistakes": [
+      "In the C: Undefined Behavior and Safety example, identify each step before adapting it.",
+      "For C: Undefined Behavior and Safety, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C: Undefined Behavior and Safety, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C: Undefined Behavior and Safety for the problem it addresses, and explain why it fits.",
+      "For C: Undefined Behavior and Safety, verify one typical case and one edge case.",
+      "When a test for C: Undefined Behavior and Safety fails, use the error to guide one focused correction.",
+      "Adapt the C: Undefined Behavior and Safety example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Undefined Behavior and Safety in C?",
+      "options": [
+        "Arrays store contiguous elements. C strings are null-terminated character arrays.",
+        "This approach changes styling only; it does not change the program's data or logic.",
+        "stdio functions open, read, write and close files. File operations can fail and should be checked.",
+        "C permits low-level control but invalid memory access, signed overflow and lifetime mistakes can create undefined behavior."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Undefined Behavior and Safety: C permits low-level control but invalid memory access, signed overflow and lifetime mistakes can create undefined behavior."
+    },
+    "explanation": "<p><strong>What this means:</strong> C permits low-level control but invalid memory access, signed overflow and lifetime mistakes can create undefined behavior.</p><p><strong>How to study it:</strong> In this C example, identify the input, the Undefined Behavior and Safety rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>// build with: cc -Wall -Wextra -fsanitize=address,undefined main.c</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C Programming example for Undefined Behavior and Safety. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Undefined Behavior and Safety example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C Programming example for Undefined Behavior and Safety. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Undefined Behavior and Safety</h3><p><strong>What will you learn?</strong> In this lesson, you will learn c permits low-level control but invalid memory access, signed overflow and lifetime mistakes can create undefined behavior.</p><p><strong>Why is this useful?</strong> This C lesson shows how Undefined Behavior and Safety applies and what its result means.</p><p><strong>How should you study?</strong> For Undefined Behavior and Safety, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C Programming example for Undefined Behavior and Safety. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "build",
+    "title": "Build Systems and Testing",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Larger C projects benefit from Make or CMake, unit tests and reproducible compiler flags.",
+    "learningPoints": [
+      "Explain the main idea of C: Build Systems and Testing and why it matters.",
+      "Identify the rule that applies to C: Build Systems and Testing and describe when it is useful.",
+      "Trace the C: Build Systems and Testing example and explain what each important part contributes.",
+      "Build a small C Programming example for Build Systems and Testing. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C: Build Systems and Testing, then compare the results."
+    ],
+    "syntax": "cmake -S . -B build\ncmake --build build\nctest --test-dir build",
+    "examples": [
+      {
+        "title": "Build Systems and Testing — practical example",
+        "code": "cmake -S . -B build\ncmake --build build\nctest --test-dir build"
+      }
+    ],
+    "tryCode": "cmake -S . -B build\ncmake --build build\nctest --test-dir build",
+    "mistakes": [
+      "In the C: Build Systems and Testing example, identify each step before adapting it.",
+      "For C: Build Systems and Testing, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C: Build Systems and Testing, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C: Build Systems and Testing for the problem it addresses, and explain why it fits.",
+      "For C: Build Systems and Testing, verify one typical case and one edge case.",
+      "When a test for C: Build Systems and Testing fails, use the error to guide one focused correction.",
+      "Adapt the C: Build Systems and Testing example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Build Systems and Testing in C?",
+      "options": [
+        "Functions provide reusable behavior with declared parameter and return types.",
+        "This code does not execute. It only organizes content in the document.",
+        "Larger C projects benefit from Make or CMake, unit tests and reproducible compiler flags.",
+        "malloc, calloc, realloc and free manage heap memory. Every successful allocation needs a matching ownership plan."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Build Systems and Testing: Larger C projects benefit from Make or CMake, unit tests and reproducible compiler flags."
+    },
+    "explanation": "<p><strong>What this means:</strong> Larger C projects benefit from Make or CMake, unit tests and reproducible compiler flags.</p><p><strong>How to study it:</strong> In this C example, identify the input, the Build Systems and Testing rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>cmake -S . -B build\ncmake --build build\nctest --test-dir build</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C Programming example for Build Systems and Testing. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Build Systems and Testing example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C Programming example for Build Systems and Testing. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Build Systems and Testing</h3><p><strong>What will you learn?</strong> In this lesson, you will learn larger c projects benefit from make or cmake, unit tests and reproducible compiler flags.</p><p><strong>Why is this useful?</strong> This C lesson shows how Build Systems and Testing applies and what its result means.</p><p><strong>How should you study?</strong> For Build Systems and Testing, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C Programming example for Build Systems and Testing. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  }
+]

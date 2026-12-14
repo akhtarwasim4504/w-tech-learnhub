@@ -1,0 +1,1861 @@
+[
+  {
+    "type": "course",
+    "course": "HTML",
+    "courseKey": "html",
+    "title": "HTML",
+    "url": "courses/html-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "HTML",
+    "courseKey": "html",
+    "title": "HTML Introduction",
+    "lessonId": "introduction",
+    "url": "courses/html-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "HTML",
+    "courseKey": "html",
+    "title": "What is HTML?",
+    "lessonId": "what-is-html",
+    "url": "courses/html-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "HTML",
+    "courseKey": "html",
+    "title": "HTML Editors",
+    "lessonId": "editors",
+    "url": "courses/html-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "HTML",
+    "courseKey": "html",
+    "title": "HTML DOCTYPE",
+    "lessonId": "doctype",
+    "url": "courses/html-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "HTML",
+    "courseKey": "html",
+    "title": "HTML Page Structure",
+    "lessonId": "page-structure",
+    "url": "courses/html-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "HTML",
+    "courseKey": "html",
+    "title": "HTML Styles",
+    "lessonId": "styles",
+    "url": "courses/html-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "HTML",
+    "courseKey": "html",
+    "title": "HTML Colors",
+    "lessonId": "colors",
+    "url": "courses/html-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "HTML",
+    "courseKey": "html",
+    "title": "HTML Comments",
+    "lessonId": "comments",
+    "url": "courses/html-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "HTML",
+    "courseKey": "html",
+    "title": "Semantic HTML",
+    "lessonId": "semantic",
+    "url": "courses/html-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "HTML",
+    "courseKey": "html",
+    "title": "HTML Header",
+    "lessonId": "header",
+    "url": "courses/html-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "HTML",
+    "courseKey": "html",
+    "title": "HTML Footer",
+    "lessonId": "footer",
+    "url": "courses/html-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "HTML",
+    "courseKey": "html",
+    "title": "HTML Navigation",
+    "lessonId": "nav",
+    "url": "courses/html-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "HTML",
+    "courseKey": "html",
+    "title": "HTML Section",
+    "lessonId": "section",
+    "url": "courses/html-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "HTML",
+    "courseKey": "html",
+    "title": "HTML Article",
+    "lessonId": "article",
+    "url": "courses/html-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "HTML",
+    "courseKey": "html",
+    "title": "HTML Aside",
+    "lessonId": "aside",
+    "url": "courses/html-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "HTML",
+    "courseKey": "html",
+    "title": "HTML Figure",
+    "lessonId": "figure",
+    "url": "courses/html-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "HTML",
+    "courseKey": "html",
+    "title": "Responsive HTML",
+    "lessonId": "responsive",
+    "url": "courses/html-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "HTML",
+    "courseKey": "html",
+    "title": "Viewport Meta Tag",
+    "lessonId": "viewport",
+    "url": "courses/html-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "HTML",
+    "courseKey": "html",
+    "title": "HTML Iframes",
+    "lessonId": "iframes",
+    "url": "courses/html-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "HTML",
+    "courseKey": "html",
+    "title": "HTML Entities",
+    "lessonId": "entities",
+    "url": "courses/html-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "HTML",
+    "courseKey": "html",
+    "title": "HTML Symbols",
+    "lessonId": "symbols",
+    "url": "courses/html-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "HTML",
+    "courseKey": "html",
+    "title": "URL Encoding",
+    "lessonId": "url-encoding",
+    "url": "courses/html-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "HTML",
+    "courseKey": "html",
+    "title": "Character Encoding",
+    "lessonId": "character-sets",
+    "url": "courses/html-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "HTML",
+    "courseKey": "html",
+    "title": "HTML Canvas",
+    "lessonId": "canvas",
+    "url": "courses/html-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "HTML",
+    "courseKey": "html",
+    "title": "HTML SVG",
+    "lessonId": "svg",
+    "url": "courses/html-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "HTML",
+    "courseKey": "html",
+    "title": "Web Storage",
+    "lessonId": "web-storage",
+    "url": "courses/html-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "HTML",
+    "courseKey": "html",
+    "title": "Geolocation API",
+    "lessonId": "geolocation",
+    "url": "courses/html-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "HTML",
+    "courseKey": "html",
+    "title": "Drag and Drop API",
+    "lessonId": "drag-drop",
+    "url": "courses/html-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "HTML",
+    "courseKey": "html",
+    "title": "Web Workers",
+    "lessonId": "web-workers",
+    "url": "courses/html-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "HTML",
+    "courseKey": "html",
+    "title": "Web APIs",
+    "lessonId": "web-apis",
+    "url": "courses/html-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "HTML",
+    "courseKey": "html",
+    "title": "HTML Accessibility",
+    "lessonId": "accessibility",
+    "url": "courses/html-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "HTML",
+    "courseKey": "html",
+    "title": "ARIA",
+    "lessonId": "aria",
+    "url": "courses/html-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "HTML",
+    "courseKey": "html",
+    "title": "Accessible Forms",
+    "lessonId": "accessible-forms",
+    "url": "courses/html-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "HTML",
+    "courseKey": "html",
+    "title": "HTML Picture",
+    "lessonId": "picture",
+    "url": "courses/html-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "HTML",
+    "courseKey": "html",
+    "title": "Form Validation and Submission",
+    "lessonId": "form-attributes",
+    "url": "courses/html-course.html"
+  },
+  {
+    "type": "course",
+    "course": "CSS",
+    "courseKey": "css",
+    "title": "CSS",
+    "url": "courses/css-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "CSS",
+    "courseKey": "css",
+    "title": "Selectors and Specificity",
+    "lessonId": "selectors",
+    "url": "courses/css-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "CSS",
+    "courseKey": "css",
+    "title": "Box Model",
+    "lessonId": "box-model",
+    "url": "courses/css-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "CSS",
+    "courseKey": "css",
+    "title": "Colors and Units",
+    "lessonId": "colors-units",
+    "url": "courses/css-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "CSS",
+    "courseKey": "css",
+    "title": "Typography",
+    "lessonId": "typography",
+    "url": "courses/css-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "CSS",
+    "courseKey": "css",
+    "title": "Flexbox",
+    "lessonId": "flexbox",
+    "url": "courses/css-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "CSS",
+    "courseKey": "css",
+    "title": "CSS Grid",
+    "lessonId": "grid",
+    "url": "courses/css-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "CSS",
+    "courseKey": "css",
+    "title": "Positioning and Stacking",
+    "lessonId": "position",
+    "url": "courses/css-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "CSS",
+    "courseKey": "css",
+    "title": "Responsive Design",
+    "lessonId": "responsive",
+    "url": "courses/css-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "CSS",
+    "courseKey": "css",
+    "title": "Custom Properties",
+    "lessonId": "custom-properties",
+    "url": "courses/css-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "CSS",
+    "courseKey": "css",
+    "title": "Transitions and Motion",
+    "lessonId": "transitions",
+    "url": "courses/css-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "CSS",
+    "courseKey": "css",
+    "title": "Pseudo-classes and Pseudo-elements",
+    "lessonId": "pseudo",
+    "url": "courses/css-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "CSS",
+    "courseKey": "css",
+    "title": "Accessible CSS",
+    "lessonId": "accessibility",
+    "url": "courses/css-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "CSS",
+    "courseKey": "css",
+    "title": "CSS Architecture",
+    "lessonId": "architecture",
+    "url": "courses/css-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "CSS",
+    "courseKey": "css",
+    "title": "Container Queries",
+    "lessonId": "container-queries",
+    "url": "courses/css-course.html"
+  },
+  {
+    "type": "course",
+    "course": "JavaScript",
+    "courseKey": "javascript",
+    "title": "JavaScript",
+    "url": "courses/javascript-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "JavaScript",
+    "courseKey": "javascript",
+    "title": "Variables and Types",
+    "lessonId": "variables",
+    "url": "courses/javascript-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "JavaScript",
+    "courseKey": "javascript",
+    "title": "Operators and Coercion",
+    "lessonId": "operators",
+    "url": "courses/javascript-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "JavaScript",
+    "courseKey": "javascript",
+    "title": "Conditions and Control Flow",
+    "lessonId": "conditions",
+    "url": "courses/javascript-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "JavaScript",
+    "courseKey": "javascript",
+    "title": "Functions and Scope",
+    "lessonId": "functions",
+    "url": "courses/javascript-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "JavaScript",
+    "courseKey": "javascript",
+    "title": "Arrays and Objects",
+    "lessonId": "arrays-objects",
+    "url": "courses/javascript-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "JavaScript",
+    "courseKey": "javascript",
+    "title": "DOM Selection and Updates",
+    "lessonId": "dom",
+    "url": "courses/javascript-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "JavaScript",
+    "courseKey": "javascript",
+    "title": "Events",
+    "lessonId": "events",
+    "url": "courses/javascript-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "JavaScript",
+    "courseKey": "javascript",
+    "title": "Forms and Validation",
+    "lessonId": "forms",
+    "url": "courses/javascript-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "JavaScript",
+    "courseKey": "javascript",
+    "title": "Promises and Async/Await",
+    "lessonId": "async",
+    "url": "courses/javascript-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "JavaScript",
+    "courseKey": "javascript",
+    "title": "Modules and Tooling",
+    "lessonId": "modules",
+    "url": "courses/javascript-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "JavaScript",
+    "courseKey": "javascript",
+    "title": "Browser Storage",
+    "lessonId": "storage",
+    "url": "courses/javascript-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "JavaScript",
+    "courseKey": "javascript",
+    "title": "Classes and Prototypes",
+    "lessonId": "classes",
+    "url": "courses/javascript-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "JavaScript",
+    "courseKey": "javascript",
+    "title": "Testing and Debugging",
+    "lessonId": "testing",
+    "url": "courses/javascript-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "JavaScript",
+    "courseKey": "javascript",
+    "title": "Performance Optimization",
+    "lessonId": "performance",
+    "url": "courses/javascript-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "JavaScript",
+    "courseKey": "javascript",
+    "title": "Web Security Basics",
+    "lessonId": "security",
+    "url": "courses/javascript-course.html"
+  },
+  {
+    "type": "course",
+    "course": "Python",
+    "courseKey": "python",
+    "title": "Python",
+    "url": "courses/python-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Python",
+    "courseKey": "python",
+    "title": "Syntax and Variables",
+    "lessonId": "syntax",
+    "url": "courses/python-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Python",
+    "courseKey": "python",
+    "title": "Data Types",
+    "lessonId": "types",
+    "url": "courses/python-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Python",
+    "courseKey": "python",
+    "title": "Conditions",
+    "lessonId": "conditions",
+    "url": "courses/python-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Python",
+    "courseKey": "python",
+    "title": "Loops",
+    "lessonId": "loops",
+    "url": "courses/python-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Python",
+    "courseKey": "python",
+    "title": "Lists, Tuples, Sets and Dictionaries",
+    "lessonId": "collections",
+    "url": "courses/python-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Python",
+    "courseKey": "python",
+    "title": "Functions",
+    "lessonId": "functions",
+    "url": "courses/python-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Python",
+    "courseKey": "python",
+    "title": "Comprehensions",
+    "lessonId": "comprehensions",
+    "url": "courses/python-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Python",
+    "courseKey": "python",
+    "title": "Modules and Packages",
+    "lessonId": "modules",
+    "url": "courses/python-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Python",
+    "courseKey": "python",
+    "title": "Files and Paths",
+    "lessonId": "files",
+    "url": "courses/python-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Python",
+    "courseKey": "python",
+    "title": "Exceptions",
+    "lessonId": "exceptions",
+    "url": "courses/python-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Python",
+    "courseKey": "python",
+    "title": "Classes and OOP",
+    "lessonId": "classes",
+    "url": "courses/python-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Python",
+    "courseKey": "python",
+    "title": "Iterators and Generators",
+    "lessonId": "iterators",
+    "url": "courses/python-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Python",
+    "courseKey": "python",
+    "title": "Testing",
+    "lessonId": "testing",
+    "url": "courses/python-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Python",
+    "courseKey": "python",
+    "title": "Asyncio and Concurrency",
+    "lessonId": "async",
+    "url": "courses/python-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Python",
+    "courseKey": "python",
+    "title": "Virtual Environments and Packaging",
+    "lessonId": "packaging",
+    "url": "courses/python-course.html"
+  },
+  {
+    "type": "course",
+    "course": "Java",
+    "courseKey": "java",
+    "title": "Java",
+    "url": "courses/java-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Java",
+    "courseKey": "java",
+    "title": "Program Structure",
+    "lessonId": "structure",
+    "url": "courses/java-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Java",
+    "courseKey": "java",
+    "title": "Types and Variables",
+    "lessonId": "types",
+    "url": "courses/java-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Java",
+    "courseKey": "java",
+    "title": "Conditions and Switch",
+    "lessonId": "conditions",
+    "url": "courses/java-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Java",
+    "courseKey": "java",
+    "title": "Loops",
+    "lessonId": "loops",
+    "url": "courses/java-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Java",
+    "courseKey": "java",
+    "title": "Methods",
+    "lessonId": "methods",
+    "url": "courses/java-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Java",
+    "courseKey": "java",
+    "title": "Arrays and Collections",
+    "lessonId": "arrays",
+    "url": "courses/java-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Java",
+    "courseKey": "java",
+    "title": "Classes and Objects",
+    "lessonId": "oop",
+    "url": "courses/java-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Java",
+    "courseKey": "java",
+    "title": "Inheritance and Composition",
+    "lessonId": "inheritance",
+    "url": "courses/java-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Java",
+    "courseKey": "java",
+    "title": "Interfaces and Polymorphism",
+    "lessonId": "interfaces",
+    "url": "courses/java-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Java",
+    "courseKey": "java",
+    "title": "Exceptions",
+    "lessonId": "exceptions",
+    "url": "courses/java-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Java",
+    "courseKey": "java",
+    "title": "Generics and Collections",
+    "lessonId": "generics",
+    "url": "courses/java-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Java",
+    "courseKey": "java",
+    "title": "Streams and Lambdas",
+    "lessonId": "streams",
+    "url": "courses/java-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Java",
+    "courseKey": "java",
+    "title": "Concurrency",
+    "lessonId": "concurrency",
+    "url": "courses/java-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Java",
+    "courseKey": "java",
+    "title": "Testing and Project Structure",
+    "lessonId": "testing",
+    "url": "courses/java-course.html"
+  },
+  {
+    "type": "course",
+    "course": "Advanced Web",
+    "courseKey": "advanced-web",
+    "title": "Advanced Web",
+    "url": "courses/advanced-web-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Advanced Web",
+    "courseKey": "advanced-web",
+    "title": "Application Architecture",
+    "lessonId": "architecture",
+    "url": "courses/advanced-web-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Advanced Web",
+    "courseKey": "advanced-web",
+    "title": "HTTP and Browser Networking",
+    "lessonId": "http",
+    "url": "courses/advanced-web-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Advanced Web",
+    "courseKey": "advanced-web",
+    "title": "TypeScript",
+    "lessonId": "typescript",
+    "url": "courses/advanced-web-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Advanced Web",
+    "courseKey": "advanced-web",
+    "title": "Modules and Build Tools",
+    "lessonId": "modules",
+    "url": "courses/advanced-web-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Advanced Web",
+    "courseKey": "advanced-web",
+    "title": "Async Flows and Cancellation",
+    "lessonId": "async",
+    "url": "courses/advanced-web-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Advanced Web",
+    "courseKey": "advanced-web",
+    "title": "API Design and REST",
+    "lessonId": "api",
+    "url": "courses/advanced-web-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Advanced Web",
+    "courseKey": "advanced-web",
+    "title": "Web Security and Threat Modeling",
+    "lessonId": "security",
+    "url": "courses/advanced-web-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Advanced Web",
+    "courseKey": "advanced-web",
+    "title": "Authentication and Authorization",
+    "lessonId": "auth",
+    "url": "courses/advanced-web-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Advanced Web",
+    "courseKey": "advanced-web",
+    "title": "Content Security Policy",
+    "lessonId": "csp",
+    "url": "courses/advanced-web-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Advanced Web",
+    "courseKey": "advanced-web",
+    "title": "Accessibility Auditing",
+    "lessonId": "accessibility",
+    "url": "courses/advanced-web-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Advanced Web",
+    "courseKey": "advanced-web",
+    "title": "Performance and Core Web Vitals",
+    "lessonId": "performance",
+    "url": "courses/advanced-web-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Advanced Web",
+    "courseKey": "advanced-web",
+    "title": "Caching and CDN",
+    "lessonId": "caching",
+    "url": "courses/advanced-web-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Advanced Web",
+    "courseKey": "advanced-web",
+    "title": "Advanced Responsive Design",
+    "lessonId": "responsive",
+    "url": "courses/advanced-web-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Advanced Web",
+    "courseKey": "advanced-web",
+    "title": "Web Components",
+    "lessonId": "web-components",
+    "url": "courses/advanced-web-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Advanced Web",
+    "courseKey": "advanced-web",
+    "title": "Progressive Web Apps",
+    "lessonId": "pwa",
+    "url": "courses/advanced-web-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Advanced Web",
+    "courseKey": "advanced-web",
+    "title": "Service Workers and Offline Caching",
+    "lessonId": "service-workers",
+    "url": "courses/advanced-web-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Advanced Web",
+    "courseKey": "advanced-web",
+    "title": "Testing Strategy",
+    "lessonId": "testing",
+    "url": "courses/advanced-web-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Advanced Web",
+    "courseKey": "advanced-web",
+    "title": "Git and Continuous Integration",
+    "lessonId": "ci",
+    "url": "courses/advanced-web-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Advanced Web",
+    "courseKey": "advanced-web",
+    "title": "Deployment and Observability",
+    "lessonId": "deployment",
+    "url": "courses/advanced-web-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Advanced Web",
+    "courseKey": "advanced-web",
+    "title": "Capstone: Production Web App",
+    "lessonId": "capstone",
+    "url": "courses/advanced-web-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Advanced Web",
+    "courseKey": "advanced-web",
+    "title": "Advanced Browser APIs",
+    "lessonId": "browser-apis",
+    "url": "courses/advanced-web-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Advanced Web",
+    "courseKey": "advanced-web",
+    "title": "Web Security Headers",
+    "lessonId": "security-headers",
+    "url": "courses/advanced-web-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Advanced Web",
+    "courseKey": "advanced-web",
+    "title": "OAuth 2.0 and OpenID Connect",
+    "lessonId": "oauth-oidc",
+    "url": "courses/advanced-web-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Advanced Web",
+    "courseKey": "advanced-web",
+    "title": "WebSockets and Real-Time Applications",
+    "lessonId": "websockets",
+    "url": "courses/advanced-web-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Advanced Web",
+    "courseKey": "advanced-web",
+    "title": "GraphQL and API Composition",
+    "lessonId": "graphql",
+    "url": "courses/advanced-web-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Advanced Web",
+    "courseKey": "advanced-web",
+    "title": "Web Performance Profiling",
+    "lessonId": "web-profiling",
+    "url": "courses/advanced-web-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Advanced Web",
+    "courseKey": "advanced-web",
+    "title": "Memory Leaks and Resource Cleanup",
+    "lessonId": "memory-leaks",
+    "url": "courses/advanced-web-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Advanced Web",
+    "courseKey": "advanced-web",
+    "title": "Offline-First Data and Sync",
+    "lessonId": "offline-sync",
+    "url": "courses/advanced-web-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Advanced Web",
+    "courseKey": "advanced-web",
+    "title": "Frontend State Architecture",
+    "lessonId": "state-architecture",
+    "url": "courses/advanced-web-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Advanced Web",
+    "courseKey": "advanced-web",
+    "title": "Production Web Architecture Capstone",
+    "lessonId": "production-capstone",
+    "url": "courses/advanced-web-course.html"
+  },
+  {
+    "type": "course",
+    "course": "PHP",
+    "courseKey": "php",
+    "title": "PHP",
+    "url": "courses/php-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "PHP",
+    "courseKey": "php",
+    "title": "PHP Basics",
+    "lessonId": "basics",
+    "url": "courses/php-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "PHP",
+    "courseKey": "php",
+    "title": "Variables and Data Types",
+    "lessonId": "types",
+    "url": "courses/php-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "PHP",
+    "courseKey": "php",
+    "title": "Conditions and Loops",
+    "lessonId": "control",
+    "url": "courses/php-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "PHP",
+    "courseKey": "php",
+    "title": "Functions",
+    "lessonId": "functions",
+    "url": "courses/php-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "PHP",
+    "courseKey": "php",
+    "title": "Arrays and Iteration",
+    "lessonId": "arrays",
+    "url": "courses/php-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "PHP",
+    "courseKey": "php",
+    "title": "Forms and Input",
+    "lessonId": "forms",
+    "url": "courses/php-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "PHP",
+    "courseKey": "php",
+    "title": "Object-Oriented PHP",
+    "lessonId": "oop",
+    "url": "courses/php-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "PHP",
+    "courseKey": "php",
+    "title": "PDO and Databases",
+    "lessonId": "database",
+    "url": "courses/php-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "PHP",
+    "courseKey": "php",
+    "title": "Sessions and Authentication",
+    "lessonId": "sessions",
+    "url": "courses/php-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "PHP",
+    "courseKey": "php",
+    "title": "REST APIs and JSON",
+    "lessonId": "api",
+    "url": "courses/php-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "PHP",
+    "courseKey": "php",
+    "title": "Namespaces and Autoloading",
+    "lessonId": "namespaces",
+    "url": "courses/php-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "PHP",
+    "courseKey": "php",
+    "title": "Composer and Dependency Management",
+    "lessonId": "composer",
+    "url": "courses/php-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "PHP",
+    "courseKey": "php",
+    "title": "PHP Security",
+    "lessonId": "security",
+    "url": "courses/php-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "PHP",
+    "courseKey": "php",
+    "title": "Testing and Deployment",
+    "lessonId": "deployment",
+    "url": "courses/php-course.html"
+  },
+  {
+    "type": "course",
+    "course": "C",
+    "courseKey": "c",
+    "title": "C",
+    "url": "courses/c-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C",
+    "courseKey": "c",
+    "title": "Program Structure",
+    "lessonId": "basics",
+    "url": "courses/c-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C",
+    "courseKey": "c",
+    "title": "Variables and Types",
+    "lessonId": "types",
+    "url": "courses/c-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C",
+    "courseKey": "c",
+    "title": "Conditions and Loops",
+    "lessonId": "control",
+    "url": "courses/c-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C",
+    "courseKey": "c",
+    "title": "Functions",
+    "lessonId": "functions",
+    "url": "courses/c-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C",
+    "courseKey": "c",
+    "title": "Arrays and Strings",
+    "lessonId": "arrays",
+    "url": "courses/c-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C",
+    "courseKey": "c",
+    "title": "Pointers",
+    "lessonId": "pointers",
+    "url": "courses/c-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C",
+    "courseKey": "c",
+    "title": "Structs and Enums",
+    "lessonId": "structs",
+    "url": "courses/c-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C",
+    "courseKey": "c",
+    "title": "Dynamic Memory",
+    "lessonId": "memory",
+    "url": "courses/c-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C",
+    "courseKey": "c",
+    "title": "File I/O",
+    "lessonId": "files",
+    "url": "courses/c-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C",
+    "courseKey": "c",
+    "title": "Preprocessor and Headers",
+    "lessonId": "preprocessor",
+    "url": "courses/c-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C",
+    "courseKey": "c",
+    "title": "Data Structures",
+    "lessonId": "data-structures",
+    "url": "courses/c-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C",
+    "courseKey": "c",
+    "title": "Function Pointers",
+    "lessonId": "function-pointers",
+    "url": "courses/c-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C",
+    "courseKey": "c",
+    "title": "Undefined Behavior and Safety",
+    "lessonId": "undefined",
+    "url": "courses/c-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C",
+    "courseKey": "c",
+    "title": "Build Systems and Testing",
+    "lessonId": "build",
+    "url": "courses/c-course.html"
+  },
+  {
+    "type": "course",
+    "course": "C++",
+    "courseKey": "cpp",
+    "title": "C++",
+    "url": "courses/cpp-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C++",
+    "courseKey": "cpp",
+    "title": "Program Basics",
+    "lessonId": "basics",
+    "url": "courses/cpp-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C++",
+    "courseKey": "cpp",
+    "title": "Types and Variables",
+    "lessonId": "types",
+    "url": "courses/cpp-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C++",
+    "courseKey": "cpp",
+    "title": "Control Flow",
+    "lessonId": "control",
+    "url": "courses/cpp-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C++",
+    "courseKey": "cpp",
+    "title": "Functions",
+    "lessonId": "functions",
+    "url": "courses/cpp-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C++",
+    "courseKey": "cpp",
+    "title": "Classes and Objects",
+    "lessonId": "classes",
+    "url": "courses/cpp-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C++",
+    "courseKey": "cpp",
+    "title": "STL Containers and Algorithms",
+    "lessonId": "stl",
+    "url": "courses/cpp-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C++",
+    "courseKey": "cpp",
+    "title": "Pointers and References",
+    "lessonId": "pointers",
+    "url": "courses/cpp-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C++",
+    "courseKey": "cpp",
+    "title": "Smart Pointers and RAII",
+    "lessonId": "smart",
+    "url": "courses/cpp-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C++",
+    "courseKey": "cpp",
+    "title": "Templates",
+    "lessonId": "templates",
+    "url": "courses/cpp-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C++",
+    "courseKey": "cpp",
+    "title": "Move Semantics",
+    "lessonId": "move",
+    "url": "courses/cpp-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C++",
+    "courseKey": "cpp",
+    "title": "Concurrency",
+    "lessonId": "concurrency",
+    "url": "courses/cpp-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C++",
+    "courseKey": "cpp",
+    "title": "Error Handling",
+    "lessonId": "errors",
+    "url": "courses/cpp-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C++",
+    "courseKey": "cpp",
+    "title": "Modern C++ Modules and Build",
+    "lessonId": "modules",
+    "url": "courses/cpp-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C++",
+    "courseKey": "cpp",
+    "title": "Testing and Debugging",
+    "lessonId": "testing",
+    "url": "courses/cpp-course.html"
+  },
+  {
+    "type": "course",
+    "course": "C#",
+    "courseKey": "csharp",
+    "title": "C#",
+    "url": "courses/csharp-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C#",
+    "courseKey": "csharp",
+    "title": "Program Basics",
+    "lessonId": "basics",
+    "url": "courses/csharp-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C#",
+    "courseKey": "csharp",
+    "title": "Types and Variables",
+    "lessonId": "types",
+    "url": "courses/csharp-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C#",
+    "courseKey": "csharp",
+    "title": "Conditions and Loops",
+    "lessonId": "control",
+    "url": "courses/csharp-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C#",
+    "courseKey": "csharp",
+    "title": "Methods",
+    "lessonId": "methods",
+    "url": "courses/csharp-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C#",
+    "courseKey": "csharp",
+    "title": "Classes and Objects",
+    "lessonId": "classes",
+    "url": "courses/csharp-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C#",
+    "courseKey": "csharp",
+    "title": "Collections and LINQ",
+    "lessonId": "collections",
+    "url": "courses/csharp-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C#",
+    "courseKey": "csharp",
+    "title": "Exceptions",
+    "lessonId": "exceptions",
+    "url": "courses/csharp-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C#",
+    "courseKey": "csharp",
+    "title": "Async/Await",
+    "lessonId": "async",
+    "url": "courses/csharp-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C#",
+    "courseKey": "csharp",
+    "title": "Generics",
+    "lessonId": "generics",
+    "url": "courses/csharp-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C#",
+    "courseKey": "csharp",
+    "title": "Interfaces and Dependency Injection",
+    "lessonId": "interfaces",
+    "url": "courses/csharp-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C#",
+    "courseKey": "csharp",
+    "title": "Patterns and Architecture",
+    "lessonId": "patterns",
+    "url": "courses/csharp-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C#",
+    "courseKey": "csharp",
+    "title": "C# and .NET Security",
+    "lessonId": "security",
+    "url": "courses/csharp-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C#",
+    "courseKey": "csharp",
+    "title": "Testing .NET",
+    "lessonId": "testing",
+    "url": "courses/csharp-course.html"
+  },
+  {
+    "type": "lesson",
+    "course": "C#",
+    "courseKey": "csharp",
+    "title": "Performance and Deployment",
+    "lessonId": "performance",
+    "url": "courses/csharp-course.html"
+  },
+  {
+    "type": "course",
+    "course": "Excel",
+    "courseKey": "excel",
+    "title": "Excel",
+    "url": "courses/excel.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Excel",
+    "courseKey": "excel",
+    "title": "Workbook and Cell Basics",
+    "lessonId": "basics",
+    "url": "courses/excel.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Excel",
+    "courseKey": "excel",
+    "title": "Formulas and References",
+    "lessonId": "references",
+    "url": "courses/excel.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Excel",
+    "courseKey": "excel",
+    "title": "Useful Functions",
+    "lessonId": "functions",
+    "url": "courses/excel.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Excel",
+    "courseKey": "excel",
+    "title": "Lookup Functions",
+    "lessonId": "lookup",
+    "url": "courses/excel.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Excel",
+    "courseKey": "excel",
+    "title": "Tables and Structured References",
+    "lessonId": "tables",
+    "url": "courses/excel.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Excel",
+    "courseKey": "excel",
+    "title": "Sorting and Filtering",
+    "lessonId": "sorting",
+    "url": "courses/excel.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Excel",
+    "courseKey": "excel",
+    "title": "Charts and Data Visualization",
+    "lessonId": "charts",
+    "url": "courses/excel.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Excel",
+    "courseKey": "excel",
+    "title": "PivotTables",
+    "lessonId": "pivots",
+    "url": "courses/excel.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Excel",
+    "courseKey": "excel",
+    "title": "Power Query",
+    "lessonId": "powerquery",
+    "url": "courses/excel.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Excel",
+    "courseKey": "excel",
+    "title": "Power Pivot and Data Models",
+    "lessonId": "powerpivot",
+    "url": "courses/excel.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Excel",
+    "courseKey": "excel",
+    "title": "DAX Measures",
+    "lessonId": "dax",
+    "url": "courses/excel.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Excel",
+    "courseKey": "excel",
+    "title": "Excel Automation",
+    "lessonId": "automation",
+    "url": "courses/excel.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Excel",
+    "courseKey": "excel",
+    "title": "Dashboards and Reporting",
+    "lessonId": "dashboards",
+    "url": "courses/excel.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Excel",
+    "courseKey": "excel",
+    "title": "Data Quality and Protection",
+    "lessonId": "data-quality",
+    "url": "courses/excel.html"
+  },
+  {
+    "type": "course",
+    "course": "Django",
+    "courseKey": "django",
+    "title": "Django",
+    "url": "courses/django.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Django",
+    "courseKey": "django",
+    "title": "Project Setup",
+    "lessonId": "setup",
+    "url": "courses/django.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Django",
+    "courseKey": "django",
+    "title": "Views and URLs",
+    "lessonId": "urls",
+    "url": "courses/django.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Django",
+    "courseKey": "django",
+    "title": "Models and Migrations",
+    "lessonId": "models",
+    "url": "courses/django.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Django",
+    "courseKey": "django",
+    "title": "Templates",
+    "lessonId": "templates",
+    "url": "courses/django.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Django",
+    "courseKey": "django",
+    "title": "Forms and Validation",
+    "lessonId": "forms",
+    "url": "courses/django.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Django",
+    "courseKey": "django",
+    "title": "Django ORM",
+    "lessonId": "orm",
+    "url": "courses/django.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Django",
+    "courseKey": "django",
+    "title": "Authentication and Permissions",
+    "lessonId": "auth",
+    "url": "courses/django.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Django",
+    "courseKey": "django",
+    "title": "Admin and Management Commands",
+    "lessonId": "admin",
+    "url": "courses/django.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Django",
+    "courseKey": "django",
+    "title": "Django APIs",
+    "lessonId": "api",
+    "url": "courses/django.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Django",
+    "courseKey": "django",
+    "title": "Django Security",
+    "lessonId": "security",
+    "url": "courses/django.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Django",
+    "courseKey": "django",
+    "title": "Testing Django",
+    "lessonId": "testing",
+    "url": "courses/django.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Django",
+    "courseKey": "django",
+    "title": "Caching and Performance",
+    "lessonId": "caching",
+    "url": "courses/django.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Django",
+    "courseKey": "django",
+    "title": "Async Django",
+    "lessonId": "async",
+    "url": "courses/django.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Django",
+    "courseKey": "django",
+    "title": "Production Deployment",
+    "lessonId": "deployment",
+    "url": "courses/django.html"
+  },
+  {
+    "type": "course",
+    "course": "Backend Development",
+    "courseKey": "backend",
+    "title": "Backend Development",
+    "url": "courses/backend.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Backend Development",
+    "courseKey": "backend",
+    "title": "How Web Backends Work",
+    "lessonId": "web",
+    "url": "courses/backend.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Backend Development",
+    "courseKey": "backend",
+    "title": "HTTP and APIs",
+    "lessonId": "http",
+    "url": "courses/backend.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Backend Development",
+    "courseKey": "backend",
+    "title": "Data and Persistence",
+    "lessonId": "data",
+    "url": "courses/backend.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Backend Development",
+    "courseKey": "backend",
+    "title": "Validation and Error Handling",
+    "lessonId": "validation",
+    "url": "courses/backend.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Backend Development",
+    "courseKey": "backend",
+    "title": "Authentication",
+    "lessonId": "auth",
+    "url": "courses/backend.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Backend Development",
+    "courseKey": "backend",
+    "title": "Authorization",
+    "lessonId": "authorization",
+    "url": "courses/backend.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Backend Development",
+    "courseKey": "backend",
+    "title": "Transactions and Data Integrity",
+    "lessonId": "databases",
+    "url": "courses/backend.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Backend Development",
+    "courseKey": "backend",
+    "title": "Caching",
+    "lessonId": "caching",
+    "url": "courses/backend.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Backend Development",
+    "courseKey": "backend",
+    "title": "Queues and Background Jobs",
+    "lessonId": "queues",
+    "url": "courses/backend.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Backend Development",
+    "courseKey": "backend",
+    "title": "Backend Security",
+    "lessonId": "security",
+    "url": "courses/backend.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Backend Development",
+    "courseKey": "backend",
+    "title": "Backend Testing",
+    "lessonId": "testing",
+    "url": "courses/backend.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Backend Development",
+    "courseKey": "backend",
+    "title": "Logging, Metrics and Tracing",
+    "lessonId": "observability",
+    "url": "courses/backend.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Backend Development",
+    "courseKey": "backend",
+    "title": "Scalability and Architecture",
+    "lessonId": "scaling",
+    "url": "courses/backend.html"
+  },
+  {
+    "type": "lesson",
+    "course": "Backend Development",
+    "courseKey": "backend",
+    "title": "Deployment and Reliability",
+    "lessonId": "deployment",
+    "url": "courses/backend.html"
+  }
+]

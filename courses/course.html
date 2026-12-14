@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" data-dynamic-course="true">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="../themes/theme.js"></script>
+    <meta name="description" content="Learn step by step with WTech Wasim.">
+    <title>Learning Course | W.Tech Wasim</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../data/registry/course-style.css?v=20261213">
+    <link rel="stylesheet" href="../compiler/compiler.css">
+    <link rel="stylesheet" href="../themes/theme.css">
+</head>
+<body>
+<header class="header">
+    <a href="../index.html#home" class="logo" aria-label="W.Tech LearnHub home"><img src="../assets/wtech-wasim-3d-logo.png" alt="W.Tech LearnHub logo"></a>
+    <nav class="navbar" id="navbar">
+        <a href="../index.html#home">Home</a><a href="../courses.html">Courses</a><a href="../compiler/index.html">Compiler</a><a href="../index.html#projects">Projects</a><a href="../index.html#about">About</a><a href="../index.html#skills">Skills</a><a href="../index.html#contact">Contact</a>
+        <a class="mobile-menu-login" href="../login.html">Login / Registration <span aria-hidden="true">↗</span></a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-controls="navbar" aria-expanded="false">☰</button>
+    <a class="header-login-btn" href="../login.html" aria-label="Sign in or register">Login <span aria-hidden="true">↗</span></a>
+</header>
+<nav class="course-nav" aria-label="Course navigation">
+    <button class="mobile-course-menu" id="mobileCourseMenu" type="button" aria-expanded="false" aria-controls="courseSidebar" aria-label="Open course menu">☰</button>
+    <div class="course-nav-links" id="dynamicCourseNav"></div>
+    <button class="course-nav-scroll" type="button" aria-label="Scroll course list" title="Scroll course list">›</button>
+</nav>
+<main class="html-course-layout" id="dynamicCourseLayout">
+    <aside class="course-sidebar" id="courseSidebar">
+        <div class="sidebar-title" id="courseSidebarTitle">Course Topics</div>
+        <!-- Shared sidebar search stays connected to the website-wide search system. -->
+        <form class="site-search course-sidebar-search" role="search" autocomplete="off">
+            <input class="site-search-input" type="search" name="q" placeholder="Search..." aria-label="Search courses and lessons">
+            <button class="site-search-btn" type="submit" aria-label="Search"><span aria-hidden="true">🔍</span></button>
+            <div class="search-results" role="listbox" aria-label="Search results"></div>
+        </form>
+        <div class="course-topic-scroll" id="dynamicTopicList"><p style="padding:18px;color:#9eacbb">Loading topics...</p></div>
+    </aside>
+    <section class="lesson-content" id="lessonContent">
+        <div class="lesson-header">
+            <div class="lesson-breadcrumb"><a href="../courses.html">Courses</a> / <span id="courseBreadcrumb">Course</span></div>
+            <div class="lesson-badge" id="courseBadge">LEARNING COURSE</div>
+            <h1 id="lessonTitle">Loading course...</h1>
+            <p id="lessonSubtitle">Please wait while the lesson loads.</p>
+            <div class="lesson-info"><span id="lessonDifficulty">🟢 Beginner</span><span id="lessonDuration">⏱️ 10 min</span><span id="lessonNumber">📘 Lesson 1</span></div>
+        </div>
+        <div class="learning-card"><h2>🎯 What You'll Learn</h2><ul id="learningPoints"></ul></div>
+        <article class="lesson-box">
+            <h2 id="lessonHeading">Lesson</h2>
+            <div class="lesson-section" id="lessonIntroduction"></div>
+            <div class="lesson-section"><h3>💡 Syntax</h3><div class="syntax-box" id="lessonSyntaxCode"></div></div>
+            <div class="lesson-section"><h3>📖 Explanation</h3><div id="lessonExplanationText"></div></div>
+            <div class="lesson-section"><h3>💻 Examples</h3><div id="examplesContainer"></div></div>
+            <div class="try-yourself" id="tryYourself">
+                <div class="try-header"><div><h2>🧑‍💻 Try It Yourself</h2><p>Write your code and press Run to see the result.</p></div></div>
+                <div class="editor-wrapper"><div class="editor-toolbar"><span id="editorLanguageLabel">Code Editor</span><div class="editor-actions"><button id="runCodeBtn" type="button">▶ Run</button><button id="copyEditorCode" type="button">📋 Copy</button><button id="resetEditorCode" type="button">↻ Reset</button></div></div><textarea id="codeEditor" spellcheck="false" placeholder="Write your code here..."></textarea></div>
+                <div class="output-wrapper"><div class="output-header"><span>🖥️ Output <span id="runStatus" role="status" aria-live="polite">Ready</span></span><button id="openOutputBtn" type="button">Open</button></div><iframe id="codeOutput" title="Code output"></iframe></div>
+            </div>
+            <div class="lesson-section mistakes-section"><h3>⚠️ Common Mistakes</h3><ul id="mistakesList"></ul></div>
+            <div class="important-section"><h3>⭐ Important Points</h3><ul id="importantPointsList"></ul></div>
+            <div class="quiz-section"><div class="quiz-header"><h2>❓ Quick Quiz</h2><p>Check what you have learned.</p></div><div id="quizContainer"></div><button id="checkQuizBtn" class="quiz-button" type="button">Check Answer</button><div id="quizResult" class="quiz-result"></div></div>
+            <div class="complete-section"><button id="completeLessonBtn" class="complete-button" type="button">✓ Mark Lesson as Complete</button><div id="completionMessage" class="completion-message"></div></div>
+        </article>
+        <div class="lesson-navigation"><button id="previousLesson" type="button">← Previous</button><div class="lesson-progress-info"><span id="lessonCounter">Lesson 1 of 1</span><div class="progress-bar"><div id="lessonProgressBar" class="progress-fill"></div></div></div><button id="nextLesson" type="button">Next →</button></div>
+    </section>
+</main>
+<script src="../compiler/compiler.js"></script>
+<script src="../script.js?v=20261213-4"></script>
+<script src="../data/registry/course-script.js?v=20261213"></script>
+<script src="course-system.js?v=20261128"></script>
+</body>
+</html>

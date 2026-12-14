@@ -1,0 +1,110 @@
+[
+  {
+    "id": "introduction",
+    "title": "Introduction to Android Development",
+    "subtitle": "Android Development is the process of creating applications for Android devices such as smartphones, tablets and smart TVs.",
+    "difficulty": "Beginner",
+    "duration": "10 min",
+    "heading": "Introduction to Android Development",
+    "learningPoints": [
+      "Explain the main idea of Android Development: Introduction to Android Development and why it matters.",
+      "Identify the rule that applies to Android Development: Introduction to Android Development and describe when it is useful.",
+      "Trace the Android Development: Introduction to Android Development example and explain what each important part contributes.",
+      "Write down five Android applications that you use every day. Then identify which features you would like to create in your own Android application.",
+      "Test a typical and an edge case for Android Development: Introduction to Android Development, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Introduction to Android Development</h3><p><strong>What will you learn?</strong> In this lesson, you will learn android development is the process of creating applications for android devices such as smartphones, tablets and smart tvs.</p><p><strong>Why is this useful?</strong> This Android Development lesson shows how Introduction to Android Development applies and what its result means.</p><p><strong>How should you study?</strong> For Introduction to Android Development, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Write down five Android applications that you use every day. Then identify which features you would like to create in your own Android application.</p></section>",
+    "syntax": "fun main() {\n    println(\"Hello Android!\")\n}",
+    "explanation": "<p><strong>What this means:</strong> Android Development is the process of creating applications for Android devices such as smartphones, tablets and smart TVs.</p><p><strong>How to study it:</strong> In this Android Development example, identify the input, the Introduction to Android Development rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>fun main() {\n    println(&quot;Hello Android!&quot;)\n}</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Write down five Android applications that you use every day. Then identify which features you would like to create in your own Android application.</p><p><strong>Self-check:</strong> Explain how the Introduction to Android Development example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Example 1 - First Kotlin Program",
+        "code": "fun main() {\n    println(\"Hello Android!\")\n}"
+      },
+      {
+        "title": "Example 2 - Kotlin Variables",
+        "code": "fun main() {\n    val appName = \"My First App\"\n    println(appName)\n}"
+      }
+    ],
+    "tryCode": "fun main() {\n    val appName = \"My First Android App\"\n    println(\"Welcome to $appName\")\n}",
+    "mistakes": [
+      "In the Android Development: Introduction to Android Development example, identify each step before adapting it.",
+      "For Android Development: Introduction to Android Development, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Android Development: Introduction to Android Development, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Android Development: Introduction to Android Development for the problem it addresses, and explain why it fits.",
+      "For Android Development: Introduction to Android Development, verify one typical case and one edge case.",
+      "When a test for Android Development: Introduction to Android Development fails, use the error to guide one focused correction.",
+      "Adapt the Android Development: Introduction to Android Development example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Introduction to Android Development in Android Development?",
+      "options": [
+        "HTML",
+        "Kotlin",
+        "CSS",
+        "SQL"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Introduction to Android Development: Android Development is the process of creating applications for Android devices such as smartphones, tablets and smart TVs."
+    },
+    "practiceTask": "Write down five Android applications that you use every day. Then identify which features you would like to create in your own Android application.",
+    "runMode": "source",
+    "runnerNote": "A Kotlin compiler is not configured for this course. This example is displayed as source and is not executed."
+  },
+  {
+    "id": "android-architecture",
+    "title": "Android Architecture",
+    "subtitle": "Learn about the different layers of Android architecture and understand how they work together.",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 15 min",
+    "heading": "Understanding Android Architecture",
+    "learningPoints": [
+      "Explain the main idea of Android Development: Android Architecture and why it matters.",
+      "Identify the rule that applies to Android Development: Android Architecture and describe when it is useful.",
+      "Trace the Android Development: Android Architecture example and explain what each important part contributes.",
+      "Draw a simple diagram of Android Architecture and write one function of each major layer.",
+      "Test a typical and an edge case for Android Development: Android Architecture, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Android Architecture</h3><p><strong>What will you learn?</strong> In this lesson, you will learn learn about the different layers of android architecture and understand how they work together.</p><p><strong>Why is this useful?</strong> This Android Development lesson shows how Android Architecture applies and what its result means.</p><p><strong>How should you study?</strong> For Android Architecture, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Draw a simple diagram of Android Architecture and write one function of each major layer.</p></section>",
+    "syntax": "val layers = listOf(\"System Applications\", \"Java API Framework\", \"Android Runtime\", \"Native Libraries\", \"HAL\", \"Linux Kernel\")",
+    "explanation": "<p><strong>What this means:</strong> Learn about the different layers of Android architecture and understand how they work together.</p><p><strong>How to study it:</strong> In this Android Development example, identify the input, the Android Architecture rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>Read the architecture-layer list and change a layer label to see how the diagram output is represented.</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Draw a simple diagram of Android Architecture and write one function of each major layer.</p><p><strong>Self-check:</strong> Explain how the Android Architecture example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Kotlin model of the Android architecture layers",
+        "code": "fun main() {\n    val layers = listOf(\n        \"System Applications\",\n        \"Java API Framework\",\n        \"Android Runtime (ART)\",\n        \"Native C/C++ Libraries\",\n        \"Hardware Abstraction Layer\",\n        \"Linux Kernel\"\n    )\n    layers.forEachIndexed { index, layer ->\n        println(\"${index + 1}. $layer\")\n    }\n}"
+      },
+      {
+        "title": "Example 2 - Simple Architecture Flow",
+        "code": "Android App\n     ↓\nAndroid Framework\n     ↓\nAndroid Runtime\n     ↓\nLinux Kernel\n     ↓\nDevice Hardware"
+      }
+    ],
+    "tryCode": "fun main() {\n    val layers = listOf(\n        \"System Applications\",\n        \"Java API Framework\",\n        \"Android Runtime (ART)\",\n        \"Native C/C++ Libraries\",\n        \"Hardware Abstraction Layer\",\n        \"Linux Kernel\"\n    )\n    layers.forEachIndexed { index, layer ->\n        println(\"${index + 1}. $layer\")\n    }\n}",
+    "mistakes": [
+      "In the Android Development: Android Architecture example, identify each step before adapting it.",
+      "For Android Development: Android Architecture, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Android Development: Android Architecture, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Android Development: Android Architecture for the problem it addresses, and explain why it fits.",
+      "For Android Development: Android Architecture, verify one typical case and one edge case.",
+      "When a test for Android Development: Android Architecture fails, use the error to guide one focused correction.",
+      "Adapt the Android Development: Android Architecture example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "Which Android architecture layer connects applications with system services?",
+      "options": [
+        "Linux Kernel",
+        "Java API Framework",
+        "System Applications",
+        "Android Runtime"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Android Architecture: Learn about the different layers of Android architecture and understand how they work together."
+    },
+    "practiceTask": "Draw a simple diagram of Android Architecture and write one function of each major layer.",
+    "runMode": "source",
+    "runnerNote": "A Kotlin compiler is not configured for this course. This example is displayed as source and is not executed."
+  }
+]

@@ -1,0 +1,1455 @@
+[
+  {
+    "id": "architecture",
+    "title": "Application Architecture",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 20 min",
+    "subtitle": "Separate UI, domain logic, and data access so each part can evolve and be tested independently.",
+    "learningPoints": [
+      "Explain the main idea of Advanced Web: Application Architecture and why it matters.",
+      "Identify the rule that applies to Advanced Web: Application Architecture and describe when it is useful.",
+      "Trace the Advanced Web: Application Architecture example and explain what each important part contributes.",
+      "Build a small Advanced Web Development example for Application Architecture. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Advanced Web: Application Architecture, then compare the results."
+    ],
+    "syntax": "const request = { method: \"GET\", path: \"/api/users\" };\nconsole.log(request);",
+    "explanation": "<p><strong>What this means:</strong> Separate UI, domain logic, and data access so each part can evolve and be tested independently.</p><p><strong>How to study it:</strong> In this Advanced Web example, identify the input, the Application Architecture rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>const request = { method: &quot;GET&quot;, path: &quot;/api/users&quot; };\nconsole.log(request);</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Advanced Web Development example for Application Architecture. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Application Architecture example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Application Architecture — implementation pattern",
+        "code": "const request = { method: \"GET\", path: \"/api/users\" };\nconsole.log(request);"
+      }
+    ],
+    "tryCode": "const request = { method: \"GET\", path: \"/api/users\" };\nconsole.log(request);",
+    "mistakes": [
+      "In the Advanced Web: Application Architecture example, identify each step before adapting it.",
+      "For Advanced Web: Application Architecture, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Advanced Web: Application Architecture, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Advanced Web: Application Architecture for the problem it addresses, and explain why it fits.",
+      "For Advanced Web: Application Architecture, verify one typical case and one edge case.",
+      "When a test for Advanced Web: Application Architecture fails, use the error to guide one focused correction.",
+      "Adapt the Advanced Web: Application Architecture example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Application Architecture in Advanced Web?",
+      "options": [
+        "Separate UI, domain logic, and data access so each part can evolve and be tested independently.",
+        "Understand request methods, status codes, headers, HTTPS, caching, and how browsers communicate with servers.",
+        "Organize code into modules and use build tools to bundle, optimize, and manage dependencies for production.",
+        "Design stable resource-oriented endpoints, validate input, use meaningful status codes, and version carefully."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Application Architecture: Separate UI, domain logic, and data access so each part can evolve and be tested independently."
+    },
+    "practiceTask": "Build a small Advanced Web Development example for Application Architecture. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Application Architecture</h3><p><strong>What will you learn?</strong> In this lesson, you will learn separate ui, domain logic, and data access so each part can evolve and be tested independently.</p><p><strong>Why is this useful?</strong> This Advanced Web lesson shows how Application Architecture applies and what its result means.</p><p><strong>How should you study?</strong> For Application Architecture, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Advanced Web Development example for Application Architecture. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "javascript"
+  },
+  {
+    "id": "http",
+    "title": "HTTP and Browser Networking",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 20 min",
+    "subtitle": "Understand request methods, status codes, headers, HTTPS, caching, and how browsers communicate with servers.",
+    "learningPoints": [
+      "Explain the main idea of Advanced Web: HTTP and Browser Networking and why it matters.",
+      "Identify the rule that applies to Advanced Web: HTTP and Browser Networking and describe when it is useful.",
+      "Trace the Advanced Web: HTTP and Browser Networking example and explain what each important part contributes.",
+      "Build a small Advanced Web Development example for HTTP and Browser Networking. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Advanced Web: HTTP and Browser Networking, then compare the results."
+    ],
+    "syntax": "fetch(\"/api/items\", { headers: { Accept: \"application/json\" } })\n  .then(response => { if (!response.ok) throw new Error(response.status); return response.json(); });",
+    "explanation": "<p><strong>What this means:</strong> Understand request methods, status codes, headers, HTTPS, caching, and how browsers communicate with servers.</p><p><strong>How to study it:</strong> In this Advanced Web example, identify the input, the HTTP and Browser Networking rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>fetch(&quot;/api/items&quot;, { headers: { Accept: &quot;application/json&quot; } })\n  .then(response =&gt; { if (!response.ok) throw new Error(response.status); return response.json(); });</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Advanced Web Development example for HTTP and Browser Networking. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the HTTP and Browser Networking example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "HTTP and Browser Networking — implementation pattern",
+        "code": "fetch(\"/api/items\", { headers: { Accept: \"application/json\" } })\n  .then(response => { if (!response.ok) throw new Error(response.status); return response.json(); });"
+      }
+    ],
+    "tryCode": "const request = new Request(\"https://example.test/api/items\", { headers: { Accept: \"application/json\" } });\nconsole.log(request.method, request.headers.get(\"Accept\"));",
+    "mistakes": [
+      "In the Advanced Web: HTTP and Browser Networking example, identify each step before adapting it.",
+      "For Advanced Web: HTTP and Browser Networking, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Advanced Web: HTTP and Browser Networking, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Advanced Web: HTTP and Browser Networking for the problem it addresses, and explain why it fits.",
+      "For Advanced Web: HTTP and Browser Networking, verify one typical case and one edge case.",
+      "When a test for Advanced Web: HTTP and Browser Networking fails, use the error to guide one focused correction.",
+      "Adapt the Advanced Web: HTTP and Browser Networking example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of HTTP and Browser Networking in Advanced Web?",
+      "options": [
+        "Coordinate asynchronous work, handle errors, and cancel requests that are no longer needed.",
+        "CSP restricts where scripts and other resources may load from, reducing the impact of injection flaws.",
+        "Use intrinsic layouts, container queries, responsive media, and real content to avoid brittle device-specific breakpoints.",
+        "Understand request methods, status codes, headers, HTTPS, caching, and how browsers communicate with servers."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of HTTP and Browser Networking: Understand request methods, status codes, headers, HTTPS, caching, and how browsers communicate with servers."
+    },
+    "practiceTask": "Build a small Advanced Web Development example for HTTP and Browser Networking. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTTP and Browser Networking</h3><p><strong>What will you learn?</strong> In this lesson, you will learn understand request methods, status codes, headers, https, caching, and how browsers communicate with servers.</p><p><strong>Why is this useful?</strong> This Advanced Web lesson shows how HTTP and Browser Networking applies and what its result means.</p><p><strong>How should you study?</strong> For HTTP and Browser Networking, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Advanced Web Development example for HTTP and Browser Networking. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "javascript"
+  },
+  {
+    "id": "typescript",
+    "title": "TypeScript",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 20 min",
+    "subtitle": "Use static types, interfaces, and narrowing to catch many mistakes before code runs.",
+    "learningPoints": [
+      "Explain the main idea of Advanced Web: TypeScript and why it matters.",
+      "Identify the rule that applies to Advanced Web: TypeScript and describe when it is useful.",
+      "Trace the Advanced Web: TypeScript example and explain what each important part contributes.",
+      "Build a small Advanced Web Development example for TypeScript. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Advanced Web: TypeScript, then compare the results."
+    ],
+    "syntax": "type User = { id: number; name: string };\nfunction greeting(user: User): string { return `Hello, ${user.name}`; }",
+    "explanation": "<p><strong>What this means:</strong> Use static types, interfaces, and narrowing to catch many mistakes before code runs.</p><p><strong>How to study it:</strong> In this Advanced Web example, identify the input, the TypeScript rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>type User = { id: number; name: string };\nfunction greeting(user: User): string { return `Hello, ${user.name}`; }</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Advanced Web Development example for TypeScript. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the TypeScript example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "TypeScript — implementation pattern",
+        "code": "type User = { id: number; name: string };\nfunction greeting(user: User): string { return `Hello, ${user.name}`; }"
+      }
+    ],
+    "tryCode": "function greeting(user) {\n  return `Hello, ${user.name}`;\n}\nconsole.log(greeting({ id: 1, name: \"Ada\" }));",
+    "mistakes": [
+      "In the Advanced Web: TypeScript example, identify each step before adapting it.",
+      "For Advanced Web: TypeScript, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Advanced Web: TypeScript, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Advanced Web: TypeScript for the problem it addresses, and explain why it fits.",
+      "For Advanced Web: TypeScript, verify one typical case and one edge case.",
+      "When a test for Advanced Web: TypeScript fails, use the error to guide one focused correction.",
+      "Adapt the Advanced Web: TypeScript example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of TypeScript in Advanced Web?",
+      "options": [
+        "Custom elements and shadow DOM support reusable components with encapsulated markup and styles.",
+        "Bring architecture, accessibility, security, testing, performance, and deployment together in a complete project.",
+        "Use static types, interfaces, and narrowing to catch many mistakes before code runs.",
+        "Authentication verifies identity; authorization checks permitted actions. Use secure sessions and least privilege."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of TypeScript: Use static types, interfaces, and narrowing to catch many mistakes before code runs."
+    },
+    "practiceTask": "Build a small Advanced Web Development example for TypeScript. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to TypeScript</h3><p><strong>What will you learn?</strong> In this lesson, you will learn use static types, interfaces, and narrowing to catch many mistakes before code runs.</p><p><strong>Why is this useful?</strong> This Advanced Web lesson shows how TypeScript applies and what its result means.</p><p><strong>How should you study?</strong> For TypeScript, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Advanced Web Development example for TypeScript. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "javascript"
+  },
+  {
+    "id": "modules",
+    "title": "Modules and Build Tools",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 20 min",
+    "subtitle": "Organize code into modules and use build tools to bundle, optimize, and manage dependencies for production.",
+    "learningPoints": [
+      "Explain the main idea of Advanced Web: Modules and Build Tools and why it matters.",
+      "Identify the rule that applies to Advanced Web: Modules and Build Tools and describe when it is useful.",
+      "Trace the Advanced Web: Modules and Build Tools example and explain what each important part contributes.",
+      "Build a small Advanced Web Development example for Modules and Build Tools. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Advanced Web: Modules and Build Tools, then compare the results."
+    ],
+    "syntax": "// user-service.js\nexport async function getUser(id) { /* fetch and validate */ }\n// app.js\nimport { getUser } from \"./user-service.js\";",
+    "explanation": "<p><strong>What this means:</strong> Organize code into modules and use build tools to bundle, optimize, and manage dependencies for production.</p><p><strong>How to study it:</strong> In this Advanced Web example, identify the input, the Modules and Build Tools rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>// user-service.js\nexport async function getUser(id) { /* fetch and validate */ }\n// app.js\nimport { getUser } from &quot;./user-service.js&quot;;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Advanced Web Development example for Modules and Build Tools. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Modules and Build Tools example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Modules and Build Tools — implementation pattern",
+        "code": "// user-service.js\nexport async function getUser(id) { /* fetch and validate */ }\n// app.js\nimport { getUser } from \"./user-service.js\";"
+      }
+    ],
+    "tryCode": "const moduleSource = \"export const formatPrice = amount => '$' + amount.toFixed(2);\";\nconst moduleUrl = URL.createObjectURL(new Blob([moduleSource], { type: \"text/javascript\" }));\ntry {\n  const { formatPrice } = await import(moduleUrl);\n  console.log(\"Price:\", formatPrice(19.99));\n} finally {\n  URL.revokeObjectURL(moduleUrl);\n}",
+    "mistakes": [
+      "In the Advanced Web: Modules and Build Tools example, identify each step before adapting it.",
+      "For Advanced Web: Modules and Build Tools, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Advanced Web: Modules and Build Tools, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Advanced Web: Modules and Build Tools for the problem it addresses, and explain why it fits.",
+      "For Advanced Web: Modules and Build Tools, verify one typical case and one edge case.",
+      "When a test for Advanced Web: Modules and Build Tools fails, use the error to guide one focused correction.",
+      "Adapt the Advanced Web: Modules and Build Tools example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Modules and Build Tools in Advanced Web?",
+      "options": [
+        "If event listeners, timers, observers and subscriptions are not cleaned up, long-lived pages can leak memory.",
+        "Organize code into modules and use build tools to bundle, optimize, and manage dependencies for production.",
+        "Measure loading, responsiveness, and visual stability; optimize the largest user-visible bottlenecks first.",
+        "Deploy reproducible builds, monitor errors and latency, and make rollback paths clear."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Modules and Build Tools: Organize code into modules and use build tools to bundle, optimize, and manage dependencies for production."
+    },
+    "practiceTask": "Build a small Advanced Web Development example for Modules and Build Tools. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Modules and Build Tools</h3><p><strong>What will you learn?</strong> In this lesson, you will learn organize code into modules and use build tools to bundle, optimize, and manage dependencies for production.</p><p><strong>Why is this useful?</strong> This Advanced Web lesson shows how Modules and Build Tools applies and what its result means.</p><p><strong>How should you study?</strong> For Modules and Build Tools, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Advanced Web Development example for Modules and Build Tools. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "javascript-module"
+  },
+  {
+    "id": "async",
+    "title": "Async Flows and Cancellation",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 20 min",
+    "subtitle": "Coordinate asynchronous work, handle errors, and cancel requests that are no longer needed.",
+    "learningPoints": [
+      "Explain the main idea of Advanced Web: Async Flows and Cancellation and why it matters.",
+      "Identify the rule that applies to Advanced Web: Async Flows and Cancellation and describe when it is useful.",
+      "Trace the Advanced Web: Async Flows and Cancellation example and explain what each important part contributes.",
+      "Build a small Advanced Web Development example for Async Flows and Cancellation. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Advanced Web: Async Flows and Cancellation, then compare the results."
+    ],
+    "syntax": "const controller = new AbortController();\nconst response = await fetch(\"/api/search\", { signal: controller.signal });\n// controller.abort() when the user changes the query",
+    "explanation": "<p><strong>What this means:</strong> Coordinate asynchronous work, handle errors, and cancel requests that are no longer needed.</p><p><strong>How to study it:</strong> In this Advanced Web example, identify the input, the Async Flows and Cancellation rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>const controller = new AbortController();\nconst response = await fetch(&quot;/api/search&quot;, { signal: controller.signal });\n// controller.abort() when the user changes the query</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Advanced Web Development example for Async Flows and Cancellation. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Async Flows and Cancellation example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Async Flows and Cancellation — implementation pattern",
+        "code": "const controller = new AbortController();\nconst response = await fetch(\"/api/search\", { signal: controller.signal });\n// controller.abort() when the user changes the query"
+      }
+    ],
+    "tryCode": "const controller = new AbortController();\nconst request = new Promise((resolve, reject) => {\n  const timer = setTimeout(() => resolve(\"Request completed\"), 1000);\n  controller.signal.addEventListener(\"abort\", () => {\n    clearTimeout(timer);\n    reject(new Error(\"Request cancelled\"));\n  }, { once: true });\n});\ncontroller.abort();\ntry {\n  await request;\n} catch (error) {\n  console.log(error.message);\n}",
+    "mistakes": [
+      "In the Advanced Web: Async Flows and Cancellation example, identify each step before adapting it.",
+      "For Advanced Web: Async Flows and Cancellation, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Advanced Web: Async Flows and Cancellation, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Advanced Web: Async Flows and Cancellation for the problem it addresses, and explain why it fits.",
+      "For Advanced Web: Async Flows and Cancellation, verify one typical case and one edge case.",
+      "When a test for Advanced Web: Async Flows and Cancellation fails, use the error to guide one focused correction.",
+      "Adapt the Advanced Web: Async Flows and Cancellation example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Async Flows and Cancellation in Advanced Web?",
+      "options": [
+        "Coordinate asynchronous work, handle errors, and cancel requests that are no longer needed.",
+        "Custom elements and shadow DOM support reusable components with encapsulated markup and styles.",
+        "WebSockets provide long-lived two-way connections, but they require careful reconnect, authorization, backpressure and cleanup handling.",
+        "Separate UI, domain logic, and data access so each part can evolve and be tested independently."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Async Flows and Cancellation: Coordinate asynchronous work, handle errors, and cancel requests that are no longer needed."
+    },
+    "practiceTask": "Build a small Advanced Web Development example for Async Flows and Cancellation. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Async Flows and Cancellation</h3><p><strong>What will you learn?</strong> In this lesson, you will learn coordinate asynchronous work, handle errors, and cancel requests that are no longer needed.</p><p><strong>Why is this useful?</strong> This Advanced Web lesson shows how Async Flows and Cancellation applies and what its result means.</p><p><strong>How should you study?</strong> For Async Flows and Cancellation, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Advanced Web Development example for Async Flows and Cancellation. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "javascript-module"
+  },
+  {
+    "id": "api",
+    "title": "API Design and REST",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 20 min",
+    "subtitle": "Design stable resource-oriented endpoints, validate input, use meaningful status codes, and version carefully.",
+    "learningPoints": [
+      "Explain the main idea of Advanced Web: API Design and REST and why it matters.",
+      "Identify the rule that applies to Advanced Web: API Design and REST and describe when it is useful.",
+      "Trace the Advanced Web: API Design and REST example and explain what each important part contributes.",
+      "Build a small Advanced Web Development example for API Design and REST. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Advanced Web: API Design and REST, then compare the results."
+    ],
+    "syntax": "GET /api/v1/products/42\nPATCH /api/v1/products/42\n{ \"price\": 19.99 }",
+    "explanation": "<p><strong>What this means:</strong> Design stable resource-oriented endpoints, validate input, use meaningful status codes, and version carefully.</p><p><strong>How to study it:</strong> In this Advanced Web example, identify the input, the API Design and REST rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>GET /api/v1/products/42\nPATCH /api/v1/products/42\n{ &quot;price&quot;: 19.99 }</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Advanced Web Development example for API Design and REST. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the API Design and REST example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "API Design and REST — implementation pattern",
+        "code": "GET /api/v1/products/42\nPATCH /api/v1/products/42\n{ \"price\": 19.99 }"
+      }
+    ],
+    "tryCode": "const request = { method: \"PATCH\", path: \"/api/v1/products/42\", body: { price: 19.99 } };\nconsole.log(JSON.stringify(request, null, 2));",
+    "mistakes": [
+      "In the Advanced Web: API Design and REST example, identify each step before adapting it.",
+      "For Advanced Web: API Design and REST, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Advanced Web: API Design and REST, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Advanced Web: API Design and REST for the problem it addresses, and explain why it fits.",
+      "For Advanced Web: API Design and REST, verify one typical case and one edge case.",
+      "When a test for Advanced Web: API Design and REST fails, use the error to guide one focused correction.",
+      "Adapt the Advanced Web: API Design and REST example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of API Design and REST in Advanced Web?",
+      "options": [
+        "Use unit tests for logic, integration tests for boundaries, and end-to-end tests for important user journeys.",
+        "In complex interfaces, keep server state, URL state, form state and local UI state separate to reduce unnecessary complexity.",
+        "CSP restricts where scripts and other resources may load from, reducing the impact of injection flaws.",
+        "Design stable resource-oriented endpoints, validate input, use meaningful status codes, and version carefully."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of API Design and REST: Design stable resource-oriented endpoints, validate input, use meaningful status codes, and version carefully."
+    },
+    "practiceTask": "Build a small Advanced Web Development example for API Design and REST. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to API Design and REST</h3><p><strong>What will you learn?</strong> In this lesson, you will learn design stable resource-oriented endpoints, validate input, use meaningful status codes, and version carefully.</p><p><strong>Why is this useful?</strong> This Advanced Web lesson shows how API Design and REST applies and what its result means.</p><p><strong>How should you study?</strong> For API Design and REST, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Advanced Web Development example for API Design and REST. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "javascript"
+  },
+  {
+    "id": "security",
+    "title": "Web Security and Threat Modeling",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 20 min",
+    "subtitle": "Treat input as untrusted. Prevent XSS and CSRF, protect secrets, validate server-side, and set defensive headers.",
+    "learningPoints": [
+      "Explain the main idea of Advanced Web: Web Security and Threat Modeling and why it matters.",
+      "Identify the rule that applies to Advanced Web: Web Security and Threat Modeling and describe when it is useful.",
+      "Trace the Advanced Web: Web Security and Threat Modeling example and explain what each important part contributes.",
+      "Build a small Advanced Web Development example for Web Security and Threat Modeling. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Advanced Web: Web Security and Threat Modeling, then compare the results."
+    ],
+    "syntax": "// Safe DOM output\nmessage.textContent = untrustedInput;\n// Never build executable markup from untrusted strings.",
+    "explanation": "<p><strong>What this means:</strong> Treat input as untrusted. Prevent XSS and CSRF, protect secrets, validate server-side, and set defensive headers.</p><p><strong>How to study it:</strong> In this Advanced Web example, identify the input, the Web Security and Threat Modeling rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>// Safe DOM output\nmessage.textContent = untrustedInput;\n// Never build executable markup from untrusted strings.</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Advanced Web Development example for Web Security and Threat Modeling. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Web Security and Threat Modeling example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Web Security and Threat Modeling — implementation pattern",
+        "code": "// Safe DOM output\nmessage.textContent = untrustedInput;\n// Never build executable markup from untrusted strings."
+      }
+    ],
+    "tryCode": "const untrustedInput = \"<b>User-provided text</b>\";\nconst message = document.createElement(\"p\");\nmessage.textContent = untrustedInput;\ndocument.body.append(message);\nconsole.log(message.textContent);",
+    "mistakes": [
+      "In the Advanced Web: Web Security and Threat Modeling example, identify each step before adapting it.",
+      "For Advanced Web: Web Security and Threat Modeling, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Advanced Web: Web Security and Threat Modeling, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Advanced Web: Web Security and Threat Modeling for the problem it addresses, and explain why it fits.",
+      "For Advanced Web: Web Security and Threat Modeling, verify one typical case and one edge case.",
+      "When a test for Advanced Web: Web Security and Threat Modeling fails, use the error to guide one focused correction.",
+      "Adapt the Advanced Web: Web Security and Threat Modeling example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Web Security and Threat Modeling in Advanced Web?",
+      "options": [
+        "Separate UI, domain logic, and data access so each part can evolve and be tested independently.",
+        "Service workers can intercept requests and cache selected assets; design cache updates and offline fallbacks deliberately.",
+        "Treat input as untrusted. Prevent XSS and CSRF, protect secrets, validate server-side, and set defensive headers.",
+        "Bring architecture, accessibility, security, testing, performance, and deployment together in a complete project."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Web Security and Threat Modeling: Treat input as untrusted. Prevent XSS and CSRF, protect secrets, validate server-side, and set defensive headers."
+    },
+    "practiceTask": "Build a small Advanced Web Development example for Web Security and Threat Modeling. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Web Security and Threat Modeling</h3><p><strong>What will you learn?</strong> In this lesson, you will learn treat input as untrusted. prevent xss and csrf, protect secrets, validate server-side, and set defensive headers.</p><p><strong>Why is this useful?</strong> This Advanced Web lesson shows how Web Security and Threat Modeling applies and what its result means.</p><p><strong>How should you study?</strong> For Web Security and Threat Modeling, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Advanced Web Development example for Web Security and Threat Modeling. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "javascript"
+  },
+  {
+    "id": "auth",
+    "title": "Authentication and Authorization",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 20 min",
+    "subtitle": "Authentication verifies identity; authorization checks permitted actions. Use secure sessions and least privilege.",
+    "learningPoints": [
+      "Explain the main idea of Advanced Web: Authentication and Authorization and why it matters.",
+      "Identify the rule that applies to Advanced Web: Authentication and Authorization and describe when it is useful.",
+      "Trace the Advanced Web: Authentication and Authorization example and explain what each important part contributes.",
+      "Build a small Advanced Web Development example for Authentication and Authorization. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Advanced Web: Authentication and Authorization, then compare the results."
+    ],
+    "syntax": "// Server-side authorization concept\nif (!user.can(\"edit\", document)) return response.sendStatus(403);",
+    "explanation": "<p><strong>What this means:</strong> Authentication verifies identity; authorization checks permitted actions. Use secure sessions and least privilege.</p><p><strong>How to study it:</strong> In this Advanced Web example, identify the input, the Authentication and Authorization rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>// Server-side authorization concept\nif (!user.can(&quot;edit&quot;, document)) return response.sendStatus(403);</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Advanced Web Development example for Authentication and Authorization. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Authentication and Authorization example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Authentication and Authorization — implementation pattern",
+        "code": "// Server-side authorization concept\nif (!user.can(\"edit\", document)) return response.sendStatus(403);"
+      }
+    ],
+    "tryCode": "const user = { permissions: [\"read\"] };\nconst canEdit = user.permissions.includes(\"edit\");\nconsole.log(canEdit ? \"Allowed\" : \"Forbidden\");",
+    "mistakes": [
+      "In the Advanced Web: Authentication and Authorization example, identify each step before adapting it.",
+      "For Advanced Web: Authentication and Authorization, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Advanced Web: Authentication and Authorization, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Advanced Web: Authentication and Authorization for the problem it addresses, and explain why it fits.",
+      "For Advanced Web: Authentication and Authorization, verify one typical case and one edge case.",
+      "When a test for Advanced Web: Authentication and Authorization fails, use the error to guide one focused correction.",
+      "Adapt the Advanced Web: Authentication and Authorization example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Authentication and Authorization in Advanced Web?",
+      "options": [
+        "Separate UI, domain logic, and data access so each part can evolve and be tested independently.",
+        "Authentication verifies identity; authorization checks permitted actions. Use secure sessions and least privilege.",
+        "Modern authentication requires understanding OAuth authorization and the OpenID Connect identity layer as separate concepts.",
+        "Design stable resource-oriented endpoints, validate input, use meaningful status codes, and version carefully."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Authentication and Authorization: Authentication verifies identity; authorization checks permitted actions. Use secure sessions and least privilege."
+    },
+    "practiceTask": "Build a small Advanced Web Development example for Authentication and Authorization. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Authentication and Authorization</h3><p><strong>What will you learn?</strong> In this lesson, you will learn authentication verifies identity; authorization checks permitted actions. use secure sessions and least privilege.</p><p><strong>Why is this useful?</strong> This Advanced Web lesson shows how Authentication and Authorization applies and what its result means.</p><p><strong>How should you study?</strong> For Authentication and Authorization, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Advanced Web Development example for Authentication and Authorization. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "javascript"
+  },
+  {
+    "id": "csp",
+    "title": "Content Security Policy",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 20 min",
+    "subtitle": "CSP restricts where scripts and other resources may load from, reducing the impact of injection flaws.",
+    "learningPoints": [
+      "Explain the main idea of Advanced Web: Content Security Policy and why it matters.",
+      "Identify the rule that applies to Advanced Web: Content Security Policy and describe when it is useful.",
+      "Trace the Advanced Web: Content Security Policy example and explain what each important part contributes.",
+      "Build a small Advanced Web Development example for Content Security Policy. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Advanced Web: Content Security Policy, then compare the results."
+    ],
+    "syntax": "Content-Security-Policy: default-src 'self'; object-src 'none'; base-uri 'self'",
+    "explanation": "<p><strong>What this means:</strong> CSP restricts where scripts and other resources may load from, reducing the impact of injection flaws.</p><p><strong>How to study it:</strong> In this Advanced Web example, identify the input, the Content Security Policy rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>Content-Security-Policy: default-src &#x27;self&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;self&#x27;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Advanced Web Development example for Content Security Policy. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Content Security Policy example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Content Security Policy — implementation pattern",
+        "code": "Content-Security-Policy: default-src 'self'; object-src 'none'; base-uri 'self'"
+      }
+    ],
+    "tryCode": "Content-Security-Policy: default-src 'self'; object-src 'none'; base-uri 'self'",
+    "mistakes": [
+      "In the Advanced Web: Content Security Policy example, identify each step before adapting it.",
+      "For Advanced Web: Content Security Policy, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Advanced Web: Content Security Policy, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Advanced Web: Content Security Policy for the problem it addresses, and explain why it fits.",
+      "For Advanced Web: Content Security Policy, verify one typical case and one edge case.",
+      "When a test for Advanced Web: Content Security Policy fails, use the error to guide one focused correction.",
+      "Adapt the Advanced Web: Content Security Policy example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Content Security Policy in Advanced Web?",
+      "options": [
+        "CSP restricts where scripts and other resources may load from, reducing the impact of injection flaws.",
+        "Performance work should use browser profiling, network activity, CPU work and real-user measurements instead of guessing.",
+        "Use cache headers and CDNs to serve reusable assets quickly while ensuring updated content reaches users.",
+        "A production-grade web application requires validating architecture, accessibility, security, performance, testing, monitoring and deployment together."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Content Security Policy: CSP restricts where scripts and other resources may load from, reducing the impact of injection flaws."
+    },
+    "practiceTask": "Build a small Advanced Web Development example for Content Security Policy. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Content Security Policy</h3><p><strong>What will you learn?</strong> In this lesson, you will learn csp restricts where scripts and other resources may load from, reducing the impact of injection flaws.</p><p><strong>Why is this useful?</strong> This Advanced Web lesson shows how Content Security Policy applies and what its result means.</p><p><strong>How should you study?</strong> For Content Security Policy, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Advanced Web Development example for Content Security Policy. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This configuration or reference snippet is shown as text; it is not executable JavaScript."
+  },
+  {
+    "id": "accessibility",
+    "title": "Accessibility Auditing",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 20 min",
+    "subtitle": "Combine semantic HTML, keyboard testing, screen-reader checks, and automated tools; fix barriers in user workflows.",
+    "learningPoints": [
+      "Explain the main idea of Advanced Web: Accessibility Auditing and why it matters.",
+      "Identify the rule that applies to Advanced Web: Accessibility Auditing and describe when it is useful.",
+      "Trace the Advanced Web: Accessibility Auditing example and explain what each important part contributes.",
+      "Build a small Advanced Web Development example for Accessibility Auditing. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Advanced Web: Accessibility Auditing, then compare the results."
+    ],
+    "syntax": "<button type=\"button\" aria-expanded=\"false\" aria-controls=\"menu\">Menu</button>\n<nav id=\"menu\" hidden>...</nav>",
+    "explanation": "<p><strong>What this means:</strong> Combine semantic HTML, keyboard testing, screen-reader checks, and automated tools; fix barriers in user workflows.</p><p><strong>How to study it:</strong> In this Advanced Web example, identify the input, the Accessibility Auditing rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>&lt;button type=&quot;button&quot; aria-expanded=&quot;false&quot; aria-controls=&quot;menu&quot;&gt;Menu&lt;/button&gt;\n&lt;nav id=&quot;menu&quot; hidden&gt;...&lt;/nav&gt;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Advanced Web Development example for Accessibility Auditing. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Accessibility Auditing example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Accessibility Auditing — implementation pattern",
+        "code": "<button type=\"button\" aria-expanded=\"false\" aria-controls=\"menu\">Menu</button>\n<nav id=\"menu\" hidden>...</nav>"
+      }
+    ],
+    "tryCode": "<button type=\"button\" aria-expanded=\"false\" aria-controls=\"menu\">Menu</button>\n<nav id=\"menu\" hidden>...</nav>",
+    "mistakes": [
+      "In the Advanced Web: Accessibility Auditing example, identify each step before adapting it.",
+      "For Advanced Web: Accessibility Auditing, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Advanced Web: Accessibility Auditing, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Advanced Web: Accessibility Auditing for the problem it addresses, and explain why it fits.",
+      "For Advanced Web: Accessibility Auditing, verify one typical case and one edge case.",
+      "When a test for Advanced Web: Accessibility Auditing fails, use the error to guide one focused correction.",
+      "Adapt the Advanced Web: Accessibility Auditing example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Accessibility Auditing in Advanced Web?",
+      "options": [
+        "In complex interfaces, keep server state, URL state, form state and local UI state separate to reduce unnecessary complexity.",
+        "Use unit tests for logic, integration tests for boundaries, and end-to-end tests for important user journeys.",
+        "Organize code into modules and use build tools to bundle, optimize, and manage dependencies for production.",
+        "Combine semantic HTML, keyboard testing, screen-reader checks, and automated tools; fix barriers in user workflows."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Accessibility Auditing: Combine semantic HTML, keyboard testing, screen-reader checks, and automated tools; fix barriers in user workflows."
+    },
+    "practiceTask": "Build a small Advanced Web Development example for Accessibility Auditing. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Accessibility Auditing</h3><p><strong>What will you learn?</strong> In this lesson, you will learn combine semantic html, keyboard testing, screen-reader checks, and automated tools; fix barriers in user workflows.</p><p><strong>Why is this useful?</strong> This Advanced Web lesson shows how Accessibility Auditing applies and what its result means.</p><p><strong>How should you study?</strong> For Accessibility Auditing, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Advanced Web Development example for Accessibility Auditing. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "html"
+  },
+  {
+    "id": "performance",
+    "title": "Performance and Core Web Vitals",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 20 min",
+    "subtitle": "Measure loading, responsiveness, and visual stability; optimize the largest user-visible bottlenecks first.",
+    "learningPoints": [
+      "Explain the main idea of Advanced Web: Performance and Core Web Vitals and why it matters.",
+      "Identify the rule that applies to Advanced Web: Performance and Core Web Vitals and describe when it is useful.",
+      "Trace the Advanced Web: Performance and Core Web Vitals example and explain what each important part contributes.",
+      "Build a small Advanced Web Development example for Performance and Core Web Vitals. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Advanced Web: Performance and Core Web Vitals, then compare the results."
+    ],
+    "syntax": "<img src=\"hero.webp\" width=\"1200\" height=\"700\" fetchpriority=\"high\" alt=\"Product view\">\n<script src=\"app.js\" defer></script>",
+    "explanation": "<p><strong>What this means:</strong> Measure loading, responsiveness, and visual stability; optimize the largest user-visible bottlenecks first.</p><p><strong>How to study it:</strong> In this Advanced Web example, identify the input, the Performance and Core Web Vitals rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>&lt;img src=&quot;hero.webp&quot; width=&quot;1200&quot; height=&quot;700&quot; fetchpriority=&quot;high&quot; alt=&quot;Product view&quot;&gt;\n&lt;script src=&quot;app.js&quot; defer&gt;&lt;/script&gt;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Advanced Web Development example for Performance and Core Web Vitals. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Performance and Core Web Vitals example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Performance and Core Web Vitals — implementation pattern",
+        "code": "<img src=\"hero.webp\" width=\"1200\" height=\"700\" fetchpriority=\"high\" alt=\"Product view\">\n<script src=\"app.js\" defer></script>"
+      }
+    ],
+    "tryCode": "<img src=\"hero.webp\" width=\"1200\" height=\"700\" fetchpriority=\"high\" alt=\"Product view\">\n<script src=\"app.js\" defer></script>",
+    "mistakes": [
+      "In the Advanced Web: Performance and Core Web Vitals example, identify each step before adapting it.",
+      "For Advanced Web: Performance and Core Web Vitals, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Advanced Web: Performance and Core Web Vitals, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Advanced Web: Performance and Core Web Vitals for the problem it addresses, and explain why it fits.",
+      "For Advanced Web: Performance and Core Web Vitals, verify one typical case and one edge case.",
+      "When a test for Advanced Web: Performance and Core Web Vitals fails, use the error to guide one focused correction.",
+      "Adapt the Advanced Web: Performance and Core Web Vitals example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Performance and Core Web Vitals in Advanced Web?",
+      "options": [
+        "CSP, HSTS, Referrer-Policy, Permissions-Policy and related headers give browsers safer rules for running content.",
+        "Use cache headers and CDNs to serve reusable assets quickly while ensuring updated content reaches users.",
+        "Measure loading, responsiveness, and visual stability; optimize the largest user-visible bottlenecks first.",
+        "This approach changes styling only; it does not change the program's data or logic."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Performance and Core Web Vitals: Measure loading, responsiveness, and visual stability; optimize the largest user-visible bottlenecks first."
+    },
+    "practiceTask": "Build a small Advanced Web Development example for Performance and Core Web Vitals. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Performance and Core Web Vitals</h3><p><strong>What will you learn?</strong> In this lesson, you will learn measure loading, responsiveness, and visual stability; optimize the largest user-visible bottlenecks first.</p><p><strong>Why is this useful?</strong> This Advanced Web lesson shows how Performance and Core Web Vitals applies and what its result means.</p><p><strong>How should you study?</strong> For Performance and Core Web Vitals, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Advanced Web Development example for Performance and Core Web Vitals. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This configuration or reference snippet is shown as text; it is not executable JavaScript."
+  },
+  {
+    "id": "caching",
+    "title": "Caching and CDN",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 20 min",
+    "subtitle": "Use cache headers and CDNs to serve reusable assets quickly while ensuring updated content reaches users.",
+    "learningPoints": [
+      "Explain the main idea of Advanced Web: Caching and CDN and why it matters.",
+      "Identify the rule that applies to Advanced Web: Caching and CDN and describe when it is useful.",
+      "Trace the Advanced Web: Caching and CDN example and explain what each important part contributes.",
+      "Build a small Advanced Web Development example for Caching and CDN. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Advanced Web: Caching and CDN, then compare the results."
+    ],
+    "syntax": "Cache-Control: public, max-age=31536000, immutable\n# Use content-hashed filenames for versioned assets.",
+    "explanation": "<p><strong>What this means:</strong> Use cache headers and CDNs to serve reusable assets quickly while ensuring updated content reaches users.</p><p><strong>How to study it:</strong> In this Advanced Web example, identify the input, the Caching and CDN rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>Cache-Control: public, max-age=31536000, immutable\n# Use content-hashed filenames for versioned assets.</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Advanced Web Development example for Caching and CDN. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Caching and CDN example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Caching and CDN — implementation pattern",
+        "code": "Cache-Control: public, max-age=31536000, immutable\n# Use content-hashed filenames for versioned assets."
+      }
+    ],
+    "tryCode": "Cache-Control: public, max-age=31536000, immutable\n# Use content-hashed filenames for versioned assets.",
+    "mistakes": [
+      "In the Advanced Web: Caching and CDN example, identify each step before adapting it.",
+      "For Advanced Web: Caching and CDN, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Advanced Web: Caching and CDN, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Advanced Web: Caching and CDN for the problem it addresses, and explain why it fits.",
+      "For Advanced Web: Caching and CDN, verify one typical case and one edge case.",
+      "When a test for Advanced Web: Caching and CDN fails, use the error to guide one focused correction.",
+      "Adapt the Advanced Web: Caching and CDN example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Caching and CDN in Advanced Web?",
+      "options": [
+        "Deploy reproducible builds, monitor errors and latency, and make rollback paths clear.",
+        "Use cache headers and CDNs to serve reusable assets quickly while ensuring updated content reaches users.",
+        "Understand request methods, status codes, headers, HTTPS, caching, and how browsers communicate with servers.",
+        "If event listeners, timers, observers and subscriptions are not cleaned up, long-lived pages can leak memory."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Caching and CDN: Use cache headers and CDNs to serve reusable assets quickly while ensuring updated content reaches users."
+    },
+    "practiceTask": "Build a small Advanced Web Development example for Caching and CDN. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Caching and CDN</h3><p><strong>What will you learn?</strong> In this lesson, you will learn use cache headers and cdns to serve reusable assets quickly while ensuring updated content reaches users.</p><p><strong>Why is this useful?</strong> This Advanced Web lesson shows how Caching and CDN applies and what its result means.</p><p><strong>How should you study?</strong> For Caching and CDN, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Advanced Web Development example for Caching and CDN. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This configuration or reference snippet is shown as text; it is not executable JavaScript."
+  },
+  {
+    "id": "responsive",
+    "title": "Advanced Responsive Design",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 20 min",
+    "subtitle": "Use intrinsic layouts, container queries, responsive media, and real content to avoid brittle device-specific breakpoints.",
+    "learningPoints": [
+      "Explain the main idea of Advanced Web: Advanced Responsive Design and why it matters.",
+      "Identify the rule that applies to Advanced Web: Advanced Responsive Design and describe when it is useful.",
+      "Trace the Advanced Web: Advanced Responsive Design example and explain what each important part contributes.",
+      "Build a small Advanced Web Development example for Advanced Responsive Design. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Advanced Web: Advanced Responsive Design, then compare the results."
+    ],
+    "syntax": "@container card (min-width: 30rem) { .card { display: grid; grid-template-columns: 1fr 2fr; } }",
+    "explanation": "<p><strong>What this means:</strong> Use intrinsic layouts, container queries, responsive media, and real content to avoid brittle device-specific breakpoints.</p><p><strong>How to study it:</strong> In this Advanced Web example, identify the input, the Advanced Responsive Design rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>@container card (min-width: 30rem) { .card { display: grid; grid-template-columns: 1fr 2fr; } }</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Advanced Web Development example for Advanced Responsive Design. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Advanced Responsive Design example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Advanced Responsive Design — implementation pattern",
+        "code": "@container card (min-width: 30rem) { .card { display: grid; grid-template-columns: 1fr 2fr; } }"
+      }
+    ],
+    "tryCode": ".sample-card { container: card / inline-size; }\n@container card (min-width: 30rem) {\n  .sample-card { display: grid; grid-template-columns: 1fr 2fr; }\n}",
+    "mistakes": [
+      "In the Advanced Web: Advanced Responsive Design example, identify each step before adapting it.",
+      "For Advanced Web: Advanced Responsive Design, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Advanced Web: Advanced Responsive Design, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Advanced Web: Advanced Responsive Design for the problem it addresses, and explain why it fits.",
+      "For Advanced Web: Advanced Responsive Design, verify one typical case and one edge case.",
+      "When a test for Advanced Web: Advanced Responsive Design fails, use the error to guide one focused correction.",
+      "Adapt the Advanced Web: Advanced Responsive Design example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Advanced Responsive Design in Advanced Web?",
+      "options": [
+        "Use intrinsic layouts, container queries, responsive media, and real content to avoid brittle device-specific breakpoints.",
+        "Coordinate asynchronous work, handle errors, and cancel requests that are no longer needed.",
+        "This approach changes styling only; it does not change the program's data or logic.",
+        "Performance work should use browser profiling, network activity, CPU work and real-user measurements instead of guessing."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Advanced Responsive Design: Use intrinsic layouts, container queries, responsive media, and real content to avoid brittle device-specific breakpoints."
+    },
+    "practiceTask": "Build a small Advanced Web Development example for Advanced Responsive Design. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Advanced Responsive Design</h3><p><strong>What will you learn?</strong> In this lesson, you will learn use intrinsic layouts, container queries, responsive media, and real content to avoid brittle device-specific breakpoints.</p><p><strong>Why is this useful?</strong> This Advanced Web lesson shows how Advanced Responsive Design applies and what its result means.</p><p><strong>How should you study?</strong> For Advanced Responsive Design, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Advanced Web Development example for Advanced Responsive Design. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "css"
+  },
+  {
+    "id": "web-components",
+    "title": "Web Components",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 20 min",
+    "subtitle": "Custom elements and shadow DOM support reusable components with encapsulated markup and styles.",
+    "learningPoints": [
+      "Explain the main idea of Advanced Web: Web Components and why it matters.",
+      "Identify the rule that applies to Advanced Web: Web Components and describe when it is useful.",
+      "Trace the Advanced Web: Web Components example and explain what each important part contributes.",
+      "Build a small Advanced Web Development example for Web Components. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Advanced Web: Web Components, then compare the results."
+    ],
+    "syntax": "class UserCard extends HTMLElement {\n  connectedCallback() { this.textContent = this.getAttribute(\"name\") ?? \"Guest\"; }\n}\ncustomElements.define(\"user-card\", UserCard);",
+    "explanation": "<p><strong>What this means:</strong> Custom elements and shadow DOM support reusable components with encapsulated markup and styles.</p><p><strong>How to study it:</strong> In this Advanced Web example, identify the input, the Web Components rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>class UserCard extends HTMLElement {\n  connectedCallback() { this.textContent = this.getAttribute(&quot;name&quot;) ?? &quot;Guest&quot;; }\n}\ncustomElements.define(&quot;user-card&quot;, UserCard);</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Advanced Web Development example for Web Components. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Web Components example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Web Components — implementation pattern",
+        "code": "class UserCard extends HTMLElement {\n  connectedCallback() { this.textContent = this.getAttribute(\"name\") ?? \"Guest\"; }\n}\ncustomElements.define(\"user-card\", UserCard);"
+      }
+    ],
+    "tryCode": "class UserCard extends HTMLElement {\n  connectedCallback() {\n    this.textContent = this.getAttribute(\"name\") ?? \"Guest\";\n  }\n}\ncustomElements.define(\"user-card-demo\", UserCard);\nconst card = document.createElement(\"user-card-demo\");\ncard.setAttribute(\"name\", \"Ada\");\ndocument.body.append(card);",
+    "mistakes": [
+      "In the Advanced Web: Web Components example, identify each step before adapting it.",
+      "For Advanced Web: Web Components, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Advanced Web: Web Components, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Advanced Web: Web Components for the problem it addresses, and explain why it fits.",
+      "For Advanced Web: Web Components, verify one typical case and one edge case.",
+      "When a test for Advanced Web: Web Components fails, use the error to guide one focused correction.",
+      "Adapt the Advanced Web: Web Components example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Web Components in Advanced Web?",
+      "options": [
+        "Authentication verifies identity; authorization checks permitted actions. Use secure sessions and least privilege.",
+        "Organize code into modules and use build tools to bundle, optimize, and manage dependencies for production.",
+        "This code does not execute. It only organizes content in the document.",
+        "Custom elements and shadow DOM support reusable components with encapsulated markup and styles."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Web Components: Custom elements and shadow DOM support reusable components with encapsulated markup and styles."
+    },
+    "practiceTask": "Build a small Advanced Web Development example for Web Components. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Web Components</h3><p><strong>What will you learn?</strong> In this lesson, you will learn custom elements and shadow dom support reusable components with encapsulated markup and styles.</p><p><strong>Why is this useful?</strong> This Advanced Web lesson shows how Web Components applies and what its result means.</p><p><strong>How should you study?</strong> For Web Components, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Advanced Web Development example for Web Components. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "javascript"
+  },
+  {
+    "id": "pwa",
+    "title": "Progressive Web Apps",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 20 min",
+    "subtitle": "Progressive enhancement keeps core tasks available while optional app-like features improve the experience.",
+    "learningPoints": [
+      "Explain the main idea of Advanced Web: Progressive Web Apps and why it matters.",
+      "Identify the rule that applies to Advanced Web: Progressive Web Apps and describe when it is useful.",
+      "Trace the Advanced Web: Progressive Web Apps example and explain what each important part contributes.",
+      "Build a small Advanced Web Development example for Progressive Web Apps. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Advanced Web: Progressive Web Apps, then compare the results."
+    ],
+    "syntax": "if (\"serviceWorker\" in navigator) {\n  navigator.serviceWorker.register(\"/sw.js\");\n}",
+    "explanation": "<p><strong>What this means:</strong> Progressive enhancement keeps core tasks available while optional app-like features improve the experience.</p><p><strong>How to study it:</strong> In this Advanced Web example, identify the input, the Progressive Web Apps rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>if (&quot;serviceWorker&quot; in navigator) {\n  navigator.serviceWorker.register(&quot;/sw.js&quot;);\n}</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Advanced Web Development example for Progressive Web Apps. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Progressive Web Apps example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Progressive Web Apps — implementation pattern",
+        "code": "if (\"serviceWorker\" in navigator) {\n  navigator.serviceWorker.register(\"/sw.js\");\n}"
+      }
+    ],
+    "tryCode": "if (\"serviceWorker\" in navigator) {\n  navigator.serviceWorker.register(\"/sw.js\");\n}",
+    "mistakes": [
+      "In the Advanced Web: Progressive Web Apps example, identify each step before adapting it.",
+      "For Advanced Web: Progressive Web Apps, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Advanced Web: Progressive Web Apps, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Advanced Web: Progressive Web Apps for the problem it addresses, and explain why it fits.",
+      "For Advanced Web: Progressive Web Apps, verify one typical case and one edge case.",
+      "When a test for Advanced Web: Progressive Web Apps fails, use the error to guide one focused correction.",
+      "Adapt the Advanced Web: Progressive Web Apps example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Progressive Web Apps in Advanced Web?",
+      "options": [
+        "CSP restricts where scripts and other resources may load from, reducing the impact of injection flaws.",
+        "Treat input as untrusted. Prevent XSS and CSRF, protect secrets, validate server-side, and set defensive headers.",
+        "Progressive enhancement keeps core tasks available while optional app-like features improve the experience.",
+        "Measure loading, responsiveness, and visual stability; optimize the largest user-visible bottlenecks first."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Progressive Web Apps: Progressive enhancement keeps core tasks available while optional app-like features improve the experience."
+    },
+    "practiceTask": "Build a small Advanced Web Development example for Progressive Web Apps. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Progressive Web Apps</h3><p><strong>What will you learn?</strong> In this lesson, you will learn progressive enhancement keeps core tasks available while optional app-like features improve the experience.</p><p><strong>Why is this useful?</strong> This Advanced Web lesson shows how Progressive Web Apps applies and what its result means.</p><p><strong>How should you study?</strong> For Progressive Web Apps, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Advanced Web Development example for Progressive Web Apps. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This configuration or reference snippet is shown as text; it is not executable JavaScript."
+  },
+  {
+    "id": "service-workers",
+    "title": "Service Workers and Offline Caching",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 20 min",
+    "subtitle": "Service workers can intercept requests and cache selected assets; design cache updates and offline fallbacks deliberately.",
+    "learningPoints": [
+      "Explain the main idea of Advanced Web: Service Workers and Offline Caching and why it matters.",
+      "Identify the rule that applies to Advanced Web: Service Workers and Offline Caching and describe when it is useful.",
+      "Trace the Advanced Web: Service Workers and Offline Caching example and explain what each important part contributes.",
+      "Build a small Advanced Web Development example for Service Workers and Offline Caching. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Advanced Web: Service Workers and Offline Caching, then compare the results."
+    ],
+    "syntax": "self.addEventListener(\"install\", event => {\n  event.waitUntil(caches.open(\"app-v1\").then(cache => cache.addAll([\"/\", \"/app.css\"])));\n});",
+    "explanation": "<p><strong>What this means:</strong> Service workers can intercept requests and cache selected assets; design cache updates and offline fallbacks deliberately.</p><p><strong>How to study it:</strong> In this Advanced Web example, identify the input, the Service Workers and Offline Caching rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>self.addEventListener(&quot;install&quot;, event =&gt; {\n  event.waitUntil(caches.open(&quot;app-v1&quot;).then(cache =&gt; cache.addAll([&quot;/&quot;, &quot;/app.css&quot;])));\n});</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Advanced Web Development example for Service Workers and Offline Caching. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Service Workers and Offline Caching example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Service Workers and Offline Caching — implementation pattern",
+        "code": "self.addEventListener(\"install\", event => {\n  event.waitUntil(caches.open(\"app-v1\").then(cache => cache.addAll([\"/\", \"/app.css\"])));\n});"
+      }
+    ],
+    "tryCode": "self.addEventListener(\"install\", event => {\n  event.waitUntil(caches.open(\"app-v1\").then(cache => cache.addAll([\"/\", \"/app.css\"])));\n});",
+    "mistakes": [
+      "In the Advanced Web: Service Workers and Offline Caching example, identify each step before adapting it.",
+      "For Advanced Web: Service Workers and Offline Caching, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Advanced Web: Service Workers and Offline Caching, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Advanced Web: Service Workers and Offline Caching for the problem it addresses, and explain why it fits.",
+      "For Advanced Web: Service Workers and Offline Caching, verify one typical case and one edge case.",
+      "When a test for Advanced Web: Service Workers and Offline Caching fails, use the error to guide one focused correction.",
+      "Adapt the Advanced Web: Service Workers and Offline Caching example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Service Workers and Offline Caching in Advanced Web?",
+      "options": [
+        "Understand request methods, status codes, headers, HTTPS, caching, and how browsers communicate with servers.",
+        "Service workers can intercept requests and cache selected assets; design cache updates and offline fallbacks deliberately.",
+        "Custom elements and shadow DOM support reusable components with encapsulated markup and styles.",
+        "Separate UI, domain logic, and data access so each part can evolve and be tested independently."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Service Workers and Offline Caching: Service workers can intercept requests and cache selected assets; design cache updates and offline fallbacks deliberately."
+    },
+    "practiceTask": "Build a small Advanced Web Development example for Service Workers and Offline Caching. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Service Workers and Offline Caching</h3><p><strong>What will you learn?</strong> In this lesson, you will learn service workers can intercept requests and cache selected assets; design cache updates and offline fallbacks deliberately.</p><p><strong>Why is this useful?</strong> This Advanced Web lesson shows how Service Workers and Offline Caching applies and what its result means.</p><p><strong>How should you study?</strong> For Service Workers and Offline Caching, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Advanced Web Development example for Service Workers and Offline Caching. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This configuration or reference snippet is shown as text; it is not executable JavaScript."
+  },
+  {
+    "id": "testing",
+    "title": "Testing Strategy",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 20 min",
+    "subtitle": "Use unit tests for logic, integration tests for boundaries, and end-to-end tests for important user journeys.",
+    "learningPoints": [
+      "Explain the main idea of Advanced Web: Testing Strategy and why it matters.",
+      "Identify the rule that applies to Advanced Web: Testing Strategy and describe when it is useful.",
+      "Trace the Advanced Web: Testing Strategy example and explain what each important part contributes.",
+      "Build a small Advanced Web Development example for Testing Strategy. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Advanced Web: Testing Strategy, then compare the results."
+    ],
+    "syntax": "test(\"adds values\", () => {\n  expect(add(2, 3)).toBe(5);\n});",
+    "explanation": "<p><strong>What this means:</strong> Use unit tests for logic, integration tests for boundaries, and end-to-end tests for important user journeys.</p><p><strong>How to study it:</strong> In this Advanced Web example, identify the input, the Testing Strategy rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>test(&quot;adds values&quot;, () =&gt; {\n  expect(add(2, 3)).toBe(5);\n});</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Advanced Web Development example for Testing Strategy. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Testing Strategy example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Testing Strategy — implementation pattern",
+        "code": "test(\"adds values\", () => {\n  expect(add(2, 3)).toBe(5);\n});"
+      }
+    ],
+    "tryCode": "function add(a, b) { return a + b; }\nconst passed = add(2, 3) === 5;\nconsole.log(passed ? \"PASS: add returns 5\" : \"FAIL\");",
+    "mistakes": [
+      "In the Advanced Web: Testing Strategy example, identify each step before adapting it.",
+      "For Advanced Web: Testing Strategy, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Advanced Web: Testing Strategy, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Advanced Web: Testing Strategy for the problem it addresses, and explain why it fits.",
+      "For Advanced Web: Testing Strategy, verify one typical case and one edge case.",
+      "When a test for Advanced Web: Testing Strategy fails, use the error to guide one focused correction.",
+      "Adapt the Advanced Web: Testing Strategy example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Testing Strategy in Advanced Web?",
+      "options": [
+        "Use unit tests for logic, integration tests for boundaries, and end-to-end tests for important user journeys.",
+        "Automate formatting, tests, and builds on each change so regressions are found before deployment.",
+        "Bring architecture, accessibility, security, testing, performance, and deployment together in a complete project.",
+        "CSP, HSTS, Referrer-Policy, Permissions-Policy and related headers give browsers safer rules for running content."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Testing Strategy: Use unit tests for logic, integration tests for boundaries, and end-to-end tests for important user journeys."
+    },
+    "practiceTask": "Build a small Advanced Web Development example for Testing Strategy. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Testing Strategy</h3><p><strong>What will you learn?</strong> In this lesson, you will learn use unit tests for logic, integration tests for boundaries, and end-to-end tests for important user journeys.</p><p><strong>Why is this useful?</strong> This Advanced Web lesson shows how Testing Strategy applies and what its result means.</p><p><strong>How should you study?</strong> For Testing Strategy, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Advanced Web Development example for Testing Strategy. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "javascript"
+  },
+  {
+    "id": "ci",
+    "title": "Git and Continuous Integration",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 20 min",
+    "subtitle": "Automate formatting, tests, and builds on each change so regressions are found before deployment.",
+    "learningPoints": [
+      "Explain the main idea of Advanced Web: Git and Continuous Integration and why it matters.",
+      "Identify the rule that applies to Advanced Web: Git and Continuous Integration and describe when it is useful.",
+      "Trace the Advanced Web: Git and Continuous Integration example and explain what each important part contributes.",
+      "Build a small Advanced Web Development example for Git and Continuous Integration. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Advanced Web: Git and Continuous Integration, then compare the results."
+    ],
+    "syntax": "// CI stages\ncheckout → install → lint → test → build",
+    "explanation": "<p><strong>What this means:</strong> Automate formatting, tests, and builds on each change so regressions are found before deployment.</p><p><strong>How to study it:</strong> In this Advanced Web example, identify the input, the Git and Continuous Integration rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>// CI stages\ncheckout → install → lint → test → build</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Advanced Web Development example for Git and Continuous Integration. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Git and Continuous Integration example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Git and Continuous Integration — implementation pattern",
+        "code": "// CI stages\ncheckout → install → lint → test → build"
+      }
+    ],
+    "tryCode": "// CI stages\ncheckout → install → lint → test → build",
+    "mistakes": [
+      "In the Advanced Web: Git and Continuous Integration example, identify each step before adapting it.",
+      "For Advanced Web: Git and Continuous Integration, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Advanced Web: Git and Continuous Integration, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Advanced Web: Git and Continuous Integration for the problem it addresses, and explain why it fits.",
+      "For Advanced Web: Git and Continuous Integration, verify one typical case and one edge case.",
+      "When a test for Advanced Web: Git and Continuous Integration fails, use the error to guide one focused correction.",
+      "Adapt the Advanced Web: Git and Continuous Integration example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Git and Continuous Integration in Advanced Web?",
+      "options": [
+        "IntersectionObserver, ResizeObserver, Web Workers, BroadcastChannel and other browser APIs make complex interactions more efficient.",
+        "GraphQL lets clients request specific fields, but schema control, authorization, caching and query complexity remain important.",
+        "In complex interfaces, keep server state, URL state, form state and local UI state separate to reduce unnecessary complexity.",
+        "Automate formatting, tests, and builds on each change so regressions are found before deployment."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Git and Continuous Integration: Automate formatting, tests, and builds on each change so regressions are found before deployment."
+    },
+    "practiceTask": "Build a small Advanced Web Development example for Git and Continuous Integration. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Git and Continuous Integration</h3><p><strong>What will you learn?</strong> In this lesson, you will learn automate formatting, tests, and builds on each change so regressions are found before deployment.</p><p><strong>Why is this useful?</strong> This Advanced Web lesson shows how Git and Continuous Integration applies and what its result means.</p><p><strong>How should you study?</strong> For Git and Continuous Integration, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Advanced Web Development example for Git and Continuous Integration. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This configuration or reference snippet is shown as text; it is not executable JavaScript."
+  },
+  {
+    "id": "deployment",
+    "title": "Deployment and Observability",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 20 min",
+    "subtitle": "Deploy reproducible builds, monitor errors and latency, and make rollback paths clear.",
+    "learningPoints": [
+      "Explain the main idea of Advanced Web: Deployment and Observability and why it matters.",
+      "Identify the rule that applies to Advanced Web: Deployment and Observability and describe when it is useful.",
+      "Trace the Advanced Web: Deployment and Observability example and explain what each important part contributes.",
+      "Build a small Advanced Web Development example for Deployment and Observability. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Advanced Web: Deployment and Observability, then compare the results."
+    ],
+    "syntax": "// Record useful context without secrets\nlogger.error({ requestId, route, errorCode });",
+    "explanation": "<p><strong>What this means:</strong> Deploy reproducible builds, monitor errors and latency, and make rollback paths clear.</p><p><strong>How to study it:</strong> In this Advanced Web example, identify the input, the Deployment and Observability rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>// Record useful context without secrets\nlogger.error({ requestId, route, errorCode });</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Advanced Web Development example for Deployment and Observability. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Deployment and Observability example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Deployment and Observability — implementation pattern",
+        "code": "// Record useful context without secrets\nlogger.error({ requestId, route, errorCode });"
+      }
+    ],
+    "tryCode": "// Record useful context without secrets\nlogger.error({ requestId, route, errorCode });",
+    "mistakes": [
+      "In the Advanced Web: Deployment and Observability example, identify each step before adapting it.",
+      "For Advanced Web: Deployment and Observability, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Advanced Web: Deployment and Observability, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Advanced Web: Deployment and Observability for the problem it addresses, and explain why it fits.",
+      "For Advanced Web: Deployment and Observability, verify one typical case and one edge case.",
+      "When a test for Advanced Web: Deployment and Observability fails, use the error to guide one focused correction.",
+      "Adapt the Advanced Web: Deployment and Observability example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Deployment and Observability in Advanced Web?",
+      "options": [
+        "A production-grade web application requires validating architecture, accessibility, security, performance, testing, monitoring and deployment together.",
+        "Use static types, interfaces, and narrowing to catch many mistakes before code runs.",
+        "Deploy reproducible builds, monitor errors and latency, and make rollback paths clear.",
+        "WebSockets provide long-lived two-way connections, but they require careful reconnect, authorization, backpressure and cleanup handling."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Deployment and Observability: Deploy reproducible builds, monitor errors and latency, and make rollback paths clear."
+    },
+    "practiceTask": "Build a small Advanced Web Development example for Deployment and Observability. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Deployment and Observability</h3><p><strong>What will you learn?</strong> In this lesson, you will learn deploy reproducible builds, monitor errors and latency, and make rollback paths clear.</p><p><strong>Why is this useful?</strong> This Advanced Web lesson shows how Deployment and Observability applies and what its result means.</p><p><strong>How should you study?</strong> For Deployment and Observability, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Advanced Web Development example for Deployment and Observability. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This configuration or reference snippet is shown as text; it is not executable JavaScript."
+  },
+  {
+    "id": "capstone",
+    "title": "Capstone: Production Web App",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 20 min",
+    "subtitle": "Bring architecture, accessibility, security, testing, performance, and deployment together in a complete project.",
+    "learningPoints": [
+      "Explain the main idea of Advanced Web: Capstone: Production Web App and why it matters.",
+      "Identify the rule that applies to Advanced Web: Capstone: Production Web App and describe when it is useful.",
+      "Trace the Advanced Web: Capstone: Production Web App example and explain what each important part contributes.",
+      "Build a small Advanced Web Development example for Capstone: Production Web App. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Advanced Web: Capstone: Production Web App, then compare the results."
+    ],
+    "syntax": "// Capstone checklist\n// 1. Accessible UI  2. Validated API  3. Tests\n// 4. Secure configuration  5. Monitoring and rollback",
+    "explanation": "<p><strong>What this means:</strong> Bring architecture, accessibility, security, testing, performance, and deployment together in a complete project.</p><p><strong>How to study it:</strong> In this Advanced Web example, identify the input, the Capstone: Production Web App rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>// Capstone checklist\n// 1. Accessible UI  2. Validated API  3. Tests\n// 4. Secure configuration  5. Monitoring and rollback</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Advanced Web Development example for Capstone: Production Web App. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Capstone: Production Web App example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Capstone: Production Web App — implementation pattern",
+        "code": "// Capstone checklist\n// 1. Accessible UI  2. Validated API  3. Tests\n// 4. Secure configuration  5. Monitoring and rollback"
+      }
+    ],
+    "tryCode": "// Capstone checklist\n// 1. Accessible UI  2. Validated API  3. Tests\n// 4. Secure configuration  5. Monitoring and rollback",
+    "mistakes": [
+      "In the Advanced Web: Capstone: Production Web App example, identify each step before adapting it.",
+      "For Advanced Web: Capstone: Production Web App, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Advanced Web: Capstone: Production Web App, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Advanced Web: Capstone: Production Web App for the problem it addresses, and explain why it fits.",
+      "For Advanced Web: Capstone: Production Web App, verify one typical case and one edge case.",
+      "When a test for Advanced Web: Capstone: Production Web App fails, use the error to guide one focused correction.",
+      "Adapt the Advanced Web: Capstone: Production Web App example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Capstone: Production Web App in Advanced Web?",
+      "options": [
+        "Combine semantic HTML, keyboard testing, screen-reader checks, and automated tools; fix barriers in user workflows.",
+        "Bring architecture, accessibility, security, testing, performance, and deployment together in a complete project.",
+        "If event listeners, timers, observers and subscriptions are not cleaned up, long-lived pages can leak memory.",
+        "Understand request methods, status codes, headers, HTTPS, caching, and how browsers communicate with servers."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Capstone: Production Web App: Bring architecture, accessibility, security, testing, performance, and deployment together in a complete project."
+    },
+    "practiceTask": "Build a small Advanced Web Development example for Capstone: Production Web App. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Capstone: Production Web App</h3><p><strong>What will you learn?</strong> In this lesson, you will learn bring architecture, accessibility, security, testing, performance, and deployment together in a complete project.</p><p><strong>Why is this useful?</strong> This Advanced Web lesson shows how Capstone: Production Web App applies and what its result means.</p><p><strong>How should you study?</strong> For Capstone: Production Web App, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Advanced Web Development example for Capstone: Production Web App. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This configuration or reference snippet is shown as text; it is not executable JavaScript."
+  },
+  {
+    "id": "browser-apis",
+    "title": "Advanced Browser APIs",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 25 min",
+    "subtitle": "IntersectionObserver, ResizeObserver, Web Workers, BroadcastChannel and other browser APIs make complex interactions more efficient.",
+    "learningPoints": [
+      "Explain the main idea of Advanced Web: Advanced Browser APIs and why it matters.",
+      "Identify the rule that applies to Advanced Web: Advanced Browser APIs and describe when it is useful.",
+      "Trace the Advanced Web: Advanced Browser APIs example and explain what each important part contributes.",
+      "Build a small Advanced Web Development example for Advanced Browser APIs. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Advanced Web: Advanced Browser APIs, then compare the results."
+    ],
+    "syntax": "const observer = new IntersectionObserver(entries => {\n  for (const entry of entries) if (entry.isIntersecting) entry.target.classList.add(\"visible\");\n});\nobserver.observe(document.querySelector(\".card\"));",
+    "examples": [
+      {
+        "title": "Advanced Browser APIs — practical example",
+        "code": "const observer = new IntersectionObserver(entries => {\n  for (const entry of entries) if (entry.isIntersecting) entry.target.classList.add(\"visible\");\n});\nobserver.observe(document.querySelector(\".card\"));"
+      }
+    ],
+    "tryCode": "const target = document.createElement(\"p\");\ntarget.textContent = \"Observe this element\";\ndocument.body.append(target);\nconst observer = new IntersectionObserver(entries => {\n  for (const entry of entries) {\n    if (entry.isIntersecting) console.log(\"Visible:\", entry.target.textContent);\n  }\n});\nobserver.observe(target);\nsetTimeout(() => observer.disconnect(), 1000);",
+    "mistakes": [
+      "In the Advanced Web: Advanced Browser APIs example, identify each step before adapting it.",
+      "For Advanced Web: Advanced Browser APIs, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Advanced Web: Advanced Browser APIs, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Advanced Web: Advanced Browser APIs for the problem it addresses, and explain why it fits.",
+      "For Advanced Web: Advanced Browser APIs, verify one typical case and one edge case.",
+      "When a test for Advanced Web: Advanced Browser APIs fails, use the error to guide one focused correction.",
+      "Adapt the Advanced Web: Advanced Browser APIs example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Advanced Browser APIs in Advanced Web?",
+      "options": [
+        "IntersectionObserver, ResizeObserver, Web Workers, BroadcastChannel and other browser APIs make complex interactions more efficient.",
+        "A production-grade web application requires validating architecture, accessibility, security, performance, testing, monitoring and deployment together.",
+        "Treat input as untrusted. Prevent XSS and CSRF, protect secrets, validate server-side, and set defensive headers.",
+        "Use unit tests for logic, integration tests for boundaries, and end-to-end tests for important user journeys."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Advanced Browser APIs: IntersectionObserver, ResizeObserver, Web Workers, BroadcastChannel and other browser APIs make complex interactions more efficient."
+    },
+    "explanation": "<p><strong>What this means:</strong> IntersectionObserver, ResizeObserver, Web Workers, BroadcastChannel and other browser APIs make complex interactions more efficient.</p><p><strong>How to study it:</strong> In this Advanced Web example, identify the input, the Advanced Browser APIs rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>const observer = new IntersectionObserver(entries =&gt; {\n  for (const entry of entries) if (entry.isIntersecting) entry.target.classList.add(&quot;visible&quot;);\n});\nobserver.observe(document.querySelector(&quot;.card&quot;));</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Advanced Web Development example for Advanced Browser APIs. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Advanced Browser APIs example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Advanced Web Development example for Advanced Browser APIs. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Advanced Browser APIs</h3><p><strong>What will you learn?</strong> In this lesson, you will learn intersectionobserver, resizeobserver, web workers, broadcastchannel and other browser apis make complex interactions more efficient.</p><p><strong>Why is this useful?</strong> This Advanced Web lesson shows how Advanced Browser APIs applies and what its result means.</p><p><strong>How should you study?</strong> For Advanced Browser APIs, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Advanced Web Development example for Advanced Browser APIs. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "javascript"
+  },
+  {
+    "id": "security-headers",
+    "title": "Web Security Headers",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 25 min",
+    "subtitle": "CSP, HSTS, Referrer-Policy, Permissions-Policy and related headers give browsers safer rules for running content.",
+    "learningPoints": [
+      "Explain the main idea of Advanced Web: Web Security Headers and why it matters.",
+      "Identify the rule that applies to Advanced Web: Web Security Headers and describe when it is useful.",
+      "Trace the Advanced Web: Web Security Headers example and explain what each important part contributes.",
+      "Build a small Advanced Web Development example for Web Security Headers. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Advanced Web: Web Security Headers, then compare the results."
+    ],
+    "syntax": "Content-Security-Policy: default-src 'self'; script-src 'self'\nReferrer-Policy: strict-origin-when-cross-origin",
+    "examples": [
+      {
+        "title": "Web Security Headers — practical example",
+        "code": "Content-Security-Policy: default-src 'self'; script-src 'self'\nReferrer-Policy: strict-origin-when-cross-origin"
+      }
+    ],
+    "tryCode": "Content-Security-Policy: default-src 'self'; script-src 'self'\nReferrer-Policy: strict-origin-when-cross-origin",
+    "mistakes": [
+      "In the Advanced Web: Web Security Headers example, identify each step before adapting it.",
+      "For Advanced Web: Web Security Headers, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Advanced Web: Web Security Headers, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Advanced Web: Web Security Headers for the problem it addresses, and explain why it fits.",
+      "For Advanced Web: Web Security Headers, verify one typical case and one edge case.",
+      "When a test for Advanced Web: Web Security Headers fails, use the error to guide one focused correction.",
+      "Adapt the Advanced Web: Web Security Headers example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Web Security Headers in Advanced Web?",
+      "options": [
+        "This code does not execute. It only organizes content in the document.",
+        "Use cache headers and CDNs to serve reusable assets quickly while ensuring updated content reaches users.",
+        "GraphQL lets clients request specific fields, but schema control, authorization, caching and query complexity remain important.",
+        "CSP, HSTS, Referrer-Policy, Permissions-Policy and related headers give browsers safer rules for running content."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Web Security Headers: CSP, HSTS, Referrer-Policy, Permissions-Policy and related headers give browsers safer rules for running content."
+    },
+    "explanation": "<p><strong>What this means:</strong> CSP, HSTS, Referrer-Policy, Permissions-Policy and related headers give browsers safer rules for running content.</p><p><strong>How to study it:</strong> In this Advanced Web example, identify the input, the Web Security Headers rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>Content-Security-Policy: default-src &#x27;self&#x27;; script-src &#x27;self&#x27;\nReferrer-Policy: strict-origin-when-cross-origin</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Advanced Web Development example for Web Security Headers. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Web Security Headers example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Advanced Web Development example for Web Security Headers. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Web Security Headers</h3><p><strong>What will you learn?</strong> In this lesson, you will learn csp, hsts, referrer-policy, permissions-policy and related headers give browsers safer rules for running content.</p><p><strong>Why is this useful?</strong> This Advanced Web lesson shows how Web Security Headers applies and what its result means.</p><p><strong>How should you study?</strong> For Web Security Headers, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Advanced Web Development example for Web Security Headers. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This configuration or reference snippet is shown as text; it is not executable JavaScript."
+  },
+  {
+    "id": "oauth-oidc",
+    "title": "OAuth 2.0 and OpenID Connect",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 25 min",
+    "subtitle": "Modern authentication requires understanding OAuth authorization and the OpenID Connect identity layer as separate concepts.",
+    "learningPoints": [
+      "Explain the main idea of Advanced Web: OAuth 2.0 and OpenID Connect and why it matters.",
+      "Identify the rule that applies to Advanced Web: OAuth 2.0 and OpenID Connect and describe when it is useful.",
+      "Trace the Advanced Web: OAuth 2.0 and OpenID Connect example and explain what each important part contributes.",
+      "Build a small Advanced Web Development example for OAuth 2.0 and OpenID Connect. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Advanced Web: OAuth 2.0 and OpenID Connect, then compare the results."
+    ],
+    "syntax": "Authorization Code + PKCE\nBrowser → Authorization Server → Callback → Token/Session",
+    "examples": [
+      {
+        "title": "OAuth 2.0 and OpenID Connect — practical example",
+        "code": "Authorization Code + PKCE\nBrowser → Authorization Server → Callback → Token/Session"
+      }
+    ],
+    "tryCode": "Authorization Code + PKCE\nBrowser → Authorization Server → Callback → Token/Session",
+    "mistakes": [
+      "In the Advanced Web: OAuth 2.0 and OpenID Connect example, identify each step before adapting it.",
+      "For Advanced Web: OAuth 2.0 and OpenID Connect, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Advanced Web: OAuth 2.0 and OpenID Connect, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Advanced Web: OAuth 2.0 and OpenID Connect for the problem it addresses, and explain why it fits.",
+      "For Advanced Web: OAuth 2.0 and OpenID Connect, verify one typical case and one edge case.",
+      "When a test for Advanced Web: OAuth 2.0 and OpenID Connect fails, use the error to guide one focused correction.",
+      "Adapt the Advanced Web: OAuth 2.0 and OpenID Connect example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of OAuth 2.0 and OpenID Connect in Advanced Web?",
+      "options": [
+        "Use unit tests for logic, integration tests for boundaries, and end-to-end tests for important user journeys.",
+        "This approach changes styling only; it does not change the program's data or logic.",
+        "Modern authentication requires understanding OAuth authorization and the OpenID Connect identity layer as separate concepts.",
+        "Use static types, interfaces, and narrowing to catch many mistakes before code runs."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of OAuth 2.0 and OpenID Connect: Learn the main ideas of OAuth 2.0 and OpenID Connect and practise them with small examples."
+    },
+    "explanation": "<p><strong>What this means:</strong> Learn the main ideas of OAuth 2.0 and OpenID Connect and practise them with small examples.</p><p><strong>How to study it:</strong> In this Advanced Web example, identify the input, the OAuth 2.0 and OpenID Connect rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>Authorization Code + PKCE\nBrowser → Authorization Server → Callback → Token/Session</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Advanced Web Development example for OAuth 2.0 and OpenID Connect. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the OAuth 2.0 and OpenID Connect example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Advanced Web Development example for OAuth 2.0 and OpenID Connect. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to OAuth 2.0 and OpenID Connect</h3><p><strong>What will you learn?</strong> In this lesson, you will learn learn the main ideas of oauth 2.0 and openid connect and practise them with small examples.</p><p><strong>Why is this useful?</strong> This Advanced Web lesson shows how OAuth 2.0 and OpenID Connect applies and what its result means.</p><p><strong>How should you study?</strong> For OAuth 2.0 and OpenID Connect, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Advanced Web Development example for OAuth 2.0 and OpenID Connect. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This configuration or reference snippet is shown as text; it is not executable JavaScript."
+  },
+  {
+    "id": "websockets",
+    "title": "WebSockets and Real-Time Applications",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 25 min",
+    "subtitle": "WebSockets provide long-lived two-way connections, but they require careful reconnect, authorization, backpressure and cleanup handling.",
+    "learningPoints": [
+      "Explain the main idea of Advanced Web: WebSockets and Real-Time Applications and why it matters.",
+      "Identify the rule that applies to Advanced Web: WebSockets and Real-Time Applications and describe when it is useful.",
+      "Trace the Advanced Web: WebSockets and Real-Time Applications example and explain what each important part contributes.",
+      "Build a small Advanced Web Development example for WebSockets and Real-Time Applications. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Advanced Web: WebSockets and Real-Time Applications, then compare the results."
+    ],
+    "syntax": "const ws = new WebSocket(\"wss://example.com/socket\");\nws.onmessage = event => console.log(event.data);",
+    "examples": [
+      {
+        "title": "WebSockets and Real-Time Applications — practical example",
+        "code": "const ws = new WebSocket(\"wss://example.com/socket\");\nws.onmessage = event => console.log(event.data);"
+      }
+    ],
+    "tryCode": "const ws = new WebSocket(\"wss://example.com/socket\");\nws.onmessage = event => console.log(event.data);",
+    "mistakes": [
+      "In the Advanced Web: WebSockets and Real-Time Applications example, identify each step before adapting it.",
+      "For Advanced Web: WebSockets and Real-Time Applications, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Advanced Web: WebSockets and Real-Time Applications, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Advanced Web: WebSockets and Real-Time Applications for the problem it addresses, and explain why it fits.",
+      "For Advanced Web: WebSockets and Real-Time Applications, verify one typical case and one edge case.",
+      "When a test for Advanced Web: WebSockets and Real-Time Applications fails, use the error to guide one focused correction.",
+      "Adapt the Advanced Web: WebSockets and Real-Time Applications example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of WebSockets and Real-Time Applications in Advanced Web?",
+      "options": [
+        "Separate UI, domain logic, and data access so each part can evolve and be tested independently.",
+        "WebSockets provide long-lived two-way connections, but they require careful reconnect, authorization, backpressure and cleanup handling.",
+        "Design stable resource-oriented endpoints, validate input, use meaningful status codes, and version carefully.",
+        "CSP, HSTS, Referrer-Policy, Permissions-Policy and related headers give browsers safer rules for running content."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of WebSockets and Real-Time Applications: WebSockets provide long-lived two-way connections, but they require careful reconnect, authorization, backpressure and cleanup handling."
+    },
+    "explanation": "<p><strong>What this means:</strong> WebSockets provide long-lived two-way connections, but they require careful reconnect, authorization, backpressure and cleanup handling.</p><p><strong>How to study it:</strong> In this Advanced Web example, identify the input, the WebSockets and Real-Time Applications rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>const ws = new WebSocket(&quot;wss://example.com/socket&quot;);\nws.onmessage = event =&gt; console.log(event.data);</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Advanced Web Development example for WebSockets and Real-Time Applications. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the WebSockets and Real-Time Applications example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Advanced Web Development example for WebSockets and Real-Time Applications. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to WebSockets and Real-Time Applications</h3><p><strong>What will you learn?</strong> In this lesson, you will learn websockets provide long-lived two-way connections, but they require careful reconnect, authorization, backpressure and cleanup handling.</p><p><strong>Why is this useful?</strong> This Advanced Web lesson shows how WebSockets and Real-Time Applications applies and what its result means.</p><p><strong>How should you study?</strong> For WebSockets and Real-Time Applications, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Advanced Web Development example for WebSockets and Real-Time Applications. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This configuration or reference snippet is shown as text; it is not executable JavaScript."
+  },
+  {
+    "id": "graphql",
+    "title": "GraphQL and API Composition",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 25 min",
+    "subtitle": "GraphQL lets clients request specific fields, but schema control, authorization, caching and query complexity remain important.",
+    "learningPoints": [
+      "Explain the main idea of Advanced Web: GraphQL and API Composition and why it matters.",
+      "Identify the rule that applies to Advanced Web: GraphQL and API Composition and describe when it is useful.",
+      "Trace the Advanced Web: GraphQL and API Composition example and explain what each important part contributes.",
+      "Build a small Advanced Web Development example for GraphQL and API Composition. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Advanced Web: GraphQL and API Composition, then compare the results."
+    ],
+    "syntax": "query Course($id: ID!) {\n  course(id: $id) { id title lessons { id title } }\n}",
+    "examples": [
+      {
+        "title": "GraphQL and API Composition — practical example",
+        "code": "query Course($id: ID!) {\n  course(id: $id) { id title lessons { id title } }\n}"
+      }
+    ],
+    "tryCode": "query Course($id: ID!) {\n  course(id: $id) { id title lessons { id title } }\n}",
+    "mistakes": [
+      "In the Advanced Web: GraphQL and API Composition example, identify each step before adapting it.",
+      "For Advanced Web: GraphQL and API Composition, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Advanced Web: GraphQL and API Composition, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Advanced Web: GraphQL and API Composition for the problem it addresses, and explain why it fits.",
+      "For Advanced Web: GraphQL and API Composition, verify one typical case and one edge case.",
+      "When a test for Advanced Web: GraphQL and API Composition fails, use the error to guide one focused correction.",
+      "Adapt the Advanced Web: GraphQL and API Composition example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of GraphQL and API Composition in Advanced Web?",
+      "options": [
+        "GraphQL lets clients request specific fields, but schema control, authorization, caching and query complexity remain important.",
+        "CSP restricts where scripts and other resources may load from, reducing the impact of injection flaws.",
+        "Offline-first apps combine local state, cache strategy, conflict resolution and retry queues carefully.",
+        "Use intrinsic layouts, container queries, responsive media, and real content to avoid brittle device-specific breakpoints."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of GraphQL and API Composition: GraphQL lets clients request specific fields, but schema control, authorization, caching and query complexity remain important."
+    },
+    "explanation": "<p><strong>What this means:</strong> GraphQL lets clients request specific fields, but schema control, authorization, caching and query complexity remain important.</p><p><strong>How to study it:</strong> In this Advanced Web example, identify the input, the GraphQL and API Composition rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>query Course($id: ID!) {\n  course(id: $id) { id title lessons { id title } }\n}</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Advanced Web Development example for GraphQL and API Composition. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the GraphQL and API Composition example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Advanced Web Development example for GraphQL and API Composition. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to GraphQL and API Composition</h3><p><strong>What will you learn?</strong> In this lesson, you will learn graphql lets clients request specific fields, but schema control, authorization, caching and query complexity remain important.</p><p><strong>Why is this useful?</strong> This Advanced Web lesson shows how GraphQL and API Composition applies and what its result means.</p><p><strong>How should you study?</strong> For GraphQL and API Composition, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Advanced Web Development example for GraphQL and API Composition. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This configuration or reference snippet is shown as text; it is not executable JavaScript."
+  },
+  {
+    "id": "web-profiling",
+    "title": "Web Performance Profiling",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 25 min",
+    "subtitle": "Performance work should use browser profiling, network activity, CPU work and real-user measurements instead of guessing.",
+    "learningPoints": [
+      "Explain the main idea of Advanced Web: Web Performance Profiling and why it matters.",
+      "Identify the rule that applies to Advanced Web: Web Performance Profiling and describe when it is useful.",
+      "Trace the Advanced Web: Web Performance Profiling example and explain what each important part contributes.",
+      "Build a small Advanced Web Development example for Web Performance Profiling. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Advanced Web: Web Performance Profiling, then compare the results."
+    ],
+    "syntax": "performance.mark(\"courses-start\");\n// render course UI\nperformance.mark(\"courses-end\");\nperformance.measure(\"courses\", \"courses-start\", \"courses-end\");",
+    "examples": [
+      {
+        "title": "Web Performance Profiling — practical example",
+        "code": "performance.mark(\"courses-start\");\n// render course UI\nperformance.mark(\"courses-end\");\nperformance.measure(\"courses\", \"courses-start\", \"courses-end\");"
+      }
+    ],
+    "tryCode": "performance.mark(\"courses-start\");\nfor (let index = 0; index < 10000; index++) {}\nperformance.mark(\"courses-end\");\nperformance.measure(\"courses\", \"courses-start\", \"courses-end\");\nconst measure = performance.getEntriesByName(\"courses\").pop();\nconsole.log(`Measured ${measure.duration.toFixed(2)} ms`);",
+    "mistakes": [
+      "In the Advanced Web: Web Performance Profiling example, identify each step before adapting it.",
+      "For Advanced Web: Web Performance Profiling, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Advanced Web: Web Performance Profiling, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Advanced Web: Web Performance Profiling for the problem it addresses, and explain why it fits.",
+      "For Advanced Web: Web Performance Profiling, verify one typical case and one edge case.",
+      "When a test for Advanced Web: Web Performance Profiling fails, use the error to guide one focused correction.",
+      "Adapt the Advanced Web: Web Performance Profiling example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Web Performance Profiling in Advanced Web?",
+      "options": [
+        "Use cache headers and CDNs to serve reusable assets quickly while ensuring updated content reaches users.",
+        "This code does not execute. It only organizes content in the document.",
+        "Bring architecture, accessibility, security, testing, performance, and deployment together in a complete project.",
+        "Performance work should use browser profiling, network activity, CPU work and real-user measurements instead of guessing."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Web Performance Profiling: Learn the main ideas of Web Performance Profiling and practise them with small examples."
+    },
+    "explanation": "<p><strong>What this means:</strong> Learn the main ideas of Web Performance Profiling and practise them with small examples.</p><p><strong>How to study it:</strong> In this Advanced Web example, identify the input, the Web Performance Profiling rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>performance.mark(&quot;courses-start&quot;);\n// render course UI\nperformance.mark(&quot;courses-end&quot;);\nperformance.measure(&quot;courses&quot;, &quot;courses-start&quot;, &quot;courses-end&quot;);</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Advanced Web Development example for Web Performance Profiling. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Web Performance Profiling example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Advanced Web Development example for Web Performance Profiling. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Web Performance Profiling</h3><p><strong>What will you learn?</strong> In this lesson, you will learn learn the main ideas of web performance profiling and practise them with small examples.</p><p><strong>Why is this useful?</strong> This Advanced Web lesson shows how Web Performance Profiling applies and what its result means.</p><p><strong>How should you study?</strong> For Web Performance Profiling, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Advanced Web Development example for Web Performance Profiling. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "javascript"
+  },
+  {
+    "id": "memory-leaks",
+    "title": "Memory Leaks and Resource Cleanup",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 25 min",
+    "subtitle": "If event listeners, timers, observers and subscriptions are not cleaned up, long-lived pages can leak memory.",
+    "learningPoints": [
+      "Explain the main idea of Advanced Web: Memory Leaks and Resource Cleanup and why it matters.",
+      "Identify the rule that applies to Advanced Web: Memory Leaks and Resource Cleanup and describe when it is useful.",
+      "Trace the Advanced Web: Memory Leaks and Resource Cleanup example and explain what each important part contributes.",
+      "Build a small Advanced Web Development example for Memory Leaks and Resource Cleanup. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Advanced Web: Memory Leaks and Resource Cleanup, then compare the results."
+    ],
+    "syntax": "const controller = new AbortController();\nwindow.addEventListener(\"resize\", onResize, { signal: controller.signal });\n// later: controller.abort();",
+    "examples": [
+      {
+        "title": "Memory Leaks and Resource Cleanup — practical example",
+        "code": "const controller = new AbortController();\nwindow.addEventListener(\"resize\", onResize, { signal: controller.signal });\n// later: controller.abort();"
+      }
+    ],
+    "tryCode": "const controller = new AbortController();\nconst onResize = () => console.log(\"Viewport width:\", window.innerWidth);\nwindow.addEventListener(\"resize\", onResize, { signal: controller.signal });\ncontroller.abort();\nconsole.log(\"Resize listener removed\");",
+    "mistakes": [
+      "In the Advanced Web: Memory Leaks and Resource Cleanup example, identify each step before adapting it.",
+      "For Advanced Web: Memory Leaks and Resource Cleanup, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Advanced Web: Memory Leaks and Resource Cleanup, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Advanced Web: Memory Leaks and Resource Cleanup for the problem it addresses, and explain why it fits.",
+      "For Advanced Web: Memory Leaks and Resource Cleanup, verify one typical case and one edge case.",
+      "When a test for Advanced Web: Memory Leaks and Resource Cleanup fails, use the error to guide one focused correction.",
+      "Adapt the Advanced Web: Memory Leaks and Resource Cleanup example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Memory Leaks and Resource Cleanup in Advanced Web?",
+      "options": [
+        "Coordinate asynchronous work, handle errors, and cancel requests that are no longer needed.",
+        "Offline-first apps combine local state, cache strategy, conflict resolution and retry queues carefully.",
+        "If event listeners, timers, observers and subscriptions are not cleaned up, long-lived pages can leak memory.",
+        "Progressive enhancement keeps core tasks available while optional app-like features improve the experience."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Memory Leaks and Resource Cleanup: If event listeners, timers, observers and subscriptions are not cleaned up, long-lived pages can leak memory."
+    },
+    "explanation": "<p><strong>What this means:</strong> If event listeners, timers, observers and subscriptions are not cleaned up, long-lived pages can leak memory.</p><p><strong>How to study it:</strong> In this Advanced Web example, identify the input, the Memory Leaks and Resource Cleanup rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>const controller = new AbortController();\nwindow.addEventListener(&quot;resize&quot;, onResize, { signal: controller.signal });\n// later: controller.abort();</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Advanced Web Development example for Memory Leaks and Resource Cleanup. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Memory Leaks and Resource Cleanup example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Advanced Web Development example for Memory Leaks and Resource Cleanup. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Memory Leaks and Resource Cleanup</h3><p><strong>What will you learn?</strong> In this lesson, you will learn if event listeners, timers, observers and subscriptions are not cleaned up, long-lived pages can leak memory.</p><p><strong>Why is this useful?</strong> This Advanced Web lesson shows how Memory Leaks and Resource Cleanup applies and what its result means.</p><p><strong>How should you study?</strong> For Memory Leaks and Resource Cleanup, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Advanced Web Development example for Memory Leaks and Resource Cleanup. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "javascript"
+  },
+  {
+    "id": "offline-sync",
+    "title": "Offline-First Data and Sync",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 25 min",
+    "subtitle": "Offline-first apps combine local state, cache strategy, conflict resolution and retry queues carefully.",
+    "learningPoints": [
+      "Explain the main idea of Advanced Web: Offline-First Data and Sync and why it matters.",
+      "Identify the rule that applies to Advanced Web: Offline-First Data and Sync and describe when it is useful.",
+      "Trace the Advanced Web: Offline-First Data and Sync example and explain what each important part contributes.",
+      "Build a small Advanced Web Development example for Offline-First Data and Sync. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Advanced Web: Offline-First Data and Sync, then compare the results."
+    ],
+    "syntax": "await queue.add({ type: \"UPDATE_COURSE\", id: 42, payload });\nawait syncWhenOnline();",
+    "examples": [
+      {
+        "title": "Offline-First Data and Sync — practical example",
+        "code": "await queue.add({ type: \"UPDATE_COURSE\", id: 42, payload });\nawait syncWhenOnline();"
+      }
+    ],
+    "tryCode": "const queue = [];\nqueue.push({ type: \"UPDATE_COURSE\", id: 42, payload: { completed: true } });\nasync function syncWhenOnline() {\n  return queue.splice(0);\n}\nconsole.log(await syncWhenOnline());",
+    "mistakes": [
+      "In the Advanced Web: Offline-First Data and Sync example, identify each step before adapting it.",
+      "For Advanced Web: Offline-First Data and Sync, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Advanced Web: Offline-First Data and Sync, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Advanced Web: Offline-First Data and Sync for the problem it addresses, and explain why it fits.",
+      "For Advanced Web: Offline-First Data and Sync, verify one typical case and one edge case.",
+      "When a test for Advanced Web: Offline-First Data and Sync fails, use the error to guide one focused correction.",
+      "Adapt the Advanced Web: Offline-First Data and Sync example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Offline-First Data and Sync in Advanced Web?",
+      "options": [
+        "Understand request methods, status codes, headers, HTTPS, caching, and how browsers communicate with servers.",
+        "Offline-first apps combine local state, cache strategy, conflict resolution and retry queues carefully.",
+        "Automate formatting, tests, and builds on each change so regressions are found before deployment.",
+        "Combine semantic HTML, keyboard testing, screen-reader checks, and automated tools; fix barriers in user workflows."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Offline-First Data and Sync: Offline-first apps combine local state, cache strategy, conflict resolution and retry queues carefully."
+    },
+    "explanation": "<p><strong>What this means:</strong> Offline-first apps combine local state, cache strategy, conflict resolution and retry queues carefully.</p><p><strong>How to study it:</strong> In this Advanced Web example, identify the input, the Offline-First Data and Sync rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>await queue.add({ type: &quot;UPDATE_COURSE&quot;, id: 42, payload });\nawait syncWhenOnline();</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Advanced Web Development example for Offline-First Data and Sync. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Offline-First Data and Sync example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Advanced Web Development example for Offline-First Data and Sync. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Offline-First Data and Sync</h3><p><strong>What will you learn?</strong> In this lesson, you will learn offline-first apps combine local state, cache strategy, conflict resolution and retry queues carefully.</p><p><strong>Why is this useful?</strong> This Advanced Web lesson shows how Offline-First Data and Sync applies and what its result means.</p><p><strong>How should you study?</strong> For Offline-First Data and Sync, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Advanced Web Development example for Offline-First Data and Sync. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "javascript-module"
+  },
+  {
+    "id": "state-architecture",
+    "title": "Frontend State Architecture",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 25 min",
+    "subtitle": "In complex interfaces, keep server state, URL state, form state and local UI state separate to reduce unnecessary complexity.",
+    "learningPoints": [
+      "Explain the main idea of Advanced Web: Frontend State Architecture and why it matters.",
+      "Identify the rule that applies to Advanced Web: Frontend State Architecture and describe when it is useful.",
+      "Trace the Advanced Web: Frontend State Architecture example and explain what each important part contributes.",
+      "Build a small Advanced Web Development example for Frontend State Architecture. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Advanced Web: Frontend State Architecture, then compare the results."
+    ],
+    "syntax": "const state = {\n  filters: { level: \"advanced\" },\n  selectedLesson: \"dom\",\n  status: \"ready\"\n};",
+    "examples": [
+      {
+        "title": "Frontend State Architecture — practical example",
+        "code": "const state = {\n  filters: { level: \"advanced\" },\n  selectedLesson: \"dom\",\n  status: \"ready\"\n};"
+      }
+    ],
+    "tryCode": "const state = { filters: { level: \"advanced\" }, selectedLesson: \"dom\", status: \"ready\" };\nconsole.log(state.selectedLesson, state.status);",
+    "mistakes": [
+      "In the Advanced Web: Frontend State Architecture example, identify each step before adapting it.",
+      "For Advanced Web: Frontend State Architecture, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Advanced Web: Frontend State Architecture, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Advanced Web: Frontend State Architecture for the problem it addresses, and explain why it fits.",
+      "For Advanced Web: Frontend State Architecture, verify one typical case and one edge case.",
+      "When a test for Advanced Web: Frontend State Architecture fails, use the error to guide one focused correction.",
+      "Adapt the Advanced Web: Frontend State Architecture example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Frontend State Architecture in Advanced Web?",
+      "options": [
+        "In complex interfaces, keep server state, URL state, form state and local UI state separate to reduce unnecessary complexity.",
+        "IntersectionObserver, ResizeObserver, Web Workers, BroadcastChannel and other browser APIs make complex interactions more efficient.",
+        "Progressive enhancement keeps core tasks available while optional app-like features improve the experience.",
+        "CSP restricts where scripts and other resources may load from, reducing the impact of injection flaws."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Frontend State Architecture: Learn the main ideas of Frontend State Architecture and practise them with small examples."
+    },
+    "explanation": "<p><strong>What this means:</strong> Learn the main ideas of Frontend State Architecture and practise them with small examples.</p><p><strong>How to study it:</strong> In this Advanced Web example, identify the input, the Frontend State Architecture rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>const state = {\n  filters: { level: &quot;advanced&quot; },\n  selectedLesson: &quot;dom&quot;,\n  status: &quot;ready&quot;\n};</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Advanced Web Development example for Frontend State Architecture. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Frontend State Architecture example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Advanced Web Development example for Frontend State Architecture. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Frontend State Architecture</h3><p><strong>What will you learn?</strong> In this lesson, you will learn learn the main ideas of frontend state architecture and practise them with small examples.</p><p><strong>Why is this useful?</strong> This Advanced Web lesson shows how Frontend State Architecture applies and what its result means.</p><p><strong>How should you study?</strong> For Frontend State Architecture, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Advanced Web Development example for Frontend State Architecture. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "javascript"
+  },
+  {
+    "id": "production-capstone",
+    "title": "Production Web Architecture Capstone",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 25 min",
+    "subtitle": "A production-grade web application requires validating architecture, accessibility, security, performance, testing, monitoring and deployment together.",
+    "learningPoints": [
+      "Explain the main idea of Advanced Web: Production Web Architecture Capstone and why it matters.",
+      "Identify the rule that applies to Advanced Web: Production Web Architecture Capstone and describe when it is useful.",
+      "Trace the Advanced Web: Production Web Architecture Capstone example and explain what each important part contributes.",
+      "Build a small Advanced Web Development example for Production Web Architecture Capstone. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Advanced Web: Production Web Architecture Capstone, then compare the results."
+    ],
+    "syntax": "Architecture → Security → Accessibility → Performance → Tests → CI/CD → Monitoring → Rollback",
+    "examples": [
+      {
+        "title": "Production Web Architecture Capstone — practical example",
+        "code": "Architecture → Security → Accessibility → Performance → Tests → CI/CD → Monitoring → Rollback"
+      }
+    ],
+    "tryCode": "Architecture → Security → Accessibility → Performance → Tests → CI/CD → Monitoring → Rollback",
+    "mistakes": [
+      "In the Advanced Web: Production Web Architecture Capstone example, identify each step before adapting it.",
+      "For Advanced Web: Production Web Architecture Capstone, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Advanced Web: Production Web Architecture Capstone, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Advanced Web: Production Web Architecture Capstone for the problem it addresses, and explain why it fits.",
+      "For Advanced Web: Production Web Architecture Capstone, verify one typical case and one edge case.",
+      "When a test for Advanced Web: Production Web Architecture Capstone fails, use the error to guide one focused correction.",
+      "Adapt the Advanced Web: Production Web Architecture Capstone example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Production Web Architecture Capstone in Advanced Web?",
+      "options": [
+        "WebSockets provide long-lived two-way connections, but they require careful reconnect, authorization, backpressure and cleanup handling.",
+        "Bring architecture, accessibility, security, testing, performance, and deployment together in a complete project.",
+        "Service workers can intercept requests and cache selected assets; design cache updates and offline fallbacks deliberately.",
+        "A production-grade web application requires validating architecture, accessibility, security, performance, testing, monitoring and deployment together."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Production Web Architecture Capstone: Learn the main ideas of Production Web Architecture Capstone and practise them with small examples."
+    },
+    "explanation": "<p><strong>What this means:</strong> Learn the main ideas of Production Web Architecture Capstone and practise them with small examples.</p><p><strong>How to study it:</strong> In this Advanced Web example, identify the input, the Production Web Architecture Capstone rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>Architecture → Security → Accessibility → Performance → Tests → CI/CD → Monitoring → Rollback</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Advanced Web Development example for Production Web Architecture Capstone. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Production Web Architecture Capstone example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Advanced Web Development example for Production Web Architecture Capstone. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Production Web Architecture Capstone</h3><p><strong>What will you learn?</strong> In this lesson, you will learn learn the main ideas of production web architecture capstone and practise them with small examples.</p><p><strong>Why is this useful?</strong> This Advanced Web lesson shows how Production Web Architecture Capstone applies and what its result means.</p><p><strong>How should you study?</strong> For Production Web Architecture Capstone, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Advanced Web Development example for Production Web Architecture Capstone. Change one input or setting, compare the result, and note one edge case.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This configuration or reference snippet is shown as text; it is not executable JavaScript."
+  }
+]

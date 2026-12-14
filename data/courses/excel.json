@@ -1,0 +1,686 @@
+[
+  {
+    "id": "basics",
+    "title": "Workbook and Cell Basics",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "Excel workbooks contain sheets, cells, ranges and tables. Clean structure makes formulas and analysis easier.",
+    "learningPoints": [
+      "Explain the main idea of Excel: Workbook and Cell Basics and why it matters.",
+      "Identify the rule that applies to Excel: Workbook and Cell Basics and describe when it is useful.",
+      "Trace the Excel: Workbook and Cell Basics example and explain what each important part contributes.",
+      "Enter sample names and marks, format the header, and confirm that sorting keeps each row together.",
+      "Test a typical and an edge case for Excel: Workbook and Cell Basics, then compare the results."
+    ],
+    "syntax": "A1: Product\nB1: Price\nA2: Keyboard\nB2: 1200",
+    "examples": [
+      {
+        "title": "Workbook and Cell Basics — practical example",
+        "code": "A1: Product\nB1: Price\nA2: Keyboard\nB2: 1200"
+      }
+    ],
+    "tryCode": "A1: Product\nB1: Price\nA2: Keyboard\nB2: 1200",
+    "mistakes": [
+      "In the Excel: Workbook and Cell Basics example, identify each step before adapting it.",
+      "For Excel: Workbook and Cell Basics, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Excel: Workbook and Cell Basics, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Excel: Workbook and Cell Basics for the problem it addresses, and explain why it fits.",
+      "For Excel: Workbook and Cell Basics, verify one typical case and one edge case.",
+      "When a test for Excel: Workbook and Cell Basics fails, use the error to guide one focused correction.",
+      "Adapt the Excel: Workbook and Cell Basics example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Workbook and Cell Basics in Excel?",
+      "options": [
+        "Formulas calculate values using relative, absolute and mixed references.",
+        "XLOOKUP and related functions retrieve values based on keys.",
+        "Sort and Filter reveal subsets of data without deleting records.",
+        "Excel workbooks contain sheets, cells, ranges and tables. Clean structure makes formulas and analysis easier."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Workbook and Cell Basics: Excel workbooks contain sheets, cells, ranges and tables. Clean structure makes formulas and analysis easier."
+    },
+    "explanation": "<p><strong>What this means:</strong> Excel workbooks contain sheets, cells, ranges and tables. Clean structure makes formulas and analysis easier.</p><p><strong>How to study it:</strong> In this Excel example, identify the input, the Workbook and Cell Basics rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>A1: Product\nB1: Price\nA2: Keyboard\nB2: 1200</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Enter sample names and marks, format the header, and confirm that sorting keeps each row together.</p><p><strong>Self-check:</strong> Explain how the Workbook and Cell Basics example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Enter sample names and marks, format the header, and confirm that sorting keeps each row together.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Workbook and Cell Basics</h3><p><strong>What will you learn?</strong> In this lesson, you will learn excel workbooks contain sheets, cells, ranges and tables. clean structure makes formulas and analysis easier.</p><p><strong>Why is this useful?</strong> This Excel lesson shows how Workbook and Cell Basics applies and what its result means.</p><p><strong>How should you study?</strong> For Workbook and Cell Basics, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Enter sample names and marks, format the header, and confirm that sorting keeps each row together.</p></section>"
+  },
+  {
+    "id": "references",
+    "title": "Formulas and References",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "Formulas calculate values using relative, absolute and mixed references.",
+    "learningPoints": [
+      "Explain the main idea of Excel: Formulas and References and why it matters.",
+      "Identify the rule that applies to Excel: Formulas and References and describe when it is useful.",
+      "Trace the Excel: Formulas and References example and explain what each important part contributes.",
+      "Copy a formula down several rows and compare relative references with an absolute reference such as $B$2.",
+      "Test a typical and an edge case for Excel: Formulas and References, then compare the results."
+    ],
+    "syntax": "=B2*$F$1",
+    "examples": [
+      {
+        "title": "Formulas and References — practical example",
+        "code": "=B2*$F$1"
+      }
+    ],
+    "tryCode": "=B2*$F$1",
+    "mistakes": [
+      "In the Excel: Formulas and References example, identify each step before adapting it.",
+      "For Excel: Formulas and References, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Excel: Formulas and References, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Excel: Formulas and References for the problem it addresses, and explain why it fits.",
+      "For Excel: Formulas and References, verify one typical case and one edge case.",
+      "When a test for Excel: Formulas and References fails, use the error to guide one focused correction.",
+      "Adapt the Excel: Formulas and References example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Formulas and References in Excel?",
+      "options": [
+        "Power Query imports, cleans and transforms data through repeatable steps.",
+        "A useful dashboard answers a small set of business questions with clear KPIs, filters and trends.",
+        "Formulas calculate values using relative, absolute and mixed references.",
+        "Excel Tables expand automatically and make formulas easier to read using column names."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Formulas and References: Formulas calculate values using relative, absolute and mixed references."
+    },
+    "explanation": "<p><strong>What this means:</strong> Formulas calculate values using relative, absolute and mixed references.</p><p><strong>How to study it:</strong> In this Excel example, identify the input, the Formulas and References rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>=B2*$F$1</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Copy a formula down several rows and compare relative references with an absolute reference such as $B$2.</p><p><strong>Self-check:</strong> Explain how the Formulas and References example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Copy a formula down several rows and compare relative references with an absolute reference such as $B$2.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Formulas and References</h3><p><strong>What will you learn?</strong> In this lesson, you will learn formulas calculate values using relative, absolute and mixed references.</p><p><strong>Why is this useful?</strong> This Excel lesson shows how Formulas and References applies and what its result means.</p><p><strong>How should you study?</strong> For Formulas and References, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Copy a formula down several rows and compare relative references with an absolute reference such as $B$2.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This Excel feature is shown as reference syntax; the practice workbook currently calculates only basic SUM, AVERAGE, and COUNT cell ranges."
+  },
+  {
+    "id": "functions",
+    "title": "Useful Functions",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "Functions such as SUM, AVERAGE, IF, COUNTIF and SUMIFS solve common analysis tasks.",
+    "learningPoints": [
+      "Explain the main idea of Excel: Useful Functions and why it matters.",
+      "Identify the rule that applies to Excel: Useful Functions and describe when it is useful.",
+      "Trace the Excel: Useful Functions example and explain what each important part contributes.",
+      "Use SUM, AVERAGE, COUNT, and IF on a small set of sample marks and verify the results manually.",
+      "Test a typical and an edge case for Excel: Useful Functions, then compare the results."
+    ],
+    "syntax": "=SUMIFS(D:D,A:A,\"Sales\",B:B,\">=100\")",
+    "examples": [
+      {
+        "title": "Useful Functions — practical example",
+        "code": "=SUMIFS(D:D,A:A,\"Sales\",B:B,\">=100\")"
+      }
+    ],
+    "tryCode": "=SUMIFS(D:D,A:A,\"Sales\",B:B,\">=100\")",
+    "mistakes": [
+      "In the Excel: Useful Functions example, identify each step before adapting it.",
+      "For Excel: Useful Functions, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Excel: Useful Functions, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Excel: Useful Functions for the problem it addresses, and explain why it fits.",
+      "For Excel: Useful Functions, verify one typical case and one edge case.",
+      "When a test for Excel: Useful Functions fails, use the error to guide one focused correction.",
+      "Adapt the Excel: Useful Functions example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Useful Functions in Excel?",
+      "options": [
+        "XLOOKUP and related functions retrieve values based on keys.",
+        "Functions such as SUM, AVERAGE, IF, COUNTIF and SUMIFS solve common analysis tasks.",
+        "PivotTables summarize large datasets by rows, columns, values and filters.",
+        "Reliable spreadsheets validate inputs, remove duplicates and protect formulas from accidental edits."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Useful Functions: Functions such as SUM, AVERAGE, IF, COUNTIF and SUMIFS solve common analysis tasks."
+    },
+    "explanation": "<p><strong>What this means:</strong> Functions such as SUM, AVERAGE, IF, COUNTIF and SUMIFS solve common analysis tasks.</p><p><strong>How to study it:</strong> In this Excel example, identify the input, the Useful Functions rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>=SUMIFS(D:D,A:A,&quot;Sales&quot;,B:B,&quot;&gt;=100&quot;)</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Use SUM, AVERAGE, COUNT, and IF on a small set of sample marks and verify the results manually.</p><p><strong>Self-check:</strong> Explain how the Useful Functions example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Use SUM, AVERAGE, COUNT, and IF on a small set of sample marks and verify the results manually.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Useful Functions</h3><p><strong>What will you learn?</strong> In this lesson, you will learn functions such as sum, average, if, countif and sumifs solve common analysis tasks.</p><p><strong>Why is this useful?</strong> This Excel lesson shows how Useful Functions applies and what its result means.</p><p><strong>How should you study?</strong> For Useful Functions, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Use SUM, AVERAGE, COUNT, and IF on a small set of sample marks and verify the results manually.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This Excel feature is shown as reference syntax; the practice workbook currently calculates only basic SUM, AVERAGE, and COUNT cell ranges."
+  },
+  {
+    "id": "lookup",
+    "title": "Lookup Functions",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "XLOOKUP and related functions retrieve values based on keys.",
+    "learningPoints": [
+      "Explain the main idea of Excel: Lookup Functions and why it matters.",
+      "Identify the rule that applies to Excel: Lookup Functions and describe when it is useful.",
+      "Trace the Excel: Lookup Functions example and explain what each important part contributes.",
+      "Look up a product price by product ID and test what happens when the ID is not found.",
+      "Test a typical and an edge case for Excel: Lookup Functions, then compare the results."
+    ],
+    "syntax": "=XLOOKUP(A2,Products[ID],Products[Price],\"Not found\")",
+    "examples": [
+      {
+        "title": "Lookup Functions — practical example",
+        "code": "=XLOOKUP(A2,Products[ID],Products[Price],\"Not found\")"
+      }
+    ],
+    "tryCode": "=XLOOKUP(A2,Products[ID],Products[Price],\"Not found\")",
+    "mistakes": [
+      "In the Excel: Lookup Functions example, identify each step before adapting it.",
+      "For Excel: Lookup Functions, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Excel: Lookup Functions, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Excel: Lookup Functions for the problem it addresses, and explain why it fits.",
+      "For Excel: Lookup Functions, verify one typical case and one edge case.",
+      "When a test for Excel: Lookup Functions fails, use the error to guide one focused correction.",
+      "Adapt the Excel: Lookup Functions example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Lookup Functions in Excel?",
+      "options": [
+        "XLOOKUP and related functions retrieve values based on keys.",
+        "DAX is a formula language for analytical models. Measures calculate in filter context and differ from ordinary cell formulas.",
+        "Formulas calculate values using relative, absolute and mixed references.",
+        "Excel workbooks contain sheets, cells, ranges and tables. Clean structure makes formulas and analysis easier."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Lookup Functions: XLOOKUP and related functions retrieve values based on keys."
+    },
+    "explanation": "<p><strong>What this means:</strong> XLOOKUP and related functions retrieve values based on keys.</p><p><strong>How to study it:</strong> In this Excel example, identify the input, the Lookup Functions rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>=XLOOKUP(A2,Products[ID],Products[Price],&quot;Not found&quot;)</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Look up a product price by product ID and test what happens when the ID is not found.</p><p><strong>Self-check:</strong> Explain how the Lookup Functions example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Look up a product price by product ID and test what happens when the ID is not found.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Lookup Functions</h3><p><strong>What will you learn?</strong> In this lesson, you will learn xlookup and related functions retrieve values based on keys.</p><p><strong>Why is this useful?</strong> This Excel lesson shows how Lookup Functions applies and what its result means.</p><p><strong>How should you study?</strong> For Lookup Functions, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Look up a product price by product ID and test what happens when the ID is not found.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This Excel feature is shown as reference syntax; the practice workbook currently calculates only basic SUM, AVERAGE, and COUNT cell ranges."
+  },
+  {
+    "id": "tables",
+    "title": "Tables and Structured References",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Excel Tables expand automatically and make formulas easier to read using column names.",
+    "learningPoints": [
+      "Explain the main idea of Excel: Tables and Structured References and why it matters.",
+      "Identify the rule that applies to Excel: Tables and Structured References and describe when it is useful.",
+      "Trace the Excel: Tables and Structured References example and explain what each important part contributes.",
+      "Convert a range to a Table, add a row, and confirm formulas and formatting extend automatically.",
+      "Test a typical and an edge case for Excel: Tables and Structured References, then compare the results."
+    ],
+    "syntax": "=SUM(Table1[Revenue])",
+    "examples": [
+      {
+        "title": "Tables and Structured References — practical example",
+        "code": "=SUM(Table1[Revenue])"
+      }
+    ],
+    "tryCode": "=SUM(Table1[Revenue])",
+    "mistakes": [
+      "In the Excel: Tables and Structured References example, identify each step before adapting it.",
+      "For Excel: Tables and Structured References, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Excel: Tables and Structured References, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Excel: Tables and Structured References for the problem it addresses, and explain why it fits.",
+      "For Excel: Tables and Structured References, verify one typical case and one edge case.",
+      "When a test for Excel: Tables and Structured References fails, use the error to guide one focused correction.",
+      "Adapt the Excel: Tables and Structured References example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Tables and Structured References in Excel?",
+      "options": [
+        "Reliable spreadsheets validate inputs, remove duplicates and protect formulas from accidental edits.",
+        "PivotTables summarize large datasets by rows, columns, values and filters.",
+        "Excel workbooks contain sheets, cells, ranges and tables. Clean structure makes formulas and analysis easier.",
+        "Excel Tables expand automatically and make formulas easier to read using column names."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Tables and Structured References: Excel Tables expand automatically and make formulas easier to read using column names."
+    },
+    "explanation": "<p><strong>What this means:</strong> Excel Tables expand automatically and make formulas easier to read using column names.</p><p><strong>How to study it:</strong> In this Excel example, identify the input, the Tables and Structured References rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>=SUM(Table1[Revenue])</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Convert a range to a Table, add a row, and confirm formulas and formatting extend automatically.</p><p><strong>Self-check:</strong> Explain how the Tables and Structured References example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Convert a range to a Table, add a row, and confirm formulas and formatting extend automatically.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Tables and Structured References</h3><p><strong>What will you learn?</strong> In this lesson, you will learn excel tables expand automatically and make formulas easier to read using column names.</p><p><strong>Why is this useful?</strong> This Excel lesson shows how Tables and Structured References applies and what its result means.</p><p><strong>How should you study?</strong> For Tables and Structured References, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Convert a range to a Table, add a row, and confirm formulas and formatting extend automatically.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This Excel feature is shown as reference syntax; the practice workbook currently calculates only basic SUM, AVERAGE, and COUNT cell ranges."
+  },
+  {
+    "id": "sorting",
+    "title": "Sorting and Filtering",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Sort and Filter reveal subsets of data without deleting records.",
+    "learningPoints": [
+      "Explain the main idea of Excel: Sorting and Filtering and why it matters.",
+      "Identify the rule that applies to Excel: Sorting and Filtering and describe when it is useful.",
+      "Trace the Excel: Sorting and Filtering example and explain what each important part contributes.",
+      "Sort a sample table by date and filter it to one category without separating related columns.",
+      "Test a typical and an edge case for Excel: Sorting and Filtering, then compare the results."
+    ],
+    "syntax": "Data → Filter\nFilter: Region = \"North\"",
+    "examples": [
+      {
+        "title": "Sorting and Filtering — practical example",
+        "code": "Data → Filter\nFilter: Region = \"North\""
+      }
+    ],
+    "tryCode": "Data → Filter\nFilter: Region = \"North\"",
+    "mistakes": [
+      "In the Excel: Sorting and Filtering example, identify each step before adapting it.",
+      "For Excel: Sorting and Filtering, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Excel: Sorting and Filtering, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Excel: Sorting and Filtering for the problem it addresses, and explain why it fits.",
+      "For Excel: Sorting and Filtering, verify one typical case and one edge case.",
+      "When a test for Excel: Sorting and Filtering fails, use the error to guide one focused correction.",
+      "Adapt the Excel: Sorting and Filtering example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Sorting and Filtering in Excel?",
+      "options": [
+        "A useful dashboard answers a small set of business questions with clear KPIs, filters and trends.",
+        "Power Query imports, cleans and transforms data through repeatable steps.",
+        "Sort and Filter reveal subsets of data without deleting records.",
+        "This code does not execute. It only organizes content in the document."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Sorting and Filtering: Sort and Filter reveal subsets of data without deleting records."
+    },
+    "explanation": "<p><strong>What this means:</strong> Sort and Filter reveal subsets of data without deleting records.</p><p><strong>How to study it:</strong> In this Excel example, identify the input, the Sorting and Filtering rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>Data → Filter\nFilter: Region = &quot;North&quot;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Sort a sample table by date and filter it to one category without separating related columns.</p><p><strong>Self-check:</strong> Explain how the Sorting and Filtering example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Sort a sample table by date and filter it to one category without separating related columns.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Sorting and Filtering</h3><p><strong>What will you learn?</strong> In this lesson, you will learn sort and filter reveal subsets of data without deleting records.</p><p><strong>Why is this useful?</strong> This Excel lesson shows how Sorting and Filtering applies and what its result means.</p><p><strong>How should you study?</strong> For Sorting and Filtering, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Sort a sample table by date and filter it to one category without separating related columns.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This Excel feature is shown as reference syntax; the practice workbook currently calculates only basic SUM, AVERAGE, and COUNT cell ranges."
+  },
+  {
+    "id": "charts",
+    "title": "Charts and Data Visualization",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Charts turn summarized data into visual comparisons and trends.",
+    "learningPoints": [
+      "Explain the main idea of Excel: Charts and Data Visualization and why it matters.",
+      "Identify the rule that applies to Excel: Charts and Data Visualization and describe when it is useful.",
+      "Trace the Excel: Charts and Data Visualization example and explain what each important part contributes.",
+      "Create a chart from a small data range and choose a chart type that matches the comparison.",
+      "Test a typical and an edge case for Excel: Charts and Data Visualization, then compare the results."
+    ],
+    "syntax": "Select Date + Revenue → Insert → Line Chart",
+    "examples": [
+      {
+        "title": "Charts and Data Visualization — practical example",
+        "code": "Select Date + Revenue → Insert → Line Chart"
+      }
+    ],
+    "tryCode": "Select Date + Revenue → Insert → Line Chart",
+    "mistakes": [
+      "In the Excel: Charts and Data Visualization example, identify each step before adapting it.",
+      "For Excel: Charts and Data Visualization, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Excel: Charts and Data Visualization, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Excel: Charts and Data Visualization for the problem it addresses, and explain why it fits.",
+      "For Excel: Charts and Data Visualization, verify one typical case and one edge case.",
+      "When a test for Excel: Charts and Data Visualization fails, use the error to guide one focused correction.",
+      "Adapt the Excel: Charts and Data Visualization example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Charts and Data Visualization in Excel?",
+      "options": [
+        "This approach changes styling only; it does not change the program's data or logic.",
+        "Charts turn summarized data into visual comparisons and trends.",
+        "Functions such as SUM, AVERAGE, IF, COUNTIF and SUMIFS solve common analysis tasks.",
+        "Excel workbooks contain sheets, cells, ranges and tables. Clean structure makes formulas and analysis easier."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Charts and Data Visualization: Charts turn summarized data into visual comparisons and trends."
+    },
+    "explanation": "<p><strong>What this means:</strong> Charts turn summarized data into visual comparisons and trends.</p><p><strong>How to study it:</strong> In this Excel example, identify the input, the Charts and Data Visualization rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>Select Date + Revenue → Insert → Line Chart</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create a chart from a small data range and choose a chart type that matches the comparison.</p><p><strong>Self-check:</strong> Explain how the Charts and Data Visualization example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Create a chart from a small data range and choose a chart type that matches the comparison.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Charts and Data Visualization</h3><p><strong>What will you learn?</strong> In this lesson, you will learn charts turn summarized data into visual comparisons and trends.</p><p><strong>Why is this useful?</strong> This Excel lesson shows how Charts and Data Visualization applies and what its result means.</p><p><strong>How should you study?</strong> For Charts and Data Visualization, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Create a chart from a small data range and choose a chart type that matches the comparison.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This Excel feature is shown as reference syntax; the practice workbook currently calculates only basic SUM, AVERAGE, and COUNT cell ranges."
+  },
+  {
+    "id": "pivots",
+    "title": "PivotTables",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "PivotTables summarize large datasets by rows, columns, values and filters.",
+    "learningPoints": [
+      "Explain the main idea of Excel: PivotTables and why it matters.",
+      "Identify the rule that applies to Excel: PivotTables and describe when it is useful.",
+      "Trace the Excel: PivotTables example and explain what each important part contributes.",
+      "Summarize sales by category in a PivotTable and refresh it after adding a new row.",
+      "Test a typical and an edge case for Excel: PivotTables, then compare the results."
+    ],
+    "syntax": "Rows: Region\nValues: Sum of Revenue\nFilter: Year",
+    "examples": [
+      {
+        "title": "PivotTables — practical example",
+        "code": "Rows: Region\nValues: Sum of Revenue\nFilter: Year"
+      }
+    ],
+    "tryCode": "Rows: Region\nValues: Sum of Revenue\nFilter: Year",
+    "mistakes": [
+      "In the Excel: PivotTables example, identify each step before adapting it.",
+      "For Excel: PivotTables, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Excel: PivotTables, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Excel: PivotTables for the problem it addresses, and explain why it fits.",
+      "For Excel: PivotTables, verify one typical case and one edge case.",
+      "When a test for Excel: PivotTables fails, use the error to guide one focused correction.",
+      "Adapt the Excel: PivotTables example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of PivotTables in Excel?",
+      "options": [
+        "PivotTables summarize large datasets by rows, columns, values and filters.",
+        "Sort and Filter reveal subsets of data without deleting records.",
+        "Excel workbooks contain sheets, cells, ranges and tables. Clean structure makes formulas and analysis easier.",
+        "Formulas calculate values using relative, absolute and mixed references."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of PivotTables: PivotTables summarize large datasets by rows, columns, values and filters."
+    },
+    "explanation": "<p><strong>What this means:</strong> PivotTables summarize large datasets by rows, columns, values and filters.</p><p><strong>How to study it:</strong> In this Excel example, identify the input, the PivotTables rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>Rows: Region\nValues: Sum of Revenue\nFilter: Year</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Summarize sales by category in a PivotTable and refresh it after adding a new row.</p><p><strong>Self-check:</strong> Explain how the PivotTables example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Summarize sales by category in a PivotTable and refresh it after adding a new row.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to PivotTables</h3><p><strong>What will you learn?</strong> In this lesson, you will learn pivottables summarize large datasets by rows, columns, values and filters.</p><p><strong>Why is this useful?</strong> This Excel lesson shows how PivotTables applies and what its result means.</p><p><strong>How should you study?</strong> For PivotTables, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Summarize sales by category in a PivotTable and refresh it after adding a new row.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This Excel feature is shown as reference syntax; the practice workbook currently calculates only basic SUM, AVERAGE, and COUNT cell ranges."
+  },
+  {
+    "id": "powerquery",
+    "title": "Power Query",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Power Query imports, cleans and transforms data through repeatable steps.",
+    "learningPoints": [
+      "Explain the main idea of Excel: Power Query and why it matters.",
+      "Identify the rule that applies to Excel: Power Query and describe when it is useful.",
+      "Trace the Excel: Power Query example and explain what each important part contributes.",
+      "Import a small CSV, set column types, remove blank rows, and refresh the query.",
+      "Test a typical and an edge case for Excel: Power Query, then compare the results."
+    ],
+    "syntax": "Data → Get Data → From Table/Range → Transform",
+    "examples": [
+      {
+        "title": "Power Query — practical example",
+        "code": "Data → Get Data → From Table/Range → Transform"
+      }
+    ],
+    "tryCode": "Data → Get Data → From Table/Range → Transform",
+    "mistakes": [
+      "In the Excel: Power Query example, identify each step before adapting it.",
+      "For Excel: Power Query, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Excel: Power Query, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Excel: Power Query for the problem it addresses, and explain why it fits.",
+      "For Excel: Power Query, verify one typical case and one edge case.",
+      "When a test for Excel: Power Query fails, use the error to guide one focused correction.",
+      "Adapt the Excel: Power Query example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Power Query in Excel?",
+      "options": [
+        "The Data Model connects multiple tables and supports relationships and DAX measures.",
+        "Office Scripts and VBA can automate repetitive workflows and standardize reporting.",
+        "Reliable spreadsheets validate inputs, remove duplicates and protect formulas from accidental edits.",
+        "Power Query imports, cleans and transforms data through repeatable steps."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Power Query: Power Query imports, cleans and transforms data through repeatable steps."
+    },
+    "explanation": "<p><strong>What this means:</strong> Power Query imports, cleans and transforms data through repeatable steps.</p><p><strong>How to study it:</strong> In this Excel example, identify the input, the Power Query rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>Data → Get Data → From Table/Range → Transform</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Import a small CSV, set column types, remove blank rows, and refresh the query.</p><p><strong>Self-check:</strong> Explain how the Power Query example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Import a small CSV, set column types, remove blank rows, and refresh the query.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Power Query</h3><p><strong>What will you learn?</strong> In this lesson, you will learn power query imports, cleans and transforms data through repeatable steps.</p><p><strong>Why is this useful?</strong> This Excel lesson shows how Power Query applies and what its result means.</p><p><strong>How should you study?</strong> For Power Query, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Import a small CSV, set column types, remove blank rows, and refresh the query.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This Excel feature is shown as reference syntax; the practice workbook currently calculates only basic SUM, AVERAGE, and COUNT cell ranges."
+  },
+  {
+    "id": "powerpivot",
+    "title": "Power Pivot and Data Models",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "The Data Model connects multiple tables and supports relationships and DAX measures.",
+    "learningPoints": [
+      "Explain the main idea of Excel: Power Pivot and Data Models and why it matters.",
+      "Identify the rule that applies to Excel: Power Pivot and Data Models and describe when it is useful.",
+      "Trace the Excel: Power Pivot and Data Models example and explain what each important part contributes.",
+      "Create relationships between two tables and verify that totals match a small manual calculation.",
+      "Test a typical and an edge case for Excel: Power Pivot and Data Models, then compare the results."
+    ],
+    "syntax": "Sales[Amount] := SUM(Sales[Amount])",
+    "examples": [
+      {
+        "title": "Power Pivot and Data Models — practical example",
+        "code": "Sales[Amount] := SUM(Sales[Amount])"
+      }
+    ],
+    "tryCode": "Sales[Amount] := SUM(Sales[Amount])",
+    "mistakes": [
+      "In the Excel: Power Pivot and Data Models example, identify each step before adapting it.",
+      "For Excel: Power Pivot and Data Models, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Excel: Power Pivot and Data Models, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Excel: Power Pivot and Data Models for the problem it addresses, and explain why it fits.",
+      "For Excel: Power Pivot and Data Models, verify one typical case and one edge case.",
+      "When a test for Excel: Power Pivot and Data Models fails, use the error to guide one focused correction.",
+      "Adapt the Excel: Power Pivot and Data Models example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Power Pivot and Data Models in Excel?",
+      "options": [
+        "This code does not execute. It only organizes content in the document.",
+        "XLOOKUP and related functions retrieve values based on keys.",
+        "The Data Model connects multiple tables and supports relationships and DAX measures.",
+        "A useful dashboard answers a small set of business questions with clear KPIs, filters and trends."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Power Pivot and Data Models: The Data Model connects multiple tables and supports relationships and DAX measures."
+    },
+    "explanation": "<p><strong>What this means:</strong> The Data Model connects multiple tables and supports relationships and DAX measures.</p><p><strong>How to study it:</strong> In this Excel example, identify the input, the Power Pivot and Data Models rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>Sales[Amount] := SUM(Sales[Amount])</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create relationships between two tables and verify that totals match a small manual calculation.</p><p><strong>Self-check:</strong> Explain how the Power Pivot and Data Models example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Create relationships between two tables and verify that totals match a small manual calculation.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Power Pivot and Data Models</h3><p><strong>What will you learn?</strong> In this lesson, you will learn the data model connects multiple tables and supports relationships and dax measures.</p><p><strong>Why is this useful?</strong> This Excel lesson shows how Power Pivot and Data Models applies and what its result means.</p><p><strong>How should you study?</strong> For Power Pivot and Data Models, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Create relationships between two tables and verify that totals match a small manual calculation.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This Excel feature is shown as reference syntax; the practice workbook currently calculates only basic SUM, AVERAGE, and COUNT cell ranges."
+  },
+  {
+    "id": "dax",
+    "title": "DAX Measures",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "DAX is a formula language for analytical models. Measures calculate in filter context and differ from ordinary cell formulas.",
+    "learningPoints": [
+      "Explain the main idea of Excel: DAX Measures and why it matters.",
+      "Identify the rule that applies to Excel: DAX Measures and describe when it is useful.",
+      "Trace the Excel: DAX Measures example and explain what each important part contributes.",
+      "Create a simple measure for total sales and compare it with the sum of the source column.",
+      "Test a typical and an edge case for Excel: DAX Measures, then compare the results."
+    ],
+    "syntax": "Total Sales := SUM(Sales[Amount])\nSales YTD := TOTALYTD([Total Sales], Calendar[Date])",
+    "examples": [
+      {
+        "title": "DAX Measures — practical example",
+        "code": "Total Sales := SUM(Sales[Amount])\nSales YTD := TOTALYTD([Total Sales], Calendar[Date])"
+      }
+    ],
+    "tryCode": "Total Sales := SUM(Sales[Amount])\nSales YTD := TOTALYTD([Total Sales], Calendar[Date])",
+    "mistakes": [
+      "In the Excel: DAX Measures example, identify each step before adapting it.",
+      "For Excel: DAX Measures, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Excel: DAX Measures, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Excel: DAX Measures for the problem it addresses, and explain why it fits.",
+      "For Excel: DAX Measures, verify one typical case and one edge case.",
+      "When a test for Excel: DAX Measures fails, use the error to guide one focused correction.",
+      "Adapt the Excel: DAX Measures example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of DAX Measures in Excel?",
+      "options": [
+        "Office Scripts and VBA can automate repetitive workflows and standardize reporting.",
+        "DAX is a formula language for analytical models. Measures calculate in filter context and differ from ordinary cell formulas.",
+        "This approach changes styling only; it does not change the program's data or logic.",
+        "Excel Tables expand automatically and make formulas easier to read using column names."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of DAX Measures: DAX is a formula language for analytical models. Measures calculate in filter context and differ from ordinary cell formulas."
+    },
+    "explanation": "<p><strong>What this means:</strong> DAX is a formula language for analytical models. Measures calculate in filter context and differ from ordinary cell formulas.</p><p><strong>How to study it:</strong> In this Excel example, identify the input, the DAX Measures rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>Total Sales := SUM(Sales[Amount])\nSales YTD := TOTALYTD([Total Sales], Calendar[Date])</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create a simple measure for total sales and compare it with the sum of the source column.</p><p><strong>Self-check:</strong> Explain how the DAX Measures example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Create a simple measure for total sales and compare it with the sum of the source column.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to DAX Measures</h3><p><strong>What will you learn?</strong> In this lesson, you will learn dax is a formula language for analytical models. measures calculate in filter context and differ from ordinary cell formulas.</p><p><strong>Why is this useful?</strong> This Excel lesson shows how DAX Measures applies and what its result means.</p><p><strong>How should you study?</strong> For DAX Measures, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Create a simple measure for total sales and compare it with the sum of the source column.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This Excel feature is shown as reference syntax; the practice workbook currently calculates only basic SUM, AVERAGE, and COUNT cell ranges."
+  },
+  {
+    "id": "automation",
+    "title": "Excel Automation",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Office Scripts and VBA can automate repetitive workflows and standardize reporting.",
+    "learningPoints": [
+      "Explain the main idea of Excel: Excel Automation and why it matters.",
+      "Identify the rule that applies to Excel: Excel Automation and describe when it is useful.",
+      "Trace the Excel: Excel Automation example and explain what each important part contributes.",
+      "Automate a repetitive formatting or cleanup step and test it on a copy of the workbook.",
+      "Test a typical and an edge case for Excel: Excel Automation, then compare the results."
+    ],
+    "syntax": "function main(workbook: ExcelScript.Workbook) {\n  workbook.getActiveWorksheet().getRange(\"A1\").setValue(\"Updated\");\n}",
+    "examples": [
+      {
+        "title": "Excel Automation — practical example",
+        "code": "function main(workbook: ExcelScript.Workbook) {\n  workbook.getActiveWorksheet().getRange(\"A1\").setValue(\"Updated\");\n}"
+      }
+    ],
+    "tryCode": "function main(workbook: ExcelScript.Workbook) {\n  workbook.getActiveWorksheet().getRange(\"A1\").setValue(\"Updated\");\n}",
+    "mistakes": [
+      "In the Excel: Excel Automation example, identify each step before adapting it.",
+      "For Excel: Excel Automation, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Excel: Excel Automation, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Excel: Excel Automation for the problem it addresses, and explain why it fits.",
+      "For Excel: Excel Automation, verify one typical case and one edge case.",
+      "When a test for Excel: Excel Automation fails, use the error to guide one focused correction.",
+      "Adapt the Excel: Excel Automation example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Excel Automation in Excel?",
+      "options": [
+        "Office Scripts and VBA can automate repetitive workflows and standardize reporting.",
+        "Formulas calculate values using relative, absolute and mixed references.",
+        "The Data Model connects multiple tables and supports relationships and DAX measures.",
+        "Excel workbooks contain sheets, cells, ranges and tables. Clean structure makes formulas and analysis easier."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Excel Automation: Office Scripts and VBA can automate repetitive workflows and standardize reporting."
+    },
+    "explanation": "<p><strong>What this means:</strong> Office Scripts and VBA can automate repetitive workflows and standardize reporting.</p><p><strong>How to study it:</strong> In this Excel example, identify the input, the Excel Automation rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>function main(workbook: ExcelScript.Workbook) {\n  workbook.getActiveWorksheet().getRange(&quot;A1&quot;).setValue(&quot;Updated&quot;);\n}</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Automate a repetitive formatting or cleanup step and test it on a copy of the workbook.</p><p><strong>Self-check:</strong> Explain how the Excel Automation example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Automate a repetitive formatting or cleanup step and test it on a copy of the workbook.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Excel Automation</h3><p><strong>What will you learn?</strong> In this lesson, you will learn office scripts and vba can automate repetitive workflows and standardize reporting.</p><p><strong>Why is this useful?</strong> This Excel lesson shows how Excel Automation applies and what its result means.</p><p><strong>How should you study?</strong> For Excel Automation, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Automate a repetitive formatting or cleanup step and test it on a copy of the workbook.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This Excel feature is shown as reference syntax; the practice workbook currently calculates only basic SUM, AVERAGE, and COUNT cell ranges."
+  },
+  {
+    "id": "dashboards",
+    "title": "Dashboards and Reporting",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "A useful dashboard answers a small set of business questions with clear KPIs, filters and trends.",
+    "learningPoints": [
+      "Explain the main idea of Excel: Dashboards and Reporting and why it matters.",
+      "Identify the rule that applies to Excel: Dashboards and Reporting and describe when it is useful.",
+      "Trace the Excel: Dashboards and Reporting example and explain what each important part contributes.",
+      "Build a summary page with clear KPI values, a chart, and filters that have meaningful labels.",
+      "Test a typical and an edge case for Excel: Dashboards and Reporting, then compare the results."
+    ],
+    "syntax": "Dashboard layout:\nKPI cards → trend chart → category chart → detail table",
+    "examples": [
+      {
+        "title": "Dashboards and Reporting — practical example",
+        "code": "Dashboard layout:\nKPI cards → trend chart → category chart → detail table"
+      }
+    ],
+    "tryCode": "Dashboard layout:\nKPI cards → trend chart → category chart → detail table",
+    "mistakes": [
+      "In the Excel: Dashboards and Reporting example, identify each step before adapting it.",
+      "For Excel: Dashboards and Reporting, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Excel: Dashboards and Reporting, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Excel: Dashboards and Reporting for the problem it addresses, and explain why it fits.",
+      "For Excel: Dashboards and Reporting, verify one typical case and one edge case.",
+      "When a test for Excel: Dashboards and Reporting fails, use the error to guide one focused correction.",
+      "Adapt the Excel: Dashboards and Reporting example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Dashboards and Reporting in Excel?",
+      "options": [
+        "Excel Tables expand automatically and make formulas easier to read using column names.",
+        "This approach changes styling only; it does not change the program's data or logic.",
+        "Power Query imports, cleans and transforms data through repeatable steps.",
+        "A useful dashboard answers a small set of business questions with clear KPIs, filters and trends."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Dashboards and Reporting: A useful dashboard answers a small set of business questions with clear KPIs, filters and trends."
+    },
+    "explanation": "<p><strong>What this means:</strong> A useful dashboard answers a small set of business questions with clear KPIs, filters and trends.</p><p><strong>How to study it:</strong> In this Excel example, identify the input, the Dashboards and Reporting rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>Dashboard layout:\nKPI cards → trend chart → category chart → detail table</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a summary page with clear KPI values, a chart, and filters that have meaningful labels.</p><p><strong>Self-check:</strong> Explain how the Dashboards and Reporting example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a summary page with clear KPI values, a chart, and filters that have meaningful labels.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Dashboards and Reporting</h3><p><strong>What will you learn?</strong> In this lesson, you will learn a useful dashboard answers a small set of business questions with clear kpis, filters and trends.</p><p><strong>Why is this useful?</strong> This Excel lesson shows how Dashboards and Reporting applies and what its result means.</p><p><strong>How should you study?</strong> For Dashboards and Reporting, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a summary page with clear KPI values, a chart, and filters that have meaningful labels.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This Excel feature is shown as reference syntax; the practice workbook currently calculates only basic SUM, AVERAGE, and COUNT cell ranges."
+  },
+  {
+    "id": "data-quality",
+    "title": "Data Quality and Protection",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Reliable spreadsheets validate inputs, remove duplicates and protect formulas from accidental edits.",
+    "learningPoints": [
+      "Explain the main idea of Excel: Data Quality and Protection and why it matters.",
+      "Identify the rule that applies to Excel: Data Quality and Protection and describe when it is useful.",
+      "Trace the Excel: Data Quality and Protection example and explain what each important part contributes.",
+      "Apply validation rules and test blank, duplicate, and out-of-range values.",
+      "Test a typical and an edge case for Excel: Data Quality and Protection, then compare the results."
+    ],
+    "syntax": "Data Validation → List → \"Open,Closed,Pending\"",
+    "examples": [
+      {
+        "title": "Data Quality and Protection — practical example",
+        "code": "Data Validation → List → \"Open,Closed,Pending\""
+      }
+    ],
+    "tryCode": "Data Validation → List → \"Open,Closed,Pending\"",
+    "mistakes": [
+      "In the Excel: Data Quality and Protection example, identify each step before adapting it.",
+      "For Excel: Data Quality and Protection, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Excel: Data Quality and Protection, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Excel: Data Quality and Protection for the problem it addresses, and explain why it fits.",
+      "For Excel: Data Quality and Protection, verify one typical case and one edge case.",
+      "When a test for Excel: Data Quality and Protection fails, use the error to guide one focused correction.",
+      "Adapt the Excel: Data Quality and Protection example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Data Quality and Protection in Excel?",
+      "options": [
+        "XLOOKUP and related functions retrieve values based on keys.",
+        "This code does not execute. It only organizes content in the document.",
+        "Reliable spreadsheets validate inputs, remove duplicates and protect formulas from accidental edits.",
+        "PivotTables summarize large datasets by rows, columns, values and filters."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Data Quality and Protection: Reliable spreadsheets validate inputs, remove duplicates and protect formulas from accidental edits."
+    },
+    "explanation": "<p><strong>What this means:</strong> Reliable spreadsheets validate inputs, remove duplicates and protect formulas from accidental edits.</p><p><strong>How to study it:</strong> In this Excel example, identify the input, the Data Quality and Protection rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>Data Validation → List → &quot;Open,Closed,Pending&quot;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Apply validation rules and test blank, duplicate, and out-of-range values.</p><p><strong>Self-check:</strong> Explain how the Data Quality and Protection example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Apply validation rules and test blank, duplicate, and out-of-range values.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Data Quality and Protection</h3><p><strong>What will you learn?</strong> In this lesson, you will learn reliable spreadsheets validate inputs, remove duplicates and protect formulas from accidental edits.</p><p><strong>Why is this useful?</strong> This Excel lesson shows how Data Quality and Protection applies and what its result means.</p><p><strong>How should you study?</strong> For Data Quality and Protection, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Apply validation rules and test blank, duplicate, and out-of-range values.</p></section>",
+    "runMode": "source",
+    "runnerNote": "This Excel feature is shown as reference syntax; the practice workbook currently calculates only basic SUM, AVERAGE, and COUNT cell ranges."
+  }
+]

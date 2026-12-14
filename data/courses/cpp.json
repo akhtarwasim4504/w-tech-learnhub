@@ -1,0 +1,660 @@
+[
+  {
+    "id": "basics",
+    "title": "Program Basics",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "C++ is a compiled language that combines low-level control with high-level abstractions.",
+    "learningPoints": [
+      "Explain the main idea of C++: Program Basics and why it matters.",
+      "Identify the rule that applies to C++: Program Basics and describe when it is useful.",
+      "Trace the C++: Program Basics example and explain what each important part contributes.",
+      "Build a small C++ example for Program Basics. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C++: Program Basics, then compare the results."
+    ],
+    "syntax": "#include <iostream>\nint main() { std::cout << \"Hello\\n\"; }",
+    "examples": [
+      {
+        "title": "Program Basics — practical example",
+        "code": "#include <iostream>\nint main() { std::cout << \"Hello\\n\"; }"
+      }
+    ],
+    "tryCode": "#include <iostream>\nint main() { std::cout << \"Hello\\n\"; }",
+    "mistakes": [
+      "In the C++: Program Basics example, identify each step before adapting it.",
+      "For C++: Program Basics, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C++: Program Basics, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C++: Program Basics for the problem it addresses, and explain why it fits.",
+      "For C++: Program Basics, verify one typical case and one edge case.",
+      "When a test for C++: Program Basics fails, use the error to guide one focused correction.",
+      "Adapt the C++: Program Basics example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Program Basics in C++?",
+      "options": [
+        "The standard library provides vector, map, set, algorithms and iterators.",
+        "C++ is a compiled language that combines low-level control with high-level abstractions.",
+        "C++ provides primitive types, references, pointers, classes and rich standard-library types.",
+        "Functions can be overloaded and can accept references, pointers and default arguments."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Program Basics: C++ is a compiled language that combines low-level control with high-level abstractions."
+    },
+    "explanation": "<p><strong>What this means:</strong> C++ is a compiled language that combines low-level control with high-level abstractions.</p><p><strong>How to study it:</strong> In this C++ example, identify the input, the Program Basics rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>#include &lt;iostream&gt;\nint main() { std::cout &lt;&lt; &quot;Hello\\n&quot;; }</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C++ example for Program Basics. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Program Basics example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C++ example for Program Basics. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Program Basics</h3><p><strong>What will you learn?</strong> In this lesson, you will learn c++ is a compiled language that combines low-level control with high-level abstractions.</p><p><strong>Why is this useful?</strong> This C++ lesson shows how Program Basics applies and what its result means.</p><p><strong>How should you study?</strong> For Program Basics, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C++ example for Program Basics. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "types",
+    "title": "Types and Variables",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "C++ provides primitive types, references, pointers, classes and rich standard-library types.",
+    "learningPoints": [
+      "Explain the main idea of C++: Types and Variables and why it matters.",
+      "Identify the rule that applies to C++: Types and Variables and describe when it is useful.",
+      "Trace the C++: Types and Variables example and explain what each important part contributes.",
+      "Build a small C++ example for Types and Variables. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C++: Types and Variables, then compare the results."
+    ],
+    "syntax": "const int age = 20;\nstd::string name = \"Wasim\";",
+    "examples": [
+      {
+        "title": "Types and Variables — practical example",
+        "code": "const int age = 20;\nstd::string name = \"Wasim\";"
+      }
+    ],
+    "tryCode": "const int age = 20;\nstd::string name = \"Wasim\";",
+    "mistakes": [
+      "In the C++: Types and Variables example, identify each step before adapting it.",
+      "For C++: Types and Variables, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C++: Types and Variables, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C++: Types and Variables for the problem it addresses, and explain why it fits.",
+      "For C++: Types and Variables, verify one typical case and one edge case.",
+      "When a test for C++: Types and Variables fails, use the error to guide one focused correction.",
+      "Adapt the C++: Types and Variables example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Types and Variables in C++?",
+      "options": [
+        "C++ provides primitive types, references, pointers, classes and rich standard-library types.",
+        "Classes encapsulate state and behavior. Constructors and destructors manage object lifetime.",
+        "Templates allow generic code to work across types and power much of the STL.",
+        "Modern C++ projects use CMake or other build systems, dependency management and increasingly modules to reduce header costs."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Types and Variables: C++ provides primitive types, references, pointers, classes and rich standard-library types."
+    },
+    "explanation": "<p><strong>What this means:</strong> C++ provides primitive types, references, pointers, classes and rich standard-library types.</p><p><strong>How to study it:</strong> In this C++ example, identify the input, the Types and Variables rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>const int age = 20;\nstd::string name = &quot;Wasim&quot;;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C++ example for Types and Variables. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Types and Variables example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C++ example for Types and Variables. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Types and Variables</h3><p><strong>What will you learn?</strong> In this lesson, you will learn c++ provides primitive types, references, pointers, classes and rich standard-library types.</p><p><strong>Why is this useful?</strong> This C++ lesson shows how Types and Variables applies and what its result means.</p><p><strong>How should you study?</strong> For Types and Variables, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C++ example for Types and Variables. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "control",
+    "title": "Control Flow",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "if, switch, loops and range-based for control execution.",
+    "learningPoints": [
+      "Explain the main idea of C++: Control Flow and why it matters.",
+      "Identify the rule that applies to C++: Control Flow and describe when it is useful.",
+      "Trace the C++: Control Flow example and explain what each important part contributes.",
+      "Build a small C++ example for Control Flow. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C++: Control Flow, then compare the results."
+    ],
+    "syntax": "for (const auto& skill : skills) {\n  std::cout << skill << \"\\n\";\n}",
+    "examples": [
+      {
+        "title": "Control Flow — practical example",
+        "code": "for (const auto& skill : skills) {\n  std::cout << skill << \"\\n\";\n}"
+      }
+    ],
+    "tryCode": "for (const auto& skill : skills) {\n  std::cout << skill << \"\\n\";\n}",
+    "mistakes": [
+      "In the C++: Control Flow example, identify each step before adapting it.",
+      "For C++: Control Flow, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C++: Control Flow, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C++: Control Flow for the problem it addresses, and explain why it fits.",
+      "For C++: Control Flow, verify one typical case and one edge case.",
+      "When a test for C++: Control Flow fails, use the error to guide one focused correction.",
+      "Adapt the C++: Control Flow example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Control Flow in C++?",
+      "options": [
+        "unique_ptr and shared_ptr manage dynamic lifetime automatically. RAII ties resource ownership to object lifetime.",
+        "Unit tests, sanitizers and debuggers catch memory, logic and concurrency problems earlier.",
+        "Functions can be overloaded and can accept references, pointers and default arguments.",
+        "if, switch, loops and range-based for control execution."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Control Flow: if, switch, loops and range-based for control execution."
+    },
+    "explanation": "<p><strong>What this means:</strong> if, switch, loops and range-based for control execution.</p><p><strong>How to study it:</strong> In this C++ example, identify the input, the Control Flow rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>for (const auto&amp; skill : skills) {\n  std::cout &lt;&lt; skill &lt;&lt; &quot;\\n&quot;;\n}</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C++ example for Control Flow. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Control Flow example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C++ example for Control Flow. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Control Flow</h3><p><strong>What will you learn?</strong> In this lesson, you will learn if, switch, loops and range-based for control execution.</p><p><strong>Why is this useful?</strong> This C++ lesson shows how Control Flow applies and what its result means.</p><p><strong>How should you study?</strong> For Control Flow, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C++ example for Control Flow. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "functions",
+    "title": "Functions",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Functions can be overloaded and can accept references, pointers and default arguments.",
+    "learningPoints": [
+      "Explain the main idea of C++: Functions and why it matters.",
+      "Identify the rule that applies to C++: Functions and describe when it is useful.",
+      "Trace the C++: Functions example and explain what each important part contributes.",
+      "Build a small C++ example for Functions. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C++: Functions, then compare the results."
+    ],
+    "syntax": "int add(int a, int b) { return a + b; }",
+    "examples": [
+      {
+        "title": "A C++ function called from main",
+        "code": "#include <iostream>\n\nint add(int a, int b) {\n    return a + b;\n}\n\nint main() {\n    std::cout << add(3, 4) << '\\n';\n    return 0;\n}"
+      }
+    ],
+    "tryCode": "#include <iostream>\n\nint add(int a, int b) {\n    return a + b;\n}\n\nint main() {\n    std::cout << add(3, 4) << '\\n';\n    return 0;\n}",
+    "mistakes": [
+      "In the C++: Functions example, identify each step before adapting it.",
+      "For C++: Functions, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C++: Functions, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C++: Functions for the problem it addresses, and explain why it fits.",
+      "For C++: Functions, verify one typical case and one edge case.",
+      "When a test for C++: Functions fails, use the error to guide one focused correction.",
+      "Adapt the C++: Functions example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Functions in C++?",
+      "options": [
+        "C++ provides primitive types, references, pointers, classes and rich standard-library types.",
+        "C++ is a compiled language that combines low-level control with high-level abstractions.",
+        "Functions can be overloaded and can accept references, pointers and default arguments.",
+        "C++ provides threads, mutexes, atomics and futures for concurrent work."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Functions: Functions can be overloaded and can accept references, pointers and default arguments."
+    },
+    "explanation": "<p><strong>What this means:</strong> Functions can be overloaded and can accept references, pointers and default arguments.</p><p><strong>How to study it:</strong> In this C++ example, identify the input, the Functions rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>int add(int a, int b) { return a + b; }</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C++ example for Functions. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Functions example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C++ example for Functions. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Functions</h3><p><strong>What will you learn?</strong> In this lesson, you will learn functions can be overloaded and can accept references, pointers and default arguments.</p><p><strong>Why is this useful?</strong> This C++ lesson shows how Functions applies and what its result means.</p><p><strong>How should you study?</strong> For Functions, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C++ example for Functions. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "classes",
+    "title": "Classes and Objects",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Classes encapsulate state and behavior. Constructors and destructors manage object lifetime.",
+    "learningPoints": [
+      "Explain the main idea of C++: Classes and Objects and why it matters.",
+      "Identify the rule that applies to C++: Classes and Objects and describe when it is useful.",
+      "Trace the C++: Classes and Objects example and explain what each important part contributes.",
+      "Build a small C++ example for Classes and Objects. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C++: Classes and Objects, then compare the results."
+    ],
+    "syntax": "class User {\npublic:\n  explicit User(std::string n): name(std::move(n)) {}\nprivate: std::string name;\n};",
+    "examples": [
+      {
+        "title": "Classes and Objects — practical example",
+        "code": "class User {\npublic:\n  explicit User(std::string n): name(std::move(n)) {}\nprivate: std::string name;\n};"
+      }
+    ],
+    "tryCode": "class User {\npublic:\n  explicit User(std::string n): name(std::move(n)) {}\nprivate: std::string name;\n};",
+    "mistakes": [
+      "In the C++: Classes and Objects example, identify each step before adapting it.",
+      "For C++: Classes and Objects, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C++: Classes and Objects, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C++: Classes and Objects for the problem it addresses, and explain why it fits.",
+      "For C++: Classes and Objects, verify one typical case and one edge case.",
+      "When a test for C++: Classes and Objects fails, use the error to guide one focused correction.",
+      "Adapt the C++: Classes and Objects example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Classes and Objects in C++?",
+      "options": [
+        "C++ is a compiled language that combines low-level control with high-level abstractions.",
+        "Classes encapsulate state and behavior. Constructors and destructors manage object lifetime.",
+        "Unit tests, sanitizers and debuggers catch memory, logic and concurrency problems earlier.",
+        "unique_ptr and shared_ptr manage dynamic lifetime automatically. RAII ties resource ownership to object lifetime."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Classes and Objects: Classes encapsulate state and behavior. Constructors and destructors manage object lifetime."
+    },
+    "explanation": "<p><strong>What this means:</strong> Classes encapsulate state and behavior. Constructors and destructors manage object lifetime.</p><p><strong>How to study it:</strong> In this C++ example, identify the input, the Classes and Objects rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>class User {\npublic:\n  explicit User(std::string n): name(std::move(n)) {}\nprivate: std::string name;\n};</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C++ example for Classes and Objects. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Classes and Objects example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C++ example for Classes and Objects. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Classes and Objects</h3><p><strong>What will you learn?</strong> In this lesson, you will learn classes encapsulate state and behavior. constructors and destructors manage object lifetime.</p><p><strong>Why is this useful?</strong> This C++ lesson shows how Classes and Objects applies and what its result means.</p><p><strong>How should you study?</strong> For Classes and Objects, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C++ example for Classes and Objects. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "stl",
+    "title": "STL Containers and Algorithms",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "The standard library provides vector, map, set, algorithms and iterators.",
+    "learningPoints": [
+      "Explain the main idea of C++: STL Containers and Algorithms and why it matters.",
+      "Identify the rule that applies to C++: STL Containers and Algorithms and describe when it is useful.",
+      "Trace the C++: STL Containers and Algorithms example and explain what each important part contributes.",
+      "Build a small C++ example for STL Containers and Algorithms. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C++: STL Containers and Algorithms, then compare the results."
+    ],
+    "syntax": "std::vector<int> nums{1,2,3};\nstd::sort(nums.begin(), nums.end());",
+    "examples": [
+      {
+        "title": "STL Containers and Algorithms — practical example",
+        "code": "std::vector<int> nums{1,2,3};\nstd::sort(nums.begin(), nums.end());"
+      }
+    ],
+    "tryCode": "std::vector<int> nums{1,2,3};\nstd::sort(nums.begin(), nums.end());",
+    "mistakes": [
+      "In the C++: STL Containers and Algorithms example, identify each step before adapting it.",
+      "For C++: STL Containers and Algorithms, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C++: STL Containers and Algorithms, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C++: STL Containers and Algorithms for the problem it addresses, and explain why it fits.",
+      "For C++: STL Containers and Algorithms, verify one typical case and one edge case.",
+      "When a test for C++: STL Containers and Algorithms fails, use the error to guide one focused correction.",
+      "Adapt the C++: STL Containers and Algorithms example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of STL Containers and Algorithms in C++?",
+      "options": [
+        "The standard library provides vector, map, set, algorithms and iterators.",
+        "This code does not execute. It only organizes content in the document.",
+        "Modern C++ projects use CMake or other build systems, dependency management and increasingly modules to reduce header costs.",
+        "Templates allow generic code to work across types and power much of the STL."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of STL Containers and Algorithms: The standard library provides vector, map, set, algorithms and iterators."
+    },
+    "explanation": "<p><strong>What this means:</strong> The standard library provides vector, map, set, algorithms and iterators.</p><p><strong>How to study it:</strong> In this C++ example, identify the input, the STL Containers and Algorithms rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>std::vector&lt;int&gt; nums{1,2,3};\nstd::sort(nums.begin(), nums.end());</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C++ example for STL Containers and Algorithms. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the STL Containers and Algorithms example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C++ example for STL Containers and Algorithms. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to STL Containers and Algorithms</h3><p><strong>What will you learn?</strong> In this lesson, you will learn the standard library provides vector, map, set, algorithms and iterators.</p><p><strong>Why is this useful?</strong> This C++ lesson shows how STL Containers and Algorithms applies and what its result means.</p><p><strong>How should you study?</strong> For STL Containers and Algorithms, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C++ example for STL Containers and Algorithms. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "pointers",
+    "title": "Pointers and References",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Pointers may be null and reseated; references usually express a required existing object.",
+    "learningPoints": [
+      "Explain the main idea of C++: Pointers and References and why it matters.",
+      "Identify the rule that applies to C++: Pointers and References and describe when it is useful.",
+      "Trace the C++: Pointers and References example and explain what each important part contributes.",
+      "Build a small C++ example for Pointers and References. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C++: Pointers and References, then compare the results."
+    ],
+    "syntax": "void update(User& user) { /* ... */ }",
+    "examples": [
+      {
+        "title": "Pointers and References — practical example",
+        "code": "void update(User& user) { /* ... */ }"
+      }
+    ],
+    "tryCode": "void update(User& user) { /* ... */ }",
+    "mistakes": [
+      "In the C++: Pointers and References example, identify each step before adapting it.",
+      "For C++: Pointers and References, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C++: Pointers and References, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C++: Pointers and References for the problem it addresses, and explain why it fits.",
+      "For C++: Pointers and References, verify one typical case and one edge case.",
+      "When a test for C++: Pointers and References fails, use the error to guide one focused correction.",
+      "Adapt the C++: Pointers and References example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Pointers and References in C++?",
+      "options": [
+        "if, switch, loops and range-based for control execution.",
+        "C++ is a compiled language that combines low-level control with high-level abstractions.",
+        "This approach changes styling only; it does not change the program's data or logic.",
+        "Pointers may be null and reseated; references usually express a required existing object."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Pointers and References: Pointers may be null and reseated; references usually express a required existing object."
+    },
+    "explanation": "<p><strong>What this means:</strong> Pointers may be null and reseated; references usually express a required existing object.</p><p><strong>How to study it:</strong> In this C++ example, identify the input, the Pointers and References rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>void update(User&amp; user) { /* ... */ }</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C++ example for Pointers and References. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Pointers and References example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C++ example for Pointers and References. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Pointers and References</h3><p><strong>What will you learn?</strong> In this lesson, you will learn pointers may be null and reseated; references usually express a required existing object.</p><p><strong>Why is this useful?</strong> This C++ lesson shows how Pointers and References applies and what its result means.</p><p><strong>How should you study?</strong> For Pointers and References, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C++ example for Pointers and References. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "smart",
+    "title": "Smart Pointers and RAII",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "unique_ptr and shared_ptr manage dynamic lifetime automatically. RAII ties resource ownership to object lifetime.",
+    "learningPoints": [
+      "Explain the main idea of C++: Smart Pointers and RAII and why it matters.",
+      "Identify the rule that applies to C++: Smart Pointers and RAII and describe when it is useful.",
+      "Trace the C++: Smart Pointers and RAII example and explain what each important part contributes.",
+      "Build a small C++ example for Smart Pointers and RAII. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C++: Smart Pointers and RAII, then compare the results."
+    ],
+    "syntax": "auto user = std::make_unique<User>(\"Wasim\");",
+    "examples": [
+      {
+        "title": "Smart Pointers and RAII — practical example",
+        "code": "auto user = std::make_unique<User>(\"Wasim\");"
+      }
+    ],
+    "tryCode": "auto user = std::make_unique<User>(\"Wasim\");",
+    "mistakes": [
+      "In the C++: Smart Pointers and RAII example, identify each step before adapting it.",
+      "For C++: Smart Pointers and RAII, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C++: Smart Pointers and RAII, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C++: Smart Pointers and RAII for the problem it addresses, and explain why it fits.",
+      "For C++: Smart Pointers and RAII, verify one typical case and one edge case.",
+      "When a test for C++: Smart Pointers and RAII fails, use the error to guide one focused correction.",
+      "Adapt the C++: Smart Pointers and RAII example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Smart Pointers and RAII in C++?",
+      "options": [
+        "C++ is a compiled language that combines low-level control with high-level abstractions.",
+        "C++ provides primitive types, references, pointers, classes and rich standard-library types.",
+        "unique_ptr and shared_ptr manage dynamic lifetime automatically. RAII ties resource ownership to object lifetime.",
+        "The standard library provides vector, map, set, algorithms and iterators."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Smart Pointers and RAII: unique_ptr and shared_ptr manage dynamic lifetime automatically. RAII ties resource ownership to object lifetime."
+    },
+    "explanation": "<p><strong>What this means:</strong> unique_ptr and shared_ptr manage dynamic lifetime automatically. RAII ties resource ownership to object lifetime.</p><p><strong>How to study it:</strong> In this C++ example, identify the input, the Smart Pointers and RAII rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>auto user = std::make_unique&lt;User&gt;(&quot;Wasim&quot;);</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C++ example for Smart Pointers and RAII. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Smart Pointers and RAII example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C++ example for Smart Pointers and RAII. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Smart Pointers and RAII</h3><p><strong>What will you learn?</strong> In this lesson, you will learn unique_ptr and shared_ptr manage dynamic lifetime automatically. raii ties resource ownership to object lifetime.</p><p><strong>Why is this useful?</strong> This C++ lesson shows how Smart Pointers and RAII applies and what its result means.</p><p><strong>How should you study?</strong> For Smart Pointers and RAII, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C++ example for Smart Pointers and RAII. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "templates",
+    "title": "Templates",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Templates allow generic code to work across types and power much of the STL.",
+    "learningPoints": [
+      "Explain the main idea of C++: Templates and why it matters.",
+      "Identify the rule that applies to C++: Templates and describe when it is useful.",
+      "Trace the C++: Templates example and explain what each important part contributes.",
+      "Build a small C++ example for Templates. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C++: Templates, then compare the results."
+    ],
+    "syntax": "template <typename T>\nT maxValue(T a, T b) { return a > b ? a : b; }",
+    "examples": [
+      {
+        "title": "Templates — practical example",
+        "code": "template <typename T>\nT maxValue(T a, T b) { return a > b ? a : b; }"
+      }
+    ],
+    "tryCode": "template <typename T>\nT maxValue(T a, T b) { return a > b ? a : b; }",
+    "mistakes": [
+      "In the C++: Templates example, identify each step before adapting it.",
+      "For C++: Templates, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C++: Templates, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C++: Templates for the problem it addresses, and explain why it fits.",
+      "For C++: Templates, verify one typical case and one edge case.",
+      "When a test for C++: Templates fails, use the error to guide one focused correction.",
+      "Adapt the C++: Templates example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Templates in C++?",
+      "options": [
+        "Unit tests, sanitizers and debuggers catch memory, logic and concurrency problems earlier.",
+        "Templates allow generic code to work across types and power much of the STL.",
+        "Move semantics transfer resources instead of copying them, improving performance for movable types.",
+        "C++ can use exceptions, error codes, expected-like values and RAII to handle failures."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Templates: Templates allow generic code to work across types and power much of the STL."
+    },
+    "explanation": "<p><strong>What this means:</strong> Templates allow generic code to work across types and power much of the STL.</p><p><strong>How to study it:</strong> In this C++ example, identify the input, the Templates rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>template &lt;typename T&gt;\nT maxValue(T a, T b) { return a &gt; b ? a : b; }</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C++ example for Templates. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Templates example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C++ example for Templates. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Templates</h3><p><strong>What will you learn?</strong> In this lesson, you will learn templates allow generic code to work across types and power much of the stl.</p><p><strong>Why is this useful?</strong> This C++ lesson shows how Templates applies and what its result means.</p><p><strong>How should you study?</strong> For Templates, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C++ example for Templates. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "move",
+    "title": "Move Semantics",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Move semantics transfer resources instead of copying them, improving performance for movable types.",
+    "learningPoints": [
+      "Explain the main idea of C++: Move Semantics and why it matters.",
+      "Identify the rule that applies to C++: Move Semantics and describe when it is useful.",
+      "Trace the C++: Move Semantics example and explain what each important part contributes.",
+      "Build a small C++ example for Move Semantics. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C++: Move Semantics, then compare the results."
+    ],
+    "syntax": "std::string a = \"hello\";\nstd::string b = std::move(a);",
+    "examples": [
+      {
+        "title": "Move Semantics — practical example",
+        "code": "std::string a = \"hello\";\nstd::string b = std::move(a);"
+      }
+    ],
+    "tryCode": "std::string a = \"hello\";\nstd::string b = std::move(a);",
+    "mistakes": [
+      "In the C++: Move Semantics example, identify each step before adapting it.",
+      "For C++: Move Semantics, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C++: Move Semantics, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C++: Move Semantics for the problem it addresses, and explain why it fits.",
+      "For C++: Move Semantics, verify one typical case and one edge case.",
+      "When a test for C++: Move Semantics fails, use the error to guide one focused correction.",
+      "Adapt the C++: Move Semantics example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Move Semantics in C++?",
+      "options": [
+        "Move semantics transfer resources instead of copying them, improving performance for movable types.",
+        "Modern C++ projects use CMake or other build systems, dependency management and increasingly modules to reduce header costs.",
+        "This code does not execute. It only organizes content in the document.",
+        "Functions can be overloaded and can accept references, pointers and default arguments."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Move Semantics: Move semantics transfer resources instead of copying them, improving performance for movable types."
+    },
+    "explanation": "<p><strong>What this means:</strong> Move semantics transfer resources instead of copying them, improving performance for movable types.</p><p><strong>How to study it:</strong> In this C++ example, identify the input, the Move Semantics rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>std::string a = &quot;hello&quot;;\nstd::string b = std::move(a);</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C++ example for Move Semantics. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Move Semantics example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C++ example for Move Semantics. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Move Semantics</h3><p><strong>What will you learn?</strong> In this lesson, you will learn move semantics transfer resources instead of copying them, improving performance for movable types.</p><p><strong>Why is this useful?</strong> This C++ lesson shows how Move Semantics applies and what its result means.</p><p><strong>How should you study?</strong> For Move Semantics, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C++ example for Move Semantics. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "concurrency",
+    "title": "Concurrency",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "C++ provides threads, mutexes, atomics and futures for concurrent work.",
+    "learningPoints": [
+      "Explain the main idea of C++: Concurrency and why it matters.",
+      "Identify the rule that applies to C++: Concurrency and describe when it is useful.",
+      "Trace the C++: Concurrency example and explain what each important part contributes.",
+      "Build a small C++ example for Concurrency. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C++: Concurrency, then compare the results."
+    ],
+    "syntax": "std::thread t([] { /* work */ });\nt.join();",
+    "examples": [
+      {
+        "title": "Concurrency — practical example",
+        "code": "std::thread t([] { /* work */ });\nt.join();"
+      }
+    ],
+    "tryCode": "std::thread t([] { /* work */ });\nt.join();",
+    "mistakes": [
+      "In the C++: Concurrency example, identify each step before adapting it.",
+      "For C++: Concurrency, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C++: Concurrency, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C++: Concurrency for the problem it addresses, and explain why it fits.",
+      "For C++: Concurrency, verify one typical case and one edge case.",
+      "When a test for C++: Concurrency fails, use the error to guide one focused correction.",
+      "Adapt the C++: Concurrency example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Concurrency in C++?",
+      "options": [
+        "This approach changes styling only; it does not change the program's data or logic.",
+        "Classes encapsulate state and behavior. Constructors and destructors manage object lifetime.",
+        "C++ can use exceptions, error codes, expected-like values and RAII to handle failures.",
+        "C++ provides threads, mutexes, atomics and futures for concurrent work."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Concurrency: C++ provides threads, mutexes, atomics and futures for concurrent work."
+    },
+    "explanation": "<p><strong>What this means:</strong> C++ provides threads, mutexes, atomics and futures for concurrent work.</p><p><strong>How to study it:</strong> In this C++ example, identify the input, the Concurrency rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>std::thread t([] { /* work */ });\nt.join();</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C++ example for Concurrency. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Concurrency example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C++ example for Concurrency. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Concurrency</h3><p><strong>What will you learn?</strong> In this lesson, you will learn c++ provides threads, mutexes, atomics and futures for concurrent work.</p><p><strong>Why is this useful?</strong> This C++ lesson shows how Concurrency applies and what its result means.</p><p><strong>How should you study?</strong> For Concurrency, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C++ example for Concurrency. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "errors",
+    "title": "Error Handling",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "C++ can use exceptions, error codes, expected-like values and RAII to handle failures.",
+    "learningPoints": [
+      "Explain the main idea of C++: Error Handling and why it matters.",
+      "Identify the rule that applies to C++: Error Handling and describe when it is useful.",
+      "Trace the C++: Error Handling example and explain what each important part contributes.",
+      "Build a small C++ example for Error Handling. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C++: Error Handling, then compare the results."
+    ],
+    "syntax": "try { work(); } catch (const std::exception& e) { std::cerr << e.what(); }",
+    "examples": [
+      {
+        "title": "Error Handling — practical example",
+        "code": "try { work(); } catch (const std::exception& e) { std::cerr << e.what(); }"
+      }
+    ],
+    "tryCode": "try { work(); } catch (const std::exception& e) { std::cerr << e.what(); }",
+    "mistakes": [
+      "In the C++: Error Handling example, identify each step before adapting it.",
+      "For C++: Error Handling, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C++: Error Handling, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C++: Error Handling for the problem it addresses, and explain why it fits.",
+      "For C++: Error Handling, verify one typical case and one edge case.",
+      "When a test for C++: Error Handling fails, use the error to guide one focused correction.",
+      "Adapt the C++: Error Handling example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Error Handling in C++?",
+      "options": [
+        "Move semantics transfer resources instead of copying them, improving performance for movable types.",
+        "C++ is a compiled language that combines low-level control with high-level abstractions.",
+        "C++ can use exceptions, error codes, expected-like values and RAII to handle failures.",
+        "C++ provides primitive types, references, pointers, classes and rich standard-library types."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Error Handling: C++ can use exceptions, error codes, expected-like values and RAII to handle failures."
+    },
+    "explanation": "<p><strong>What this means:</strong> C++ can use exceptions, error codes, expected-like values and RAII to handle failures.</p><p><strong>How to study it:</strong> In this C++ example, identify the input, the Error Handling rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>try { work(); } catch (const std::exception&amp; e) { std::cerr &lt;&lt; e.what(); }</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C++ example for Error Handling. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Error Handling example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C++ example for Error Handling. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Error Handling</h3><p><strong>What will you learn?</strong> In this lesson, you will learn c++ can use exceptions, error codes, expected-like values and raii to handle failures.</p><p><strong>Why is this useful?</strong> This C++ lesson shows how Error Handling applies and what its result means.</p><p><strong>How should you study?</strong> For Error Handling, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C++ example for Error Handling. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "modules",
+    "title": "Modern C++ Modules and Build",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Modern C++ projects use CMake or other build systems, dependency management and increasingly modules to reduce header costs.",
+    "learningPoints": [
+      "Explain the main idea of C++: Modern C++ Modules and Build and why it matters.",
+      "Identify the rule that applies to C++: Modern C++ Modules and Build and describe when it is useful.",
+      "Trace the C++: Modern C++ Modules and Build example and explain what each important part contributes.",
+      "Build a small C++ example for Modern C++ Modules and Build. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C++: Modern C++ Modules and Build, then compare the results."
+    ],
+    "syntax": "cmake_minimum_required(VERSION 3.20)\nproject(App LANGUAGES CXX)",
+    "examples": [
+      {
+        "title": "Modern C++ Modules and Build — practical example",
+        "code": "cmake_minimum_required(VERSION 3.20)\nproject(App LANGUAGES CXX)"
+      }
+    ],
+    "tryCode": "cmake_minimum_required(VERSION 3.20)\nproject(App LANGUAGES CXX)",
+    "mistakes": [
+      "In the C++: Modern C++ Modules and Build example, identify each step before adapting it.",
+      "For C++: Modern C++ Modules and Build, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C++: Modern C++ Modules and Build, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C++: Modern C++ Modules and Build for the problem it addresses, and explain why it fits.",
+      "For C++: Modern C++ Modules and Build, verify one typical case and one edge case.",
+      "When a test for C++: Modern C++ Modules and Build fails, use the error to guide one focused correction.",
+      "Adapt the C++: Modern C++ Modules and Build example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Modern C++ Modules and Build in C++?",
+      "options": [
+        "Templates allow generic code to work across types and power much of the STL.",
+        "Modern C++ projects use CMake or other build systems, dependency management and increasingly modules to reduce header costs.",
+        "Classes encapsulate state and behavior. Constructors and destructors manage object lifetime.",
+        "This approach changes styling only; it does not change the program's data or logic."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Modern C++ Modules and Build: Modern C++ projects use CMake or other build systems, dependency management and increasingly modules to reduce header costs."
+    },
+    "explanation": "<p><strong>What this means:</strong> Modern C++ projects use CMake or other build systems, dependency management and increasingly modules to reduce header costs.</p><p><strong>How to study it:</strong> In this C++ example, identify the input, the Modern C++ Modules and Build rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>cmake_minimum_required(VERSION 3.20)\nproject(App LANGUAGES CXX)</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C++ example for Modern C++ Modules and Build. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Modern C++ Modules and Build example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C++ example for Modern C++ Modules and Build. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Modern C++ Modules and Build</h3><p><strong>What will you learn?</strong> In this lesson, you will learn modern c++ projects use cmake or other build systems, dependency management and increasingly modules to reduce header costs.</p><p><strong>Why is this useful?</strong> This C++ lesson shows how Modern C++ Modules and Build applies and what its result means.</p><p><strong>How should you study?</strong> For Modern C++ Modules and Build, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C++ example for Modern C++ Modules and Build. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "testing",
+    "title": "Testing and Debugging",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Unit tests, sanitizers and debuggers catch memory, logic and concurrency problems earlier.",
+    "learningPoints": [
+      "Explain the main idea of C++: Testing and Debugging and why it matters.",
+      "Identify the rule that applies to C++: Testing and Debugging and describe when it is useful.",
+      "Trace the C++: Testing and Debugging example and explain what each important part contributes.",
+      "Build a small C++ example for Testing and Debugging. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C++: Testing and Debugging, then compare the results."
+    ],
+    "syntax": "-fsanitize=address,undefined -fno-omit-frame-pointer",
+    "examples": [
+      {
+        "title": "Testing and Debugging — practical example",
+        "code": "-fsanitize=address,undefined -fno-omit-frame-pointer"
+      }
+    ],
+    "tryCode": "-fsanitize=address,undefined -fno-omit-frame-pointer",
+    "mistakes": [
+      "In the C++: Testing and Debugging example, identify each step before adapting it.",
+      "For C++: Testing and Debugging, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C++: Testing and Debugging, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C++: Testing and Debugging for the problem it addresses, and explain why it fits.",
+      "For C++: Testing and Debugging, verify one typical case and one edge case.",
+      "When a test for C++: Testing and Debugging fails, use the error to guide one focused correction.",
+      "Adapt the C++: Testing and Debugging example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Testing and Debugging in C++?",
+      "options": [
+        "Unit tests, sanitizers and debuggers catch memory, logic and concurrency problems earlier.",
+        "unique_ptr and shared_ptr manage dynamic lifetime automatically. RAII ties resource ownership to object lifetime.",
+        "Functions can be overloaded and can accept references, pointers and default arguments.",
+        "This code does not execute. It only organizes content in the document."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Testing and Debugging: Unit tests, sanitizers and debuggers catch memory, logic and concurrency problems earlier."
+    },
+    "explanation": "<p><strong>What this means:</strong> Unit tests, sanitizers and debuggers catch memory, logic and concurrency problems earlier.</p><p><strong>How to study it:</strong> In this C++ example, identify the input, the Testing and Debugging rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>-fsanitize=address,undefined -fno-omit-frame-pointer</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C++ example for Testing and Debugging. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Testing and Debugging example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C++ example for Testing and Debugging. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Testing and Debugging</h3><p><strong>What will you learn?</strong> In this lesson, you will learn unit tests, sanitizers and debuggers catch memory, logic and concurrency problems earlier.</p><p><strong>Why is this useful?</strong> This C++ lesson shows how Testing and Debugging applies and what its result means.</p><p><strong>How should you study?</strong> For Testing and Debugging, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C++ example for Testing and Debugging. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  }
+]

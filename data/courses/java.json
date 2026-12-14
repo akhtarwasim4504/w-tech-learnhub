@@ -1,0 +1,660 @@
+[
+  {
+    "id": "structure",
+    "title": "Program Structure",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "Java applications are organized around classes and methods. The JVM runs compiled bytecode across platforms.",
+    "learningPoints": [
+      "Explain the main idea of Java: Program Structure and why it matters.",
+      "Identify the rule that applies to Java: Program Structure and describe when it is useful.",
+      "Trace the Java: Program Structure example and explain what each important part contributes.",
+      "Build a small Java example for Program Structure. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Java: Program Structure, then compare the results."
+    ],
+    "syntax": "public class Main {\n  public static void main(String[] args) {\n    System.out.println(\"Hello\");\n  }\n}",
+    "examples": [
+      {
+        "title": "Program Structure — practical example",
+        "code": "public class Main {\n  public static void main(String[] args) {\n    System.out.println(\"Hello\");\n  }\n}"
+      }
+    ],
+    "tryCode": "public class Main {\n  public static void main(String[] args) {\n    System.out.println(\"Hello\");\n  }\n}",
+    "mistakes": [
+      "In the Java: Program Structure example, identify each step before adapting it.",
+      "For Java: Program Structure, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Java: Program Structure, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Java: Program Structure for the problem it addresses, and explain why it fits.",
+      "For Java: Program Structure, verify one typical case and one edge case.",
+      "When a test for Java: Program Structure fails, use the error to guide one focused correction.",
+      "Adapt the Java: Program Structure example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Program Structure in Java?",
+      "options": [
+        "Java applications are organized around classes and methods. The JVM runs compiled bytecode across platforms.",
+        "Java is statically typed. Primitive types store simple values while reference types point to objects.",
+        "for, enhanced for, while and do-while repeat operations.",
+        "Arrays have fixed size; the Collections Framework provides flexible structures such as List, Set and Map."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Program Structure: Java applications are organized around classes and methods. The JVM runs compiled bytecode across platforms."
+    },
+    "explanation": "<p><strong>What this means:</strong> Java applications are organized around classes and methods. The JVM runs compiled bytecode across platforms.</p><p><strong>How to study it:</strong> In this Java example, identify the input, the Program Structure rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>public class Main {\n  public static void main(String[] args) {\n    System.out.println(&quot;Hello&quot;);\n  }\n}</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Java example for Program Structure. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Program Structure example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Java example for Program Structure. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Program Structure</h3><p><strong>What will you learn?</strong> In this lesson, you will learn java applications are organized around classes and methods. the jvm runs compiled bytecode across platforms.</p><p><strong>Why is this useful?</strong> This Java lesson shows how Program Structure applies and what its result means.</p><p><strong>How should you study?</strong> For Program Structure, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Java example for Program Structure. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "types",
+    "title": "Types and Variables",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "Java is statically typed. Primitive types store simple values while reference types point to objects.",
+    "learningPoints": [
+      "Explain the main idea of Java: Types and Variables and why it matters.",
+      "Identify the rule that applies to Java: Types and Variables and describe when it is useful.",
+      "Trace the Java: Types and Variables example and explain what each important part contributes.",
+      "Build a small Java example for Types and Variables. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Java: Types and Variables, then compare the results."
+    ],
+    "syntax": "int age = 20;\ndouble price = 99.5;\nString name = \"Wasim\";",
+    "examples": [
+      {
+        "title": "Types and Variables — practical example",
+        "code": "int age = 20;\ndouble price = 99.5;\nString name = \"Wasim\";"
+      }
+    ],
+    "tryCode": "int age = 20;\ndouble price = 99.5;\nString name = \"Wasim\";",
+    "mistakes": [
+      "In the Java: Types and Variables example, identify each step before adapting it.",
+      "For Java: Types and Variables, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Java: Types and Variables, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Java: Types and Variables for the problem it addresses, and explain why it fits.",
+      "For Java: Types and Variables, verify one typical case and one edge case.",
+      "When a test for Java: Types and Variables fails, use the error to guide one focused correction.",
+      "Adapt the Java: Types and Variables example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Types and Variables in Java?",
+      "options": [
+        "Methods define reusable behavior and can return values or be void. Java supports overloading by parameter list.",
+        "Interfaces define contracts and allow different implementations to be used through a common type.",
+        "Java provides threads, executors, futures and concurrent collections for parallel or asynchronous work.",
+        "Java is statically typed. Primitive types store simple values while reference types point to objects."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Types and Variables: Java is statically typed. Primitive types store simple values while reference types point to objects."
+    },
+    "explanation": "<p><strong>What this means:</strong> Java is statically typed. Primitive types store simple values while reference types point to objects.</p><p><strong>How to study it:</strong> In this Java example, identify the input, the Types and Variables rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>int age = 20;\ndouble price = 99.5;\nString name = &quot;Wasim&quot;;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Java example for Types and Variables. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Types and Variables example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Java example for Types and Variables. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Types and Variables</h3><p><strong>What will you learn?</strong> In this lesson, you will learn java is statically typed. primitive types store simple values while reference types point to objects.</p><p><strong>Why is this useful?</strong> This Java lesson shows how Types and Variables applies and what its result means.</p><p><strong>How should you study?</strong> For Types and Variables, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Java example for Types and Variables. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "conditions",
+    "title": "Conditions and Switch",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "if, else and switch choose between alternatives. Modern switch expressions can return values.",
+    "learningPoints": [
+      "Explain the main idea of Java: Conditions and Switch and why it matters.",
+      "Identify the rule that applies to Java: Conditions and Switch and describe when it is useful.",
+      "Trace the Java: Conditions and Switch example and explain what each important part contributes.",
+      "Build a small Java example for Conditions and Switch. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Java: Conditions and Switch, then compare the results."
+    ],
+    "syntax": "String level = \"advanced\";\nint score = switch(level) {\n  case \"advanced\" -> 3;\n  default -> 1;\n};",
+    "examples": [
+      {
+        "title": "Conditions and Switch — practical example",
+        "code": "String level = \"advanced\";\nint score = switch(level) {\n  case \"advanced\" -> 3;\n  default -> 1;\n};"
+      }
+    ],
+    "tryCode": "String level = \"advanced\";\nint score = switch(level) {\n  case \"advanced\" -> 3;\n  default -> 1;\n};",
+    "mistakes": [
+      "In the Java: Conditions and Switch example, identify each step before adapting it.",
+      "For Java: Conditions and Switch, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Java: Conditions and Switch, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Java: Conditions and Switch for the problem it addresses, and explain why it fits.",
+      "For Java: Conditions and Switch, verify one typical case and one edge case.",
+      "When a test for Java: Conditions and Switch fails, use the error to guide one focused correction.",
+      "Adapt the Java: Conditions and Switch example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Conditions and Switch in Java?",
+      "options": [
+        "Maven or Gradle organize builds and dependencies, while JUnit supports automated tests.",
+        "for, enhanced for, while and do-while repeat operations.",
+        "if, else and switch choose between alternatives. Modern switch expressions can return values.",
+        "Inheritance models an is-a relationship, while composition builds objects from smaller collaborators."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Conditions and Switch: if, else and switch choose between alternatives. Modern switch expressions can return values."
+    },
+    "explanation": "<p><strong>What this means:</strong> if, else and switch choose between alternatives. Modern switch expressions can return values.</p><p><strong>How to study it:</strong> In this Java example, identify the input, the Conditions and Switch rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>String level = &quot;advanced&quot;;\nint score = switch(level) {\n  case &quot;advanced&quot; -&gt; 3;\n  default -&gt; 1;\n};</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Java example for Conditions and Switch. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Conditions and Switch example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Java example for Conditions and Switch. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Conditions and Switch</h3><p><strong>What will you learn?</strong> In this lesson, you will learn if, else and switch choose between alternatives. modern switch expressions can return values.</p><p><strong>Why is this useful?</strong> This Java lesson shows how Conditions and Switch applies and what its result means.</p><p><strong>How should you study?</strong> For Conditions and Switch, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Java example for Conditions and Switch. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "loops",
+    "title": "Loops",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "for, enhanced for, while and do-while repeat operations.",
+    "learningPoints": [
+      "Explain the main idea of Java: Loops and why it matters.",
+      "Identify the rule that applies to Java: Loops and describe when it is useful.",
+      "Trace the Java: Loops example and explain what each important part contributes.",
+      "Build a small Java example for Loops. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Java: Loops, then compare the results."
+    ],
+    "syntax": "for (String skill : skills) {\n  System.out.println(skill);\n}",
+    "examples": [
+      {
+        "title": "Loops — practical example",
+        "code": "for (String skill : skills) {\n  System.out.println(skill);\n}"
+      }
+    ],
+    "tryCode": "for (String skill : skills) {\n  System.out.println(skill);\n}",
+    "mistakes": [
+      "In the Java: Loops example, identify each step before adapting it.",
+      "For Java: Loops, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Java: Loops, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Java: Loops for the problem it addresses, and explain why it fits.",
+      "For Java: Loops, verify one typical case and one edge case.",
+      "When a test for Java: Loops fails, use the error to guide one focused correction.",
+      "Adapt the Java: Loops example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Loops in Java?",
+      "options": [
+        "Java applications are organized around classes and methods. The JVM runs compiled bytecode across platforms.",
+        "for, enhanced for, while and do-while repeat operations.",
+        "Generics provide compile-time type safety for reusable classes and methods.",
+        "Java is statically typed. Primitive types store simple values while reference types point to objects."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Loops: for, enhanced for, while and do-while repeat operations."
+    },
+    "explanation": "<p><strong>What this means:</strong> for, enhanced for, while and do-while repeat operations.</p><p><strong>How to study it:</strong> In this Java example, identify the input, the Loops rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>for (String skill : skills) {\n  System.out.println(skill);\n}</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Java example for Loops. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Loops example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Java example for Loops. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Loops</h3><p><strong>What will you learn?</strong> In this lesson, you will learn for, enhanced for, while and do-while repeat operations.</p><p><strong>Why is this useful?</strong> This Java lesson shows how Loops applies and what its result means.</p><p><strong>How should you study?</strong> For Loops, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Java example for Loops. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "methods",
+    "title": "Methods",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Methods define reusable behavior and can return values or be void. Java supports overloading by parameter list.",
+    "learningPoints": [
+      "Explain the main idea of Java: Methods and why it matters.",
+      "Identify the rule that applies to Java: Methods and describe when it is useful.",
+      "Trace the Java: Methods example and explain what each important part contributes.",
+      "Build a small Java example for Methods. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Java: Methods, then compare the results."
+    ],
+    "syntax": "static int add(int a, int b) {\n  return a + b;\n}",
+    "examples": [
+      {
+        "title": "Methods — practical example",
+        "code": "static int add(int a, int b) {\n  return a + b;\n}"
+      }
+    ],
+    "tryCode": "static int add(int a, int b) {\n  return a + b;\n}",
+    "mistakes": [
+      "In the Java: Methods example, identify each step before adapting it.",
+      "For Java: Methods, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Java: Methods, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Java: Methods for the problem it addresses, and explain why it fits.",
+      "For Java: Methods, verify one typical case and one edge case.",
+      "When a test for Java: Methods fails, use the error to guide one focused correction.",
+      "Adapt the Java: Methods example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Methods in Java?",
+      "options": [
+        "Methods define reusable behavior and can return values or be void. Java supports overloading by parameter list.",
+        "Maven or Gradle organize builds and dependencies, while JUnit supports automated tests.",
+        "Inheritance models an is-a relationship, while composition builds objects from smaller collaborators.",
+        "Java applications are organized around classes and methods. The JVM runs compiled bytecode across platforms."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Methods: Methods define reusable behavior and can return values or be void. Java supports overloading by parameter list."
+    },
+    "explanation": "<p><strong>What this means:</strong> Methods define reusable behavior and can return values or be void. Java supports overloading by parameter list.</p><p><strong>How to study it:</strong> In this Java example, identify the input, the Methods rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>static int add(int a, int b) {\n  return a + b;\n}</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Java example for Methods. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Methods example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Java example for Methods. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Methods</h3><p><strong>What will you learn?</strong> In this lesson, you will learn methods define reusable behavior and can return values or be void. java supports overloading by parameter list.</p><p><strong>Why is this useful?</strong> This Java lesson shows how Methods applies and what its result means.</p><p><strong>How should you study?</strong> For Methods, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Java example for Methods. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "arrays",
+    "title": "Arrays and Collections",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Arrays have fixed size; the Collections Framework provides flexible structures such as List, Set and Map.",
+    "learningPoints": [
+      "Explain the main idea of Java: Arrays and Collections and why it matters.",
+      "Identify the rule that applies to Java: Arrays and Collections and describe when it is useful.",
+      "Trace the Java: Arrays and Collections example and explain what each important part contributes.",
+      "Build a small Java example for Arrays and Collections. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Java: Arrays and Collections, then compare the results."
+    ],
+    "syntax": "List<String> skills = new ArrayList<>();\nskills.add(\"Java\");",
+    "examples": [
+      {
+        "title": "Arrays and Collections — practical example",
+        "code": "List<String> skills = new ArrayList<>();\nskills.add(\"Java\");"
+      }
+    ],
+    "tryCode": "List<String> skills = new ArrayList<>();\nskills.add(\"Java\");",
+    "mistakes": [
+      "In the Java: Arrays and Collections example, identify each step before adapting it.",
+      "For Java: Arrays and Collections, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Java: Arrays and Collections, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Java: Arrays and Collections for the problem it addresses, and explain why it fits.",
+      "For Java: Arrays and Collections, verify one typical case and one edge case.",
+      "When a test for Java: Arrays and Collections fails, use the error to guide one focused correction.",
+      "Adapt the Java: Arrays and Collections example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Arrays and Collections in Java?",
+      "options": [
+        "This code does not execute. It only organizes content in the document.",
+        "Java provides threads, executors, futures and concurrent collections for parallel or asynchronous work.",
+        "Interfaces define contracts and allow different implementations to be used through a common type.",
+        "Arrays have fixed size; the Collections Framework provides flexible structures such as List, Set and Map."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Arrays and Collections: Arrays have fixed size; the Collections Framework provides flexible structures such as List, Set and Map."
+    },
+    "explanation": "<p><strong>What this means:</strong> Arrays have fixed size; the Collections Framework provides flexible structures such as List, Set and Map.</p><p><strong>How to study it:</strong> In this Java example, identify the input, the Arrays and Collections rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>List&lt;String&gt; skills = new ArrayList&lt;&gt;();\nskills.add(&quot;Java&quot;);</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Java example for Arrays and Collections. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Arrays and Collections example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Java example for Arrays and Collections. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Arrays and Collections</h3><p><strong>What will you learn?</strong> In this lesson, you will learn arrays have fixed size; the collections framework provides flexible structures such as list, set and map.</p><p><strong>Why is this useful?</strong> This Java lesson shows how Arrays and Collections applies and what its result means.</p><p><strong>How should you study?</strong> For Arrays and Collections, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Java example for Arrays and Collections. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "oop",
+    "title": "Classes and Objects",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Objects combine state and behavior. Constructors initialize objects and methods expose operations.",
+    "learningPoints": [
+      "Explain the main idea of Java: Classes and Objects and why it matters.",
+      "Identify the rule that applies to Java: Classes and Objects and describe when it is useful.",
+      "Trace the Java: Classes and Objects example and explain what each important part contributes.",
+      "Build a small Java example for Classes and Objects. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Java: Classes and Objects, then compare the results."
+    ],
+    "syntax": "class User {\n  private final String name;\n  User(String name) { this.name = name; }\n  String name() { return name; }\n}",
+    "examples": [
+      {
+        "title": "Classes and Objects — practical example",
+        "code": "class User {\n  private final String name;\n  User(String name) { this.name = name; }\n  String name() { return name; }\n}"
+      }
+    ],
+    "tryCode": "class User {\n  private final String name;\n  User(String name) { this.name = name; }\n  String name() { return name; }\n}",
+    "mistakes": [
+      "In the Java: Classes and Objects example, identify each step before adapting it.",
+      "For Java: Classes and Objects, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Java: Classes and Objects, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Java: Classes and Objects for the problem it addresses, and explain why it fits.",
+      "For Java: Classes and Objects, verify one typical case and one edge case.",
+      "When a test for Java: Classes and Objects fails, use the error to guide one focused correction.",
+      "Adapt the Java: Classes and Objects example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Classes and Objects in Java?",
+      "options": [
+        "Java applications are organized around classes and methods. The JVM runs compiled bytecode across platforms.",
+        "This approach changes styling only; it does not change the program's data or logic.",
+        "Objects combine state and behavior. Constructors initialize objects and methods expose operations.",
+        "if, else and switch choose between alternatives. Modern switch expressions can return values."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Classes and Objects: Objects combine state and behavior. Constructors initialize objects and methods expose operations."
+    },
+    "explanation": "<p><strong>What this means:</strong> Objects combine state and behavior. Constructors initialize objects and methods expose operations.</p><p><strong>How to study it:</strong> In this Java example, identify the input, the Classes and Objects rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>class User {\n  private final String name;\n  User(String name) { this.name = name; }\n  String name() { return name; }\n}</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Java example for Classes and Objects. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Classes and Objects example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Java example for Classes and Objects. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Classes and Objects</h3><p><strong>What will you learn?</strong> In this lesson, you will learn objects combine state and behavior. constructors initialize objects and methods expose operations.</p><p><strong>Why is this useful?</strong> This Java lesson shows how Classes and Objects applies and what its result means.</p><p><strong>How should you study?</strong> For Classes and Objects, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Java example for Classes and Objects. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "inheritance",
+    "title": "Inheritance and Composition",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Inheritance models an is-a relationship, while composition builds objects from smaller collaborators.",
+    "learningPoints": [
+      "Explain the main idea of Java: Inheritance and Composition and why it matters.",
+      "Identify the rule that applies to Java: Inheritance and Composition and describe when it is useful.",
+      "Trace the Java: Inheritance and Composition example and explain what each important part contributes.",
+      "Build a small Java example for Inheritance and Composition. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Java: Inheritance and Composition, then compare the results."
+    ],
+    "syntax": "class Admin {\n  private final User user;\n  Admin(User user) { this.user = user; }\n}",
+    "examples": [
+      {
+        "title": "Inheritance and Composition — practical example",
+        "code": "class Admin {\n  private final User user;\n  Admin(User user) { this.user = user; }\n}"
+      }
+    ],
+    "tryCode": "class Admin {\n  private final User user;\n  Admin(User user) { this.user = user; }\n}",
+    "mistakes": [
+      "In the Java: Inheritance and Composition example, identify each step before adapting it.",
+      "For Java: Inheritance and Composition, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Java: Inheritance and Composition, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Java: Inheritance and Composition for the problem it addresses, and explain why it fits.",
+      "For Java: Inheritance and Composition, verify one typical case and one edge case.",
+      "When a test for Java: Inheritance and Composition fails, use the error to guide one focused correction.",
+      "Adapt the Java: Inheritance and Composition example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Inheritance and Composition in Java?",
+      "options": [
+        "Java is statically typed. Primitive types store simple values while reference types point to objects.",
+        "Inheritance models an is-a relationship, while composition builds objects from smaller collaborators.",
+        "Arrays have fixed size; the Collections Framework provides flexible structures such as List, Set and Map.",
+        "Java applications are organized around classes and methods. The JVM runs compiled bytecode across platforms."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Inheritance and Composition: Inheritance models an is-a relationship, while composition builds objects from smaller collaborators."
+    },
+    "explanation": "<p><strong>What this means:</strong> Inheritance models an is-a relationship, while composition builds objects from smaller collaborators.</p><p><strong>How to study it:</strong> In this Java example, identify the input, the Inheritance and Composition rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>class Admin {\n  private final User user;\n  Admin(User user) { this.user = user; }\n}</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Java example for Inheritance and Composition. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Inheritance and Composition example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Java example for Inheritance and Composition. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Inheritance and Composition</h3><p><strong>What will you learn?</strong> In this lesson, you will learn inheritance models an is-a relationship, while composition builds objects from smaller collaborators.</p><p><strong>Why is this useful?</strong> This Java lesson shows how Inheritance and Composition applies and what its result means.</p><p><strong>How should you study?</strong> For Inheritance and Composition, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Java example for Inheritance and Composition. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "interfaces",
+    "title": "Interfaces and Polymorphism",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Interfaces define contracts and allow different implementations to be used through a common type.",
+    "learningPoints": [
+      "Explain the main idea of Java: Interfaces and Polymorphism and why it matters.",
+      "Identify the rule that applies to Java: Interfaces and Polymorphism and describe when it is useful.",
+      "Trace the Java: Interfaces and Polymorphism example and explain what each important part contributes.",
+      "Build a small Java example for Interfaces and Polymorphism. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Java: Interfaces and Polymorphism, then compare the results."
+    ],
+    "syntax": "interface Payment { void pay(int amount); }\nclass CardPayment implements Payment { public void pay(int amount) {} }",
+    "examples": [
+      {
+        "title": "Interfaces and Polymorphism — practical example",
+        "code": "interface Payment { void pay(int amount); }\nclass CardPayment implements Payment { public void pay(int amount) {} }"
+      }
+    ],
+    "tryCode": "interface Payment { void pay(int amount); }\nclass CardPayment implements Payment { public void pay(int amount) {} }",
+    "mistakes": [
+      "In the Java: Interfaces and Polymorphism example, identify each step before adapting it.",
+      "For Java: Interfaces and Polymorphism, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Java: Interfaces and Polymorphism, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Java: Interfaces and Polymorphism for the problem it addresses, and explain why it fits.",
+      "For Java: Interfaces and Polymorphism, verify one typical case and one edge case.",
+      "When a test for Java: Interfaces and Polymorphism fails, use the error to guide one focused correction.",
+      "Adapt the Java: Interfaces and Polymorphism example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Interfaces and Polymorphism in Java?",
+      "options": [
+        "Interfaces define contracts and allow different implementations to be used through a common type.",
+        "Exceptions communicate failures. Checked and unchecked exceptions have different usage patterns.",
+        "Streams express collection transformations through pipelines such as filter, map and collect.",
+        "Maven or Gradle organize builds and dependencies, while JUnit supports automated tests."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Interfaces and Polymorphism: Interfaces define contracts and allow different implementations to be used through a common type."
+    },
+    "explanation": "<p><strong>What this means:</strong> Interfaces define contracts and allow different implementations to be used through a common type.</p><p><strong>How to study it:</strong> In this Java example, identify the input, the Interfaces and Polymorphism rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>interface Payment { void pay(int amount); }\nclass CardPayment implements Payment { public void pay(int amount) {} }</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Java example for Interfaces and Polymorphism. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Interfaces and Polymorphism example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Java example for Interfaces and Polymorphism. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Interfaces and Polymorphism</h3><p><strong>What will you learn?</strong> In this lesson, you will learn interfaces define contracts and allow different implementations to be used through a common type.</p><p><strong>Why is this useful?</strong> This Java lesson shows how Interfaces and Polymorphism applies and what its result means.</p><p><strong>How should you study?</strong> For Interfaces and Polymorphism, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Java example for Interfaces and Polymorphism. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "exceptions",
+    "title": "Exceptions",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Exceptions communicate failures. Checked and unchecked exceptions have different usage patterns.",
+    "learningPoints": [
+      "Explain the main idea of Java: Exceptions and why it matters.",
+      "Identify the rule that applies to Java: Exceptions and describe when it is useful.",
+      "Trace the Java: Exceptions example and explain what each important part contributes.",
+      "Build a small Java example for Exceptions. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Java: Exceptions, then compare the results."
+    ],
+    "syntax": "try {\n  service.save();\n} catch (IOException ex) {\n  throw new RuntimeException(\"Save failed\", ex);\n}",
+    "examples": [
+      {
+        "title": "Exceptions — practical example",
+        "code": "try {\n  service.save();\n} catch (IOException ex) {\n  throw new RuntimeException(\"Save failed\", ex);\n}"
+      }
+    ],
+    "tryCode": "try {\n  service.save();\n} catch (IOException ex) {\n  throw new RuntimeException(\"Save failed\", ex);\n}",
+    "mistakes": [
+      "In the Java: Exceptions example, identify each step before adapting it.",
+      "For Java: Exceptions, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Java: Exceptions, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Java: Exceptions for the problem it addresses, and explain why it fits.",
+      "For Java: Exceptions, verify one typical case and one edge case.",
+      "When a test for Java: Exceptions fails, use the error to guide one focused correction.",
+      "Adapt the Java: Exceptions example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Exceptions in Java?",
+      "options": [
+        "Java provides threads, executors, futures and concurrent collections for parallel or asynchronous work.",
+        "This code does not execute. It only organizes content in the document.",
+        "for, enhanced for, while and do-while repeat operations.",
+        "Exceptions communicate failures. Checked and unchecked exceptions have different usage patterns."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Exceptions: Exceptions communicate failures. Checked and unchecked exceptions have different usage patterns."
+    },
+    "explanation": "<p><strong>What this means:</strong> Exceptions communicate failures. Checked and unchecked exceptions have different usage patterns.</p><p><strong>How to study it:</strong> In this Java example, identify the input, the Exceptions rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>try {\n  service.save();\n} catch (IOException ex) {\n  throw new RuntimeException(&quot;Save failed&quot;, ex);\n}</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Java example for Exceptions. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Exceptions example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Java example for Exceptions. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Exceptions</h3><p><strong>What will you learn?</strong> In this lesson, you will learn exceptions communicate failures. checked and unchecked exceptions have different usage patterns.</p><p><strong>Why is this useful?</strong> This Java lesson shows how Exceptions applies and what its result means.</p><p><strong>How should you study?</strong> For Exceptions, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Java example for Exceptions. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "generics",
+    "title": "Generics and Collections",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Generics provide compile-time type safety for reusable classes and methods.",
+    "learningPoints": [
+      "Explain the main idea of Java: Generics and Collections and why it matters.",
+      "Identify the rule that applies to Java: Generics and Collections and describe when it is useful.",
+      "Trace the Java: Generics and Collections example and explain what each important part contributes.",
+      "Build a small Java example for Generics and Collections. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Java: Generics and Collections, then compare the results."
+    ],
+    "syntax": "static <T> T first(List<T> values) {\n  return values.get(0);\n}",
+    "examples": [
+      {
+        "title": "Generics and Collections — practical example",
+        "code": "static <T> T first(List<T> values) {\n  return values.get(0);\n}"
+      }
+    ],
+    "tryCode": "static <T> T first(List<T> values) {\n  return values.get(0);\n}",
+    "mistakes": [
+      "In the Java: Generics and Collections example, identify each step before adapting it.",
+      "For Java: Generics and Collections, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Java: Generics and Collections, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Java: Generics and Collections for the problem it addresses, and explain why it fits.",
+      "For Java: Generics and Collections, verify one typical case and one edge case.",
+      "When a test for Java: Generics and Collections fails, use the error to guide one focused correction.",
+      "Adapt the Java: Generics and Collections example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Generics and Collections in Java?",
+      "options": [
+        "Methods define reusable behavior and can return values or be void. Java supports overloading by parameter list.",
+        "Streams express collection transformations through pipelines such as filter, map and collect.",
+        "Generics provide compile-time type safety for reusable classes and methods.",
+        "This approach changes styling only; it does not change the program's data or logic."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Generics and Collections: Generics provide compile-time type safety for reusable classes and methods."
+    },
+    "explanation": "<p><strong>What this means:</strong> Generics provide compile-time type safety for reusable classes and methods.</p><p><strong>How to study it:</strong> In this Java example, identify the input, the Generics and Collections rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>static &lt;T&gt; T first(List&lt;T&gt; values) {\n  return values.get(0);\n}</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Java example for Generics and Collections. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Generics and Collections example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Java example for Generics and Collections. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Generics and Collections</h3><p><strong>What will you learn?</strong> In this lesson, you will learn generics provide compile-time type safety for reusable classes and methods.</p><p><strong>Why is this useful?</strong> This Java lesson shows how Generics and Collections applies and what its result means.</p><p><strong>How should you study?</strong> For Generics and Collections, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Java example for Generics and Collections. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "streams",
+    "title": "Streams and Lambdas",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Streams express collection transformations through pipelines such as filter, map and collect.",
+    "learningPoints": [
+      "Explain the main idea of Java: Streams and Lambdas and why it matters.",
+      "Identify the rule that applies to Java: Streams and Lambdas and describe when it is useful.",
+      "Trace the Java: Streams and Lambdas example and explain what each important part contributes.",
+      "Build a small Java example for Streams and Lambdas. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Java: Streams and Lambdas, then compare the results."
+    ],
+    "syntax": "List<String> names = users.stream()\n  .map(User::name)\n  .filter(n -> !n.isBlank())\n  .toList();",
+    "examples": [
+      {
+        "title": "Streams and Lambdas — practical example",
+        "code": "List<String> names = users.stream()\n  .map(User::name)\n  .filter(n -> !n.isBlank())\n  .toList();"
+      }
+    ],
+    "tryCode": "List<String> names = users.stream()\n  .map(User::name)\n  .filter(n -> !n.isBlank())\n  .toList();",
+    "mistakes": [
+      "In the Java: Streams and Lambdas example, identify each step before adapting it.",
+      "For Java: Streams and Lambdas, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Java: Streams and Lambdas, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Java: Streams and Lambdas for the problem it addresses, and explain why it fits.",
+      "For Java: Streams and Lambdas, verify one typical case and one edge case.",
+      "When a test for Java: Streams and Lambdas fails, use the error to guide one focused correction.",
+      "Adapt the Java: Streams and Lambdas example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Streams and Lambdas in Java?",
+      "options": [
+        "Java applications are organized around classes and methods. The JVM runs compiled bytecode across platforms.",
+        "Streams express collection transformations through pipelines such as filter, map and collect.",
+        "Java is statically typed. Primitive types store simple values while reference types point to objects.",
+        "Exceptions communicate failures. Checked and unchecked exceptions have different usage patterns."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Streams and Lambdas: Streams express collection transformations through pipelines such as filter, map and collect."
+    },
+    "explanation": "<p><strong>What this means:</strong> Streams express collection transformations through pipelines such as filter, map and collect.</p><p><strong>How to study it:</strong> In this Java example, identify the input, the Streams and Lambdas rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>List&lt;String&gt; names = users.stream()\n  .map(User::name)\n  .filter(n -&gt; !n.isBlank())\n  .toList();</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Java example for Streams and Lambdas. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Streams and Lambdas example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Java example for Streams and Lambdas. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Streams and Lambdas</h3><p><strong>What will you learn?</strong> In this lesson, you will learn streams express collection transformations through pipelines such as filter, map and collect.</p><p><strong>Why is this useful?</strong> This Java lesson shows how Streams and Lambdas applies and what its result means.</p><p><strong>How should you study?</strong> For Streams and Lambdas, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Java example for Streams and Lambdas. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "concurrency",
+    "title": "Concurrency",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Java provides threads, executors, futures and concurrent collections for parallel or asynchronous work.",
+    "learningPoints": [
+      "Explain the main idea of Java: Concurrency and why it matters.",
+      "Identify the rule that applies to Java: Concurrency and describe when it is useful.",
+      "Trace the Java: Concurrency example and explain what each important part contributes.",
+      "Build a small Java example for Concurrency. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Java: Concurrency, then compare the results."
+    ],
+    "syntax": "ExecutorService pool = Executors.newFixedThreadPool(4);\nFuture<Integer> f = pool.submit(() -> 42);",
+    "examples": [
+      {
+        "title": "Concurrency — practical example",
+        "code": "ExecutorService pool = Executors.newFixedThreadPool(4);\nFuture<Integer> f = pool.submit(() -> 42);"
+      }
+    ],
+    "tryCode": "ExecutorService pool = Executors.newFixedThreadPool(4);\nFuture<Integer> f = pool.submit(() -> 42);",
+    "mistakes": [
+      "In the Java: Concurrency example, identify each step before adapting it.",
+      "For Java: Concurrency, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Java: Concurrency, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Java: Concurrency for the problem it addresses, and explain why it fits.",
+      "For Java: Concurrency, verify one typical case and one edge case.",
+      "When a test for Java: Concurrency fails, use the error to guide one focused correction.",
+      "Adapt the Java: Concurrency example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Concurrency in Java?",
+      "options": [
+        "Java provides threads, executors, futures and concurrent collections for parallel or asynchronous work.",
+        "Methods define reusable behavior and can return values or be void. Java supports overloading by parameter list.",
+        "This approach changes styling only; it does not change the program's data or logic.",
+        "Interfaces define contracts and allow different implementations to be used through a common type."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Concurrency: Java provides threads, executors, futures and concurrent collections for parallel or asynchronous work."
+    },
+    "explanation": "<p><strong>What this means:</strong> Java provides threads, executors, futures and concurrent collections for parallel or asynchronous work.</p><p><strong>How to study it:</strong> In this Java example, identify the input, the Concurrency rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>ExecutorService pool = Executors.newFixedThreadPool(4);\nFuture&lt;Integer&gt; f = pool.submit(() -&gt; 42);</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Java example for Concurrency. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Concurrency example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Java example for Concurrency. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Concurrency</h3><p><strong>What will you learn?</strong> In this lesson, you will learn java provides threads, executors, futures and concurrent collections for parallel or asynchronous work.</p><p><strong>Why is this useful?</strong> This Java lesson shows how Concurrency applies and what its result means.</p><p><strong>How should you study?</strong> For Concurrency, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Java example for Concurrency. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "testing",
+    "title": "Testing and Project Structure",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Maven or Gradle organize builds and dependencies, while JUnit supports automated tests.",
+    "learningPoints": [
+      "Explain the main idea of Java: Testing and Project Structure and why it matters.",
+      "Identify the rule that applies to Java: Testing and Project Structure and describe when it is useful.",
+      "Trace the Java: Testing and Project Structure example and explain what each important part contributes.",
+      "Build a small Java example for Testing and Project Structure. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Java: Testing and Project Structure, then compare the results."
+    ],
+    "syntax": "@Test\nvoid addWorks() {\n  assertEquals(5, Calculator.add(2,3));\n}",
+    "examples": [
+      {
+        "title": "Testing and Project Structure — practical example",
+        "code": "@Test\nvoid addWorks() {\n  assertEquals(5, Calculator.add(2,3));\n}"
+      }
+    ],
+    "tryCode": "@Test\nvoid addWorks() {\n  assertEquals(5, Calculator.add(2,3));\n}",
+    "mistakes": [
+      "In the Java: Testing and Project Structure example, identify each step before adapting it.",
+      "For Java: Testing and Project Structure, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Java: Testing and Project Structure, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Java: Testing and Project Structure for the problem it addresses, and explain why it fits.",
+      "For Java: Testing and Project Structure, verify one typical case and one edge case.",
+      "When a test for Java: Testing and Project Structure fails, use the error to guide one focused correction.",
+      "Adapt the Java: Testing and Project Structure example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Testing and Project Structure in Java?",
+      "options": [
+        "Inheritance models an is-a relationship, while composition builds objects from smaller collaborators.",
+        "for, enhanced for, while and do-while repeat operations.",
+        "This code does not execute. It only organizes content in the document.",
+        "Maven or Gradle organize builds and dependencies, while JUnit supports automated tests."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Testing and Project Structure: Maven or Gradle organize builds and dependencies, while JUnit supports automated tests."
+    },
+    "explanation": "<p><strong>What this means:</strong> Maven or Gradle organize builds and dependencies, while JUnit supports automated tests.</p><p><strong>How to study it:</strong> In this Java example, identify the input, the Testing and Project Structure rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>@Test\nvoid addWorks() {\n  assertEquals(5, Calculator.add(2,3));\n}</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Java example for Testing and Project Structure. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Testing and Project Structure example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Java example for Testing and Project Structure. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Testing and Project Structure</h3><p><strong>What will you learn?</strong> In this lesson, you will learn maven or gradle organize builds and dependencies, while junit supports automated tests.</p><p><strong>Why is this useful?</strong> This Java lesson shows how Testing and Project Structure applies and what its result means.</p><p><strong>How should you study?</strong> For Testing and Project Structure, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Java example for Testing and Project Structure. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  }
+]

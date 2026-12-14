@@ -1,0 +1,660 @@
+[
+  {
+    "id": "setup",
+    "title": "Project Setup",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "Django is a batteries-included Python web framework built around reusable apps, URL routing, templates and an ORM.",
+    "learningPoints": [
+      "Explain the main idea of Django: Project Setup and why it matters.",
+      "Identify the rule that applies to Django: Project Setup and describe when it is useful.",
+      "Trace the Django: Project Setup example and explain what each important part contributes.",
+      "Build a small Django example for Project Setup. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Django: Project Setup, then compare the results."
+    ],
+    "syntax": "# Django project commands run in a terminal.\nprint(\"Django Python practice is ready\")",
+    "examples": [
+      {
+        "title": "Project Setup — practical example",
+        "code": "# Django project commands run in a terminal.\nprint(\"Django Python practice is ready\")"
+      }
+    ],
+    "tryCode": "# Django project commands run in a terminal.\nprint(\"Django Python practice is ready\")",
+    "mistakes": [
+      "In the Django: Project Setup example, identify each step before adapting it.",
+      "For Django: Project Setup, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Django: Project Setup, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Django: Project Setup for the problem it addresses, and explain why it fits.",
+      "For Django: Project Setup, verify one typical case and one edge case.",
+      "When a test for Django: Project Setup fails, use the error to guide one focused correction.",
+      "Adapt the Django: Project Setup example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Project Setup in Django?",
+      "options": [
+        "Django templates render server-side HTML with variables, filters, tags and inheritance.",
+        "The ORM builds database queries through Python expressions and handles relationships between models.",
+        "Django is a batteries-included Python web framework built around reusable apps, URL routing, templates and an ORM.",
+        "URL patterns map browser requests to views, which return HTML, redirects or JSON responses."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Project Setup: Django is a batteries-included Python web framework built around reusable apps, URL routing, templates and an ORM."
+    },
+    "explanation": "<p><strong>What this means:</strong> Django is a batteries-included Python web framework built around reusable apps, URL routing, templates and an ORM.</p><p><strong>How to study it:</strong> In this Django example, identify the input, the Project Setup rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code># Django project commands run in a terminal.\nprint(&quot;Django Python practice is ready&quot;)</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Django example for Project Setup. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Project Setup example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Django example for Project Setup. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Project Setup</h3><p><strong>What will you learn?</strong> In this lesson, you will learn django is a batteries-included python web framework built around reusable apps, url routing, templates and an orm.</p><p><strong>Why is this useful?</strong> This Django lesson shows how Project Setup applies and what its result means.</p><p><strong>How should you study?</strong> For Project Setup, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Django example for Project Setup. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "urls",
+    "title": "Views and URLs",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "URL patterns map browser requests to views, which return HTML, redirects or JSON responses.",
+    "learningPoints": [
+      "Explain the main idea of Django: Views and URLs and why it matters.",
+      "Identify the rule that applies to Django: Views and URLs and describe when it is useful.",
+      "Trace the Django: Views and URLs example and explain what each important part contributes.",
+      "Build a small Django example for Views and URLs. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Django: Views and URLs, then compare the results."
+    ],
+    "syntax": "path(\"users/<int:id>/\", views.user_detail, name=\"user-detail\")",
+    "examples": [
+      {
+        "title": "Views and URLs — practical example",
+        "code": "path(\"users/<int:id>/\", views.user_detail, name=\"user-detail\")"
+      }
+    ],
+    "tryCode": "path(\"users/<int:id>/\", views.user_detail, name=\"user-detail\")",
+    "mistakes": [
+      "In the Django: Views and URLs example, identify each step before adapting it.",
+      "For Django: Views and URLs, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Django: Views and URLs, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Django: Views and URLs for the problem it addresses, and explain why it fits.",
+      "For Django: Views and URLs, verify one typical case and one edge case.",
+      "When a test for Django: Views and URLs fails, use the error to guide one focused correction.",
+      "Adapt the Django: Views and URLs example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Views and URLs in Django?",
+      "options": [
+        "Modern Django supports asynchronous views and parts of the request stack, useful for I/O-heavy workloads.",
+        "URL patterns map browser requests to views, which return HTML, redirects or JSON responses.",
+        "Django Forms validate input and can render fields, errors and widgets.",
+        "Django can serve JSON endpoints directly or through Django REST Framework for richer API features."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Views and URLs: URL patterns map browser requests to views, which return HTML, redirects or JSON responses."
+    },
+    "explanation": "<p><strong>What this means:</strong> URL patterns map browser requests to views, which return HTML, redirects or JSON responses.</p><p><strong>How to study it:</strong> In this Django example, identify the input, the Views and URLs rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>path(&quot;users/&lt;int:id&gt;/&quot;, views.user_detail, name=&quot;user-detail&quot;)</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Django example for Views and URLs. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Views and URLs example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Django example for Views and URLs. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Views and URLs</h3><p><strong>What will you learn?</strong> In this lesson, you will learn url patterns map browser requests to views, which return html, redirects or json responses.</p><p><strong>Why is this useful?</strong> This Django lesson shows how Views and URLs applies and what its result means.</p><p><strong>How should you study?</strong> For Views and URLs, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Django example for Views and URLs. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "models",
+    "title": "Models and Migrations",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "Models describe database data as Python classes and migrations track schema changes.",
+    "learningPoints": [
+      "Explain the main idea of Django: Models and Migrations and why it matters.",
+      "Identify the rule that applies to Django: Models and Migrations and describe when it is useful.",
+      "Trace the Django: Models and Migrations example and explain what each important part contributes.",
+      "Build a small Django example for Models and Migrations. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Django: Models and Migrations, then compare the results."
+    ],
+    "syntax": "class User(models.Model):\n    name = models.CharField(max_length=100)",
+    "examples": [
+      {
+        "title": "Models and Migrations — practical example",
+        "code": "class User(models.Model):\n    name = models.CharField(max_length=100)"
+      }
+    ],
+    "tryCode": "class User(models.Model):\n    name = models.CharField(max_length=100)",
+    "mistakes": [
+      "In the Django: Models and Migrations example, identify each step before adapting it.",
+      "For Django: Models and Migrations, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Django: Models and Migrations, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Django: Models and Migrations for the problem it addresses, and explain why it fits.",
+      "For Django: Models and Migrations, verify one typical case and one edge case.",
+      "When a test for Django: Models and Migrations fails, use the error to guide one focused correction.",
+      "Adapt the Django: Models and Migrations example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Models and Migrations in Django?",
+      "options": [
+        "Models describe database data as Python classes and migrations track schema changes.",
+        "The admin site provides internal CRUD tools, while management commands automate operational tasks.",
+        "Production Django needs a WSGI/ASGI server, static file strategy, database migrations, logging and secure environment settings.",
+        "Django templates render server-side HTML with variables, filters, tags and inheritance."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Models and Migrations: Models describe database data as Python classes and migrations track schema changes."
+    },
+    "explanation": "<p><strong>What this means:</strong> Models describe database data as Python classes and migrations track schema changes.</p><p><strong>How to study it:</strong> In this Django example, identify the input, the Models and Migrations rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>class User(models.Model):\n    name = models.CharField(max_length=100)</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Django example for Models and Migrations. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Models and Migrations example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Django example for Models and Migrations. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Models and Migrations</h3><p><strong>What will you learn?</strong> In this lesson, you will learn models describe database data as python classes and migrations track schema changes.</p><p><strong>Why is this useful?</strong> This Django lesson shows how Models and Migrations applies and what its result means.</p><p><strong>How should you study?</strong> For Models and Migrations, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Django example for Models and Migrations. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "templates",
+    "title": "Templates",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Django templates render server-side HTML with variables, filters, tags and inheritance.",
+    "learningPoints": [
+      "Explain the main idea of Django: Templates and why it matters.",
+      "Identify the rule that applies to Django: Templates and describe when it is useful.",
+      "Trace the Django: Templates example and explain what each important part contributes.",
+      "Build a small Django example for Templates. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Django: Templates, then compare the results."
+    ],
+    "syntax": "{% extends \"base.html\" %}\n{% block content %}\n<h1>{{ user.name }}</h1>\n{% endblock %}",
+    "examples": [
+      {
+        "title": "Templates — practical example",
+        "code": "{% extends \"base.html\" %}\n{% block content %}\n<h1>{{ user.name }}</h1>\n{% endblock %}"
+      }
+    ],
+    "tryCode": "{% extends \"base.html\" %}\n{% block content %}\n<h1>{{ user.name }}</h1>\n{% endblock %}",
+    "mistakes": [
+      "In the Django: Templates example, identify each step before adapting it.",
+      "For Django: Templates, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Django: Templates, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Django: Templates for the problem it addresses, and explain why it fits.",
+      "For Django: Templates, verify one typical case and one edge case.",
+      "When a test for Django: Templates fails, use the error to guide one focused correction.",
+      "Adapt the Django: Templates example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Templates in Django?",
+      "options": [
+        "Django provides a test client and database-aware test tools for views, models and forms.",
+        "URL patterns map browser requests to views, which return HTML, redirects or JSON responses.",
+        "Django is a batteries-included Python web framework built around reusable apps, URL routing, templates and an ORM.",
+        "Django templates render server-side HTML with variables, filters, tags and inheritance."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Templates: Django templates render server-side HTML with variables, filters, tags and inheritance."
+    },
+    "explanation": "<p><strong>What this means:</strong> Django templates render server-side HTML with variables, filters, tags and inheritance.</p><p><strong>How to study it:</strong> In this Django example, identify the input, the Templates rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>{% extends &quot;base.html&quot; %}\n{% block content %}\n&lt;h1&gt;{{ user.name }}&lt;/h1&gt;\n{% endblock %}</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Django example for Templates. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Templates example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Django example for Templates. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Templates</h3><p><strong>What will you learn?</strong> In this lesson, you will learn django templates render server-side html with variables, filters, tags and inheritance.</p><p><strong>Why is this useful?</strong> This Django lesson shows how Templates applies and what its result means.</p><p><strong>How should you study?</strong> For Templates, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Django example for Templates. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "forms",
+    "title": "Forms and Validation",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Django Forms validate input and can render fields, errors and widgets.",
+    "learningPoints": [
+      "Explain the main idea of Django: Forms and Validation and why it matters.",
+      "Identify the rule that applies to Django: Forms and Validation and describe when it is useful.",
+      "Trace the Django: Forms and Validation example and explain what each important part contributes.",
+      "Build a small Django example for Forms and Validation. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Django: Forms and Validation, then compare the results."
+    ],
+    "syntax": "class UserForm(forms.ModelForm):\n    class Meta:\n        model = User\n        fields = [\"name\"]",
+    "examples": [
+      {
+        "title": "Forms and Validation — practical example",
+        "code": "class UserForm(forms.ModelForm):\n    class Meta:\n        model = User\n        fields = [\"name\"]"
+      }
+    ],
+    "tryCode": "class UserForm(forms.ModelForm):\n    class Meta:\n        model = User\n        fields = [\"name\"]",
+    "mistakes": [
+      "In the Django: Forms and Validation example, identify each step before adapting it.",
+      "For Django: Forms and Validation, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Django: Forms and Validation, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Django: Forms and Validation for the problem it addresses, and explain why it fits.",
+      "For Django: Forms and Validation, verify one typical case and one edge case.",
+      "When a test for Django: Forms and Validation fails, use the error to guide one focused correction.",
+      "Adapt the Django: Forms and Validation example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Forms and Validation in Django?",
+      "options": [
+        "The admin site provides internal CRUD tools, while management commands automate operational tasks.",
+        "Django is a batteries-included Python web framework built around reusable apps, URL routing, templates and an ORM.",
+        "Django Forms validate input and can render fields, errors and widgets.",
+        "Production Django needs a WSGI/ASGI server, static file strategy, database migrations, logging and secure environment settings."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Forms and Validation: Django Forms validate input and can render fields, errors and widgets."
+    },
+    "explanation": "<p><strong>What this means:</strong> Django Forms validate input and can render fields, errors and widgets.</p><p><strong>How to study it:</strong> In this Django example, identify the input, the Forms and Validation rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>class UserForm(forms.ModelForm):\n    class Meta:\n        model = User\n        fields = [&quot;name&quot;]</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Django example for Forms and Validation. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Forms and Validation example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Django example for Forms and Validation. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Forms and Validation</h3><p><strong>What will you learn?</strong> In this lesson, you will learn django forms validate input and can render fields, errors and widgets.</p><p><strong>Why is this useful?</strong> This Django lesson shows how Forms and Validation applies and what its result means.</p><p><strong>How should you study?</strong> For Forms and Validation, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Django example for Forms and Validation. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "orm",
+    "title": "Django ORM",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "The ORM builds database queries through Python expressions and handles relationships between models.",
+    "learningPoints": [
+      "Explain the main idea of Django: Django ORM and why it matters.",
+      "Identify the rule that applies to Django: Django ORM and describe when it is useful.",
+      "Trace the Django: Django ORM example and explain what each important part contributes.",
+      "Build a small Django example for Django ORM. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Django: Django ORM, then compare the results."
+    ],
+    "syntax": "users = User.objects.filter(active=True).order_by(\"name\")",
+    "examples": [
+      {
+        "title": "Django ORM — practical example",
+        "code": "users = User.objects.filter(active=True).order_by(\"name\")"
+      }
+    ],
+    "tryCode": "users = User.objects.filter(active=True).order_by(\"name\")",
+    "mistakes": [
+      "In the Django: Django ORM example, identify each step before adapting it.",
+      "For Django: Django ORM, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Django: Django ORM, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Django: Django ORM for the problem it addresses, and explain why it fits.",
+      "For Django: Django ORM, verify one typical case and one edge case.",
+      "When a test for Django: Django ORM fails, use the error to guide one focused correction.",
+      "Adapt the Django: Django ORM example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Django ORM in Django?",
+      "options": [
+        "Django can serve JSON endpoints directly or through Django REST Framework for richer API features.",
+        "The ORM builds database queries through Python expressions and handles relationships between models.",
+        "This code does not execute. It only organizes content in the document.",
+        "Modern Django supports asynchronous views and parts of the request stack, useful for I/O-heavy workloads."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Django ORM: The ORM builds database queries through Python expressions and handles relationships between models."
+    },
+    "explanation": "<p><strong>What this means:</strong> The ORM builds database queries through Python expressions and handles relationships between models.</p><p><strong>How to study it:</strong> In this Django example, identify the input, the Django ORM rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>users = User.objects.filter(active=True).order_by(&quot;name&quot;)</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Django example for Django ORM. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Django ORM example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Django example for Django ORM. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Django ORM</h3><p><strong>What will you learn?</strong> In this lesson, you will learn the orm builds database queries through python expressions and handles relationships between models.</p><p><strong>Why is this useful?</strong> This Django lesson shows how Django ORM applies and what its result means.</p><p><strong>How should you study?</strong> For Django ORM, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Django example for Django ORM. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "auth",
+    "title": "Authentication and Permissions",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Django includes users, sessions, password hashing, groups and permission checks.",
+    "learningPoints": [
+      "Explain the main idea of Django: Authentication and Permissions and why it matters.",
+      "Identify the rule that applies to Django: Authentication and Permissions and describe when it is useful.",
+      "Trace the Django: Authentication and Permissions example and explain what each important part contributes.",
+      "Build a small Django example for Authentication and Permissions. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Django: Authentication and Permissions, then compare the results."
+    ],
+    "syntax": "@login_required\ndef dashboard(request):\n    return render(request, \"dashboard.html\")",
+    "examples": [
+      {
+        "title": "Authentication and Permissions — practical example",
+        "code": "@login_required\ndef dashboard(request):\n    return render(request, \"dashboard.html\")"
+      }
+    ],
+    "tryCode": "@login_required\ndef dashboard(request):\n    return render(request, \"dashboard.html\")",
+    "mistakes": [
+      "In the Django: Authentication and Permissions example, identify each step before adapting it.",
+      "For Django: Authentication and Permissions, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Django: Authentication and Permissions, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Django: Authentication and Permissions for the problem it addresses, and explain why it fits.",
+      "For Django: Authentication and Permissions, verify one typical case and one edge case.",
+      "When a test for Django: Authentication and Permissions fails, use the error to guide one focused correction.",
+      "Adapt the Django: Authentication and Permissions example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Authentication and Permissions in Django?",
+      "options": [
+        "Django includes users, sessions, password hashing, groups and permission checks.",
+        "Models describe database data as Python classes and migrations track schema changes.",
+        "Django is a batteries-included Python web framework built around reusable apps, URL routing, templates and an ORM.",
+        "This approach changes styling only; it does not change the program's data or logic."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Authentication and Permissions: Django includes users, sessions, password hashing, groups and permission checks."
+    },
+    "explanation": "<p><strong>What this means:</strong> Django includes users, sessions, password hashing, groups and permission checks.</p><p><strong>How to study it:</strong> In this Django example, identify the input, the Authentication and Permissions rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>@login_required\ndef dashboard(request):\n    return render(request, &quot;dashboard.html&quot;)</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Django example for Authentication and Permissions. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Authentication and Permissions example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Django example for Authentication and Permissions. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Authentication and Permissions</h3><p><strong>What will you learn?</strong> In this lesson, you will learn django includes users, sessions, password hashing, groups and permission checks.</p><p><strong>Why is this useful?</strong> This Django lesson shows how Authentication and Permissions applies and what its result means.</p><p><strong>How should you study?</strong> For Authentication and Permissions, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Django example for Authentication and Permissions. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "admin",
+    "title": "Admin and Management Commands",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "The admin site provides internal CRUD tools, while management commands automate operational tasks.",
+    "learningPoints": [
+      "Explain the main idea of Django: Admin and Management Commands and why it matters.",
+      "Identify the rule that applies to Django: Admin and Management Commands and describe when it is useful.",
+      "Trace the Django: Admin and Management Commands example and explain what each important part contributes.",
+      "Build a small Django example for Admin and Management Commands. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Django: Admin and Management Commands, then compare the results."
+    ],
+    "syntax": "@admin.register(User)\nclass UserAdmin(admin.ModelAdmin):\n    list_display = (\"name\", \"email\")",
+    "examples": [
+      {
+        "title": "Admin and Management Commands — practical example",
+        "code": "@admin.register(User)\nclass UserAdmin(admin.ModelAdmin):\n    list_display = (\"name\", \"email\")"
+      }
+    ],
+    "tryCode": "@admin.register(User)\nclass UserAdmin(admin.ModelAdmin):\n    list_display = (\"name\", \"email\")",
+    "mistakes": [
+      "In the Django: Admin and Management Commands example, identify each step before adapting it.",
+      "For Django: Admin and Management Commands, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Django: Admin and Management Commands, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Django: Admin and Management Commands for the problem it addresses, and explain why it fits.",
+      "For Django: Admin and Management Commands, verify one typical case and one edge case.",
+      "When a test for Django: Admin and Management Commands fails, use the error to guide one focused correction.",
+      "Adapt the Django: Admin and Management Commands example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Admin and Management Commands in Django?",
+      "options": [
+        "The ORM builds database queries through Python expressions and handles relationships between models.",
+        "Django is a batteries-included Python web framework built around reusable apps, URL routing, templates and an ORM.",
+        "URL patterns map browser requests to views, which return HTML, redirects or JSON responses.",
+        "The admin site provides internal CRUD tools, while management commands automate operational tasks."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Admin and Management Commands: The admin site provides internal CRUD tools, while management commands automate operational tasks."
+    },
+    "explanation": "<p><strong>What this means:</strong> The admin site provides internal CRUD tools, while management commands automate operational tasks.</p><p><strong>How to study it:</strong> In this Django example, identify the input, the Admin and Management Commands rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>@admin.register(User)\nclass UserAdmin(admin.ModelAdmin):\n    list_display = (&quot;name&quot;, &quot;email&quot;)</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Django example for Admin and Management Commands. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Admin and Management Commands example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Django example for Admin and Management Commands. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Admin and Management Commands</h3><p><strong>What will you learn?</strong> In this lesson, you will learn the admin site provides internal crud tools, while management commands automate operational tasks.</p><p><strong>Why is this useful?</strong> This Django lesson shows how Admin and Management Commands applies and what its result means.</p><p><strong>How should you study?</strong> For Admin and Management Commands, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Django example for Admin and Management Commands. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "api",
+    "title": "Django APIs",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Django can serve JSON endpoints directly or through Django REST Framework for richer API features.",
+    "learningPoints": [
+      "Explain the main idea of Django: Django APIs and why it matters.",
+      "Identify the rule that applies to Django: Django APIs and describe when it is useful.",
+      "Trace the Django: Django APIs example and explain what each important part contributes.",
+      "Build a small Django example for Django APIs. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Django: Django APIs, then compare the results."
+    ],
+    "syntax": "return JsonResponse({\"id\": user.id, \"name\": user.name})",
+    "examples": [
+      {
+        "title": "Django APIs — practical example",
+        "code": "return JsonResponse({\"id\": user.id, \"name\": user.name})"
+      }
+    ],
+    "tryCode": "return JsonResponse({\"id\": user.id, \"name\": user.name})",
+    "mistakes": [
+      "In the Django: Django APIs example, identify each step before adapting it.",
+      "For Django: Django APIs, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Django: Django APIs, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Django: Django APIs for the problem it addresses, and explain why it fits.",
+      "For Django: Django APIs, verify one typical case and one edge case.",
+      "When a test for Django: Django APIs fails, use the error to guide one focused correction.",
+      "Adapt the Django: Django APIs example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Django APIs in Django?",
+      "options": [
+        "Django supports per-view, template-fragment and low-level caching to reduce repeated work.",
+        "Production Django needs a WSGI/ASGI server, static file strategy, database migrations, logging and secure environment settings.",
+        "Django can serve JSON endpoints directly or through Django REST Framework for richer API features.",
+        "Django includes protections for CSRF, clickjacking, password handling and common web risks, but deployment still needs secure configuration."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Django APIs: Django can serve JSON endpoints directly or through Django REST Framework for richer API features."
+    },
+    "explanation": "<p><strong>What this means:</strong> Django can serve JSON endpoints directly or through Django REST Framework for richer API features.</p><p><strong>How to study it:</strong> In this Django example, identify the input, the Django APIs rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>return JsonResponse({&quot;id&quot;: user.id, &quot;name&quot;: user.name})</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Django example for Django APIs. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Django APIs example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Django example for Django APIs. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Django APIs</h3><p><strong>What will you learn?</strong> In this lesson, you will learn django can serve json endpoints directly or through django rest framework for richer api features.</p><p><strong>Why is this useful?</strong> This Django lesson shows how Django APIs applies and what its result means.</p><p><strong>How should you study?</strong> For Django APIs, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Django example for Django APIs. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "security",
+    "title": "Django Security",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Django includes protections for CSRF, clickjacking, password handling and common web risks, but deployment still needs secure configuration.",
+    "learningPoints": [
+      "Explain the main idea of Django: Django Security and why it matters.",
+      "Identify the rule that applies to Django: Django Security and describe when it is useful.",
+      "Trace the Django: Django Security example and explain what each important part contributes.",
+      "Build a small Django example for Django Security. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Django: Django Security, then compare the results."
+    ],
+    "syntax": "CSRF_COOKIE_SECURE = True\nSESSION_COOKIE_SECURE = True",
+    "examples": [
+      {
+        "title": "Django Security — practical example",
+        "code": "CSRF_COOKIE_SECURE = True\nSESSION_COOKIE_SECURE = True"
+      }
+    ],
+    "tryCode": "CSRF_COOKIE_SECURE = True\nSESSION_COOKIE_SECURE = True",
+    "mistakes": [
+      "In the Django: Django Security example, identify each step before adapting it.",
+      "For Django: Django Security, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Django: Django Security, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Django: Django Security for the problem it addresses, and explain why it fits.",
+      "For Django: Django Security, verify one typical case and one edge case.",
+      "When a test for Django: Django Security fails, use the error to guide one focused correction.",
+      "Adapt the Django: Django Security example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Django Security in Django?",
+      "options": [
+        "Django templates render server-side HTML with variables, filters, tags and inheritance.",
+        "Django includes protections for CSRF, clickjacking, password handling and common web risks, but deployment still needs secure configuration.",
+        "Modern Django supports asynchronous views and parts of the request stack, useful for I/O-heavy workloads.",
+        "This code does not execute. It only organizes content in the document."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Django Security: Django includes protections for CSRF, clickjacking, password handling and common web risks, but deployment still needs secure configuration."
+    },
+    "explanation": "<p><strong>What this means:</strong> Django includes protections for CSRF, clickjacking, password handling and common web risks, but deployment still needs secure configuration.</p><p><strong>How to study it:</strong> In this Django example, identify the input, the Django Security rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>CSRF_COOKIE_SECURE = True\nSESSION_COOKIE_SECURE = True</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Django example for Django Security. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Django Security example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Django example for Django Security. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Django Security</h3><p><strong>What will you learn?</strong> In this lesson, you will learn django includes protections for csrf, clickjacking, password handling and common web risks, but deployment still needs secure configuration.</p><p><strong>Why is this useful?</strong> This Django lesson shows how Django Security applies and what its result means.</p><p><strong>How should you study?</strong> For Django Security, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Django example for Django Security. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "testing",
+    "title": "Testing Django",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Django provides a test client and database-aware test tools for views, models and forms.",
+    "learningPoints": [
+      "Explain the main idea of Django: Testing Django and why it matters.",
+      "Identify the rule that applies to Django: Testing Django and describe when it is useful.",
+      "Trace the Django: Testing Django example and explain what each important part contributes.",
+      "Build a small Django example for Testing Django. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Django: Testing Django, then compare the results."
+    ],
+    "syntax": "def test_home(client):\n    response = client.get(\"/\")\n    assert response.status_code == 200",
+    "examples": [
+      {
+        "title": "Testing Django — practical example",
+        "code": "def test_home(client):\n    response = client.get(\"/\")\n    assert response.status_code == 200"
+      }
+    ],
+    "tryCode": "def test_home(client):\n    response = client.get(\"/\")\n    assert response.status_code == 200",
+    "mistakes": [
+      "In the Django: Testing Django example, identify each step before adapting it.",
+      "For Django: Testing Django, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Django: Testing Django, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Django: Testing Django for the problem it addresses, and explain why it fits.",
+      "For Django: Testing Django, verify one typical case and one edge case.",
+      "When a test for Django: Testing Django fails, use the error to guide one focused correction.",
+      "Adapt the Django: Testing Django example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Testing Django in Django?",
+      "options": [
+        "Django provides a test client and database-aware test tools for views, models and forms.",
+        "This approach changes styling only; it does not change the program's data or logic.",
+        "Django Forms validate input and can render fields, errors and widgets.",
+        "Django supports per-view, template-fragment and low-level caching to reduce repeated work."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Testing Django: Django provides a test client and database-aware test tools for views, models and forms."
+    },
+    "explanation": "<p><strong>What this means:</strong> Django provides a test client and database-aware test tools for views, models and forms.</p><p><strong>How to study it:</strong> In this Django example, identify the input, the Testing Django rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>def test_home(client):\n    response = client.get(&quot;/&quot;)\n    assert response.status_code == 200</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Django example for Testing Django. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Testing Django example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Django example for Testing Django. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Testing Django</h3><p><strong>What will you learn?</strong> In this lesson, you will learn django provides a test client and database-aware test tools for views, models and forms.</p><p><strong>Why is this useful?</strong> This Django lesson shows how Testing Django applies and what its result means.</p><p><strong>How should you study?</strong> For Testing Django, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Django example for Testing Django. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "caching",
+    "title": "Caching and Performance",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Django supports per-view, template-fragment and low-level caching to reduce repeated work.",
+    "learningPoints": [
+      "Explain the main idea of Django: Caching and Performance and why it matters.",
+      "Identify the rule that applies to Django: Caching and Performance and describe when it is useful.",
+      "Trace the Django: Caching and Performance example and explain what each important part contributes.",
+      "Build a small Django example for Caching and Performance. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Django: Caching and Performance, then compare the results."
+    ],
+    "syntax": "from django.core.cache import cache\ncache.set(\"key\", value, 300)",
+    "examples": [
+      {
+        "title": "Caching and Performance — practical example",
+        "code": "from django.core.cache import cache\ncache.set(\"key\", value, 300)"
+      }
+    ],
+    "tryCode": "from django.core.cache import cache\ncache.set(\"key\", value, 300)",
+    "mistakes": [
+      "In the Django: Caching and Performance example, identify each step before adapting it.",
+      "For Django: Caching and Performance, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Django: Caching and Performance, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Django: Caching and Performance for the problem it addresses, and explain why it fits.",
+      "For Django: Caching and Performance, verify one typical case and one edge case.",
+      "When a test for Django: Caching and Performance fails, use the error to guide one focused correction.",
+      "Adapt the Django: Caching and Performance example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Caching and Performance in Django?",
+      "options": [
+        "URL patterns map browser requests to views, which return HTML, redirects or JSON responses.",
+        "Django includes protections for CSRF, clickjacking, password handling and common web risks, but deployment still needs secure configuration.",
+        "Django is a batteries-included Python web framework built around reusable apps, URL routing, templates and an ORM.",
+        "Django supports per-view, template-fragment and low-level caching to reduce repeated work."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Caching and Performance: Django supports per-view, template-fragment and low-level caching to reduce repeated work."
+    },
+    "explanation": "<p><strong>What this means:</strong> Django supports per-view, template-fragment and low-level caching to reduce repeated work.</p><p><strong>How to study it:</strong> In this Django example, identify the input, the Caching and Performance rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>from django.core.cache import cache\ncache.set(&quot;key&quot;, value, 300)</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Django example for Caching and Performance. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Caching and Performance example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Django example for Caching and Performance. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Caching and Performance</h3><p><strong>What will you learn?</strong> In this lesson, you will learn django supports per-view, template-fragment and low-level caching to reduce repeated work.</p><p><strong>Why is this useful?</strong> This Django lesson shows how Caching and Performance applies and what its result means.</p><p><strong>How should you study?</strong> For Caching and Performance, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Django example for Caching and Performance. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "async",
+    "title": "Async Django",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Modern Django supports asynchronous views and parts of the request stack, useful for I/O-heavy workloads.",
+    "learningPoints": [
+      "Explain the main idea of Django: Async Django and why it matters.",
+      "Identify the rule that applies to Django: Async Django and describe when it is useful.",
+      "Trace the Django: Async Django example and explain what each important part contributes.",
+      "Build a small Django example for Async Django. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Django: Async Django, then compare the results."
+    ],
+    "syntax": "async def view(request):\n    data = await fetch_data()\n    return JsonResponse(data)",
+    "examples": [
+      {
+        "title": "Async Django — practical example",
+        "code": "async def view(request):\n    data = await fetch_data()\n    return JsonResponse(data)"
+      }
+    ],
+    "tryCode": "async def view(request):\n    data = await fetch_data()\n    return JsonResponse(data)",
+    "mistakes": [
+      "In the Django: Async Django example, identify each step before adapting it.",
+      "For Django: Async Django, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Django: Async Django, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Django: Async Django for the problem it addresses, and explain why it fits.",
+      "For Django: Async Django, verify one typical case and one edge case.",
+      "When a test for Django: Async Django fails, use the error to guide one focused correction.",
+      "Adapt the Django: Async Django example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Async Django in Django?",
+      "options": [
+        "This approach changes styling only; it does not change the program's data or logic.",
+        "Django can serve JSON endpoints directly or through Django REST Framework for richer API features.",
+        "Modern Django supports asynchronous views and parts of the request stack, useful for I/O-heavy workloads.",
+        "Django Forms validate input and can render fields, errors and widgets."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Async Django: Modern Django supports asynchronous views and parts of the request stack, useful for I/O-heavy workloads."
+    },
+    "explanation": "<p><strong>What this means:</strong> Modern Django supports asynchronous views and parts of the request stack, useful for I/O-heavy workloads.</p><p><strong>How to study it:</strong> In this Django example, identify the input, the Async Django rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>async def view(request):\n    data = await fetch_data()\n    return JsonResponse(data)</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Django example for Async Django. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Async Django example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Django example for Async Django. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Async Django</h3><p><strong>What will you learn?</strong> In this lesson, you will learn modern django supports asynchronous views and parts of the request stack, useful for i/o-heavy workloads.</p><p><strong>Why is this useful?</strong> This Django lesson shows how Async Django applies and what its result means.</p><p><strong>How should you study?</strong> For Async Django, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Django example for Async Django. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "deployment",
+    "title": "Production Deployment",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Production Django needs a WSGI/ASGI server, static file strategy, database migrations, logging and secure environment settings.",
+    "learningPoints": [
+      "Explain the main idea of Django: Production Deployment and why it matters.",
+      "Identify the rule that applies to Django: Production Deployment and describe when it is useful.",
+      "Trace the Django: Production Deployment example and explain what each important part contributes.",
+      "Build a small Django example for Production Deployment. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for Django: Production Deployment, then compare the results."
+    ],
+    "syntax": "python manage.py check --deploy\npython manage.py collectstatic",
+    "examples": [
+      {
+        "title": "Production Deployment — practical example",
+        "code": "python manage.py check --deploy\npython manage.py collectstatic"
+      }
+    ],
+    "tryCode": "python manage.py check --deploy\npython manage.py collectstatic",
+    "mistakes": [
+      "In the Django: Production Deployment example, identify each step before adapting it.",
+      "For Django: Production Deployment, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Django: Production Deployment, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Django: Production Deployment for the problem it addresses, and explain why it fits.",
+      "For Django: Production Deployment, verify one typical case and one edge case.",
+      "When a test for Django: Production Deployment fails, use the error to guide one focused correction.",
+      "Adapt the Django: Production Deployment example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Production Deployment in Django?",
+      "options": [
+        "This code does not execute. It only organizes content in the document.",
+        "Production Django needs a WSGI/ASGI server, static file strategy, database migrations, logging and secure environment settings.",
+        "The admin site provides internal CRUD tools, while management commands automate operational tasks.",
+        "Django templates render server-side HTML with variables, filters, tags and inheritance."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Production Deployment: Production Django needs a WSGI/ASGI server, static file strategy, database migrations, logging and secure environment settings."
+    },
+    "explanation": "<p><strong>What this means:</strong> Production Django needs a WSGI/ASGI server, static file strategy, database migrations, logging and secure environment settings.</p><p><strong>How to study it:</strong> In this Django example, identify the input, the Production Deployment rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>python manage.py check --deploy\npython manage.py collectstatic</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small Django example for Production Deployment. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Production Deployment example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small Django example for Production Deployment. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Production Deployment</h3><p><strong>What will you learn?</strong> In this lesson, you will learn production django needs a wsgi/asgi server, static file strategy, database migrations, logging and secure environment settings.</p><p><strong>Why is this useful?</strong> This Django lesson shows how Production Deployment applies and what its result means.</p><p><strong>How should you study?</strong> For Production Deployment, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small Django example for Production Deployment. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  }
+]

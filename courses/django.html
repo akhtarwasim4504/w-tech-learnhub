@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en" data-course="django">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="../themes/theme.js"></script>
+    <meta name="description" content="Learn Django step by step with practical examples.">
+    <title>Django Course | W.Tech Wasim</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../data/registry/course-style.css?v=20261213">
+<link rel="stylesheet" href="../compiler/compiler.css">
+<link rel="stylesheet" href="../themes/theme.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="../index.html#home" class="logo" aria-label="W.Tech LearnHub home"><img src="../assets/wtech-wasim-3d-logo.png" alt="W.Tech LearnHub logo"></a>
+
+
+    <nav class="navbar" id="navbar">
+        <a href="../index.html#home">Home</a>
+
+
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#skills">Skills</a>
+        <a href="../index.html#contact">Contact</a>
+    
+        <a class="mobile-menu-login" href="../login.html">Login / Registration <span aria-hidden="true">↗</span></a>
+    </nav>
+
+    <button class="menu-btn" id="menuBtn" type="button"
+            aria-label="Open menu" aria-controls="navbar" aria-expanded="false">☰</button>
+    <a class="header-login-btn" href="../login.html" aria-label="Sign in or register">Login <span aria-hidden="true">↗</span></a>
+</header>
+<nav class="course-nav" aria-label="Course navigation">
+        <button class="mobile-course-menu" id="mobileCourseMenu" type="button" aria-expanded="false" aria-controls="courseSidebar" aria-label="Open course menu">☰</button>
+        <div class="course-nav-links"><a href="html-course.html">HTML</a><a href="css-course.html">CSS</a><a href="javascript-course.html">JavaScript</a><a href="python-course.html">Python</a><a href="java-course.html">Java</a><a href="advanced-web-course.html">Advanced Web</a><a href="php-course.html">PHP</a><a href="c-course.html">C</a><a href="cpp-course.html">C++</a><a href="csharp-course.html">C#</a><a href="excel.html">Excel</a><a href="django.html">Django</a><a href="backend.html">Backend Development</a></div><button class="course-nav-scroll" type="button" aria-label="Scroll courses right" title="Scroll course list">›</button>
+    </nav>
+<main class="html-course-layout css-course-layout">
+
+
+<!-- =====================================
+     DJANGO COURSE SIDEBAR
+====================================== -->
+
+<aside class="course-sidebar" id="courseSidebar"><div class="sidebar-title">Django Tutorial</div>
+<form class="site-search course-sidebar-search" role="search" autocomplete="off">
+        <input class="site-search-input" type="search" name="q" placeholder="Search..." aria-label="Search courses and lessons">
+        <button class="site-search-btn" type="submit" aria-label="Search"><span aria-hidden="true">🔍</span></button>
+        <div class="search-results" role="listbox" aria-label="Search results"></div>
+    </form>
+<div class="course-topic-scroll"><div class="topic-group open"><button class="topic-dropdown" type="button" aria-expanded="true">Course Topics <span>▴</span></button><div class="topic-submenu"><a href="#" class="lesson-link active" data-lesson="setup">Project Setup</a><a href="#" class="lesson-link" data-lesson="urls">Views and URLs</a><a href="#" class="lesson-link" data-lesson="models">Models and Migrations</a><a href="#" class="lesson-link" data-lesson="templates">Templates</a><a href="#" class="lesson-link" data-lesson="forms">Forms and Validation</a><a href="#" class="lesson-link" data-lesson="orm">Django ORM</a><a href="#" class="lesson-link" data-lesson="auth">Authentication and Permissions</a><a href="#" class="lesson-link" data-lesson="admin">Admin and Management Commands</a><a href="#" class="lesson-link" data-lesson="api">Django APIs</a><a href="#" class="lesson-link" data-lesson="security">Django Security</a><a href="#" class="lesson-link" data-lesson="testing">Testing Django</a><a href="#" class="lesson-link" data-lesson="caching">Caching and Performance</a><a href="#" class="lesson-link" data-lesson="async">Async Django</a><a href="#" class="lesson-link" data-lesson="deployment">Production Deployment</a></div></div></div>
+</aside>
+
+
+<!-- =========================================
+     ADVANCED LESSON CONTENT
+========================================= -->
+
+<section class="lesson-content" id="lessonContent">
+
+    <!-- LESSON HEADER -->
+    <div class="lesson-header">
+
+        <div class="lesson-breadcrumb">
+            Django Tutorial / Lesson
+        </div>
+
+        <div class="lesson-badge">
+            DJANGO COURSE
+        </div>
+
+        <h1 id="lessonTitle">Django Introduction</h1>
+
+        <p id="lessonSubtitle">Learn Django step by step with practical examples.</p>
+
+        <!-- LESSON INFORMATION -->
+        <div class="lesson-info">
+
+            <span id="lessonDifficulty">
+                🟢 Beginner
+            </span>
+
+            <span id="lessonDuration">
+                ⏱️ 10 min
+            </span>
+
+            <span id="lessonNumber">
+                📘 Lesson 1
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================
+         WHAT YOU WILL LEARN
+    ====================================== -->
+
+    <div class="learning-card">
+
+        <h2>🎯 What You'll Learn</h2>
+
+        <ul id="learningPoints">
+
+            <li>Understand the topic</li>
+
+            <li>Learn the syntax</li>
+
+            <li>Practice with examples</li>
+
+            <li>Run your own code</li>
+
+        </ul>
+
+    </div>
+
+
+    <!-- =====================================
+         MAIN LESSON
+    ====================================== -->
+
+    <article class="lesson-box">
+
+        <h2 id="lessonHeading">
+            Welcome to HTML
+        </h2>
+
+
+        <!-- INTRODUCTION -->
+
+        <div
+            class="lesson-section"
+            id="lessonIntroduction">
+
+        </div>
+
+
+        <!-- SYNTAX -->
+
+        <div
+            class="lesson-section"
+            id="lessonSyntax">
+
+            <h3>💡 Syntax</h3>
+
+            <div
+                class="syntax-box"
+                id="lessonSyntaxCode">
+            </div>
+
+        </div>
+
+
+        <!-- EXPLANATION -->
+
+        <div
+            class="lesson-section"
+            id="lessonExplanation">
+
+            <h3>📖 Explanation</h3>
+
+            <div
+                id="lessonExplanationText">
+            </div>
+
+        </div>
+
+
+        <!-- =================================
+             EXAMPLES
+        ================================== -->
+
+        <div
+            class="lesson-section"
+            id="lessonExamples">
+
+            <h3>💻 Examples</h3>
+
+            <div
+                id="examplesContainer">
+            </div>
+
+        </div>
+
+
+        <!-- =================================
+             TRY YOURSELF
+        ================================== -->
+
+        <div
+            class="try-yourself"
+            id="tryYourself">
+
+            <div class="try-header">
+
+                <div>
+
+                    <h2>
+                        🧑‍💻 Try It Yourself
+                    </h2>
+
+                    <p>
+                        Write code in the editor, then click Run.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- CODE EDITOR -->
+
+            <div class="editor-wrapper">
+
+                <div class="editor-toolbar">
+
+                    <span>
+                        HTML Editor
+                    </span>
+
+                    <div class="editor-actions">
+
+                        <button
+                            id="runCodeBtn"
+                            type="button">
+                            ▶ Run
+                        </button>
+
+                        <button
+                            id="copyEditorCode"
+                            type="button">
+                            📋 Copy
+                        </button>
+
+                        <button
+                            id="resetEditorCode"
+                            type="button">
+                            ↻ Reset
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <textarea
+                    id="codeEditor"
+                    spellcheck="false"
+                    placeholder="Write your HTML code here..."></textarea>
+
+            </div>
+
+
+            <!-- OUTPUT -->
+
+            <div class="output-wrapper">
+
+                <div class="output-header">
+
+                    <span>
+                        🖥️ Output
+                    </span>
+
+                    <button
+                        id="openOutputBtn"
+                        type="button">
+                        Open
+                    </button>
+
+                </div>
+
+                <iframe
+                    id="codeOutput"
+                    title="HTML Output">
+                </iframe>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================
+             COMMON MISTAKES
+        ================================== -->
+
+        <div
+            class="lesson-section mistakes-section"
+            id="commonMistakes">
+
+            <h3>
+                ⚠️ Common Mistakes
+            </h3>
+
+            <ul id="mistakesList">
+            </ul>
+
+        </div>
+
+
+        <!-- =================================
+             IMPORTANT POINTS
+        ================================== -->
+
+        <div
+            class="important-section"
+            id="importantPoints">
+
+            <h3>
+                ⭐ Important Points
+            </h3>
+
+            <ul id="importantPointsList">
+            </ul>
+
+        </div>
+
+
+        <!-- =================================
+             QUIZ
+        ================================== -->
+
+        <div
+            class="quiz-section"
+            id="lessonQuiz">
+
+            <div class="quiz-header">
+
+                <h2>
+                    ❓ Quick Quiz
+                </h2>
+
+                <p>
+                    Read the lesson carefully and complete the quiz.
+                </p>
+
+            </div>
+
+
+            <div
+                id="quizContainer">
+            </div>
+
+
+            <button
+                id="checkQuizBtn"
+                class="quiz-button"
+                type="button">
+
+                Check Answer
+
+            </button>
+
+
+            <div
+                id="quizResult"
+                class="quiz-result">
+            </div>
+
+        </div>
+
+
+        <!-- =================================
+             COMPLETE LESSON
+        ================================== -->
+
+        <div
+            class="complete-section">
+
+            <button
+                id="completeLessonBtn"
+                class="complete-button"
+                type="button">
+
+                ✓ Mark Lesson as Complete
+
+            </button>
+
+
+            <div
+                id="completionMessage"
+                class="completion-message">
+            </div>
+
+        </div>
+
+    </article>
+
+
+    <!-- =====================================
+         LESSON NAVIGATION
+    ====================================== -->
+
+    <div class="lesson-navigation">
+
+        <button
+            id="previousLesson"
+            type="button">
+
+            ← Previous
+
+        </button>
+
+
+        <div class="lesson-progress-info">
+
+            <span id="lessonCounter">
+                Lesson 1 of 1
+            </span>
+
+            <div class="progress-bar">
+
+                <div
+                    id="lessonProgressBar"
+                    class="progress-fill">
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <button
+            id="nextLesson"
+            type="button">
+
+            Next →
+
+        </button>
+
+    </div>
+
+</section>
+
+    
+
+
+<!-- My Skills section: shared animated skill bars -->
+<section class="section skills-section" id="skills">
+
+        <div class="section-title">
+
+            <p>MY TECHNOLOGIES</p>
+
+            <h2>My Skills</h2>
+
+        </div>
+
+
+        <div class="skills-container">
+
+            <div class="skill">
+
+                <div class="skill-header">
+
+                    <span>HTML</span>
+                    <span>90%</span>
+
+                </div>
+
+                <div class="progress">
+                    <div class="progress-bar html" data-progress="90" role="progressbar" aria-label="HTML" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+                </div>
+
+            </div>
+
+
+            <div class="skill">
+
+                <div class="skill-header">
+
+                    <span>CSS</span>
+                    <span>85%</span>
+
+                </div>
+
+                <div class="progress">
+                    <div class="progress-bar css" data-progress="85" role="progressbar" aria-label="CSS" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+                </div>
+
+            </div>
+
+
+            <div class="skill">
+
+                <div class="skill-header">
+
+                    <span>JavaScript</span>
+                    <span>75%</span>
+
+                </div>
+
+                <div class="progress">
+                    <div class="progress-bar javascript" data-progress="75" role="progressbar" aria-label="JavaScript" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+                </div>
+
+            </div>
+
+
+            <div class="skill">
+
+                <div class="skill-header">
+
+                    <span>Python</span>
+                    <span>70%</span>
+
+                </div>
+
+                <div class="progress">
+                    <div class="progress-bar python" data-progress="70" role="progressbar" aria-label="Python" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+    <footer>
+        <p>© 2026 W.Tech Wasim. All Rights Reserved.</p>
+
+    </footer><script src="../compiler/compiler.js"></script>
+    <script src="../script.js"></script>
+    <script src="../data/registry/course-script.js?v=20261213"></script>
+
+
+</body>
+</html>
+
+

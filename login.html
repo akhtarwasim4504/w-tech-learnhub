@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="themes/theme.js"></script>
+  <meta name="description" content="Sign in or register for your WTech Wasim student learning profile.">
+  <title>Login & Registration | WTech Wasim</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="themes/theme.css">
+</head>
+<body class="auth-page">
+  <header class="header auth-header">
+    <a href="index.html#home" class="logo" aria-label="W.Tech LearnHub home"><img src="assets/wtech-wasim-3d-logo.png" alt="W.Tech LearnHub logo"></a>
+    <nav class="navbar auth-navbar" id="navbar"><a href="index.html#home">Home</a><a href="index.html#student-registration">Registration</a><a href="index.html#contact">Contact</a>
+        <a class="mobile-menu-login" href="index.html#student-registration">Registration <span aria-hidden="true">↗</span></a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-controls="navbar" aria-expanded="false">☰</button>
+    <a class="header-login-btn" href="index.html#student-registration">Join free <span aria-hidden="true">↗</span></a>
+  </header>
+  <main class="auth-main">
+    <section class="auth-shell" aria-labelledby="authHeading">
+      <div class="auth-visual-panel">
+        <span class="auth-brand-pill">WTECH WASIM • LEARN · BUILD · GROW</span>
+        <h1 id="authHeading">Your next skill starts <span>here.</span></h1>
+        <p>Sign in to see your student profile, courses and the learning progress available on this device.</p>
+        <div class="auth-mini-stats"><div><strong>13</strong><span>Available courses</span></div><div><strong>24/7</strong><span>Learn at your pace</span></div></div>
+        <div class="auth-code-art" aria-hidden="true"><span>const</span> learner = {<br><i>goal:</i> <b>"Keep growing"</b>,<br><i>mode:</i> <b>"Build projects"</b><br>};</div>
+      </div>
+      <div class="auth-form-panel">
+        <div class="auth-tabs" role="tablist" aria-label="Account options">
+          <button type="button" class="auth-tab is-active" id="signInTab" role="tab" aria-selected="true" aria-controls="signInPanel">Sign In</button>
+          <button type="button" class="auth-tab" id="registerTab" role="tab" aria-selected="false" aria-controls="registerPanel">Registration</button>
+        </div>
+        <div id="authNotice" class="auth-notice" role="status" aria-live="polite"></div>
+        <form id="signInPanel" class="auth-form" novalidate>
+          <h2>Welcome back</h2><p class="auth-muted">Enter your registered email, password and qualification.</p>
+          <label for="signInEmail">Email address</label><input id="signInEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          <label for="signInPassword">Password</label>
+          <div class="password-input-wrap">
+            <input id="signInPassword" name="password" type="password" autocomplete="current-password" placeholder="Your password" required>
+            <button class="password-toggle" type="button" data-password-toggle aria-label="Show password" aria-pressed="false" title="Show password"><span aria-hidden="true">👁</span></button>
+          </div>
+          <label for="signInQualification">Qualification</label>
+          <div class="register-choice" data-register-choice>
+            <input id="signInQualification" name="qualification" type="text" autocomplete="off" placeholder="As entered during registration" required maxlength="120" aria-autocomplete="list" aria-expanded="false" aria-controls="signInQualificationMenu">
+            <button class="choice-toggle" type="button" aria-label="Qualification options" aria-expanded="false">▾</button>
+            <div class="choice-menu" id="signInQualificationMenu" role="listbox" hidden>
+              <button type="button" role="option" data-value="10th">10th</button><button type="button" role="option" data-value="12th">12th</button><button type="button" role="option" data-value="Diploma">Diploma</button>
+              <button type="button" role="option" data-value="B.A.">B.A.</button><button type="button" role="option" data-value="B.Com">B.Com</button><button type="button" role="option" data-value="B.Sc.">B.Sc.</button>
+              <button type="button" role="option" data-value="BCA">BCA</button><button type="button" role="option" data-value="BBA">BBA</button><button type="button" role="option" data-value="B.Tech">B.Tech</button>
+              <button type="button" role="option" data-value="M.A.">M.A.</button><button type="button" role="option" data-value="M.Com">M.Com</button><button type="button" role="option" data-value="M.Sc.">M.Sc.</button>
+              <button type="button" role="option" data-value="MCA">MCA</button><button type="button" role="option" data-value="MBA">MBA</button><button type="button" role="option" data-value="Other">Other</button>
+            </div>
+          </div>
+          <button class="register-submit-btn" type="submit">Sign in <span aria-hidden="true">→</span></button>
+          <p class="auth-form-note">New to WTech Wasim? <button type="button" class="inline-link" data-open-register>Make an account</button></p>
+        </form>
+        <form id="registerPanel" class="auth-form" hidden novalidate>
+          <h2>Create student account</h2><p class="auth-muted">Save a profile for your learning journey.</p>
+          <div class="auth-registration-fields">
+            <div class="register-field">
+              <label for="authRegName">Full name</label><input id="authRegName" name="name" type="text" autocomplete="name" placeholder="Your full name" required minlength="2">
+            </div>
+            <div class="register-field">
+              <label for="authRegEmail">Email address</label><input id="authRegEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+            </div>
+            <div class="register-field">
+              <label for="authRegQualification">Qualification</label>
+              <div class="register-choice" data-register-choice>
+                <input id="authRegQualification" name="qualification_choice" type="text" placeholder="Qualification" autocomplete="off" required aria-autocomplete="list" aria-expanded="false" aria-controls="authQualificationMenu" data-other-input="qualification_other">
+                <button class="choice-toggle" type="button" aria-label="Qualification options" aria-expanded="false">▾</button>
+                <div class="choice-menu" id="authQualificationMenu" role="listbox" hidden>
+                  <button type="button" role="option" data-value="10th">10th</button><button type="button" role="option" data-value="12th">12th</button><button type="button" role="option" data-value="Diploma">Diploma</button>
+                  <button type="button" role="option" data-value="B.A.">B.A.</button><button type="button" role="option" data-value="B.Com">B.Com</button><button type="button" role="option" data-value="B.Sc.">B.Sc.</button>
+                  <button type="button" role="option" data-value="BCA">BCA</button><button type="button" role="option" data-value="BBA">BBA</button><button type="button" role="option" data-value="B.Tech">B.Tech</button>
+                  <button type="button" role="option" data-value="M.A.">M.A.</button><button type="button" role="option" data-value="M.Com">M.Com</button><button type="button" role="option" data-value="M.Sc.">M.Sc.</button>
+                  <button type="button" role="option" data-value="MCA">MCA</button><button type="button" role="option" data-value="MBA">MBA</button><button type="button" role="option" data-value="Other">Other</button>
+                </div>
+              </div>
+            </div>
+            <div class="register-field" id="authRegQualificationOtherField" hidden>
+              <label for="authRegQualificationOther">Other qualification</label>
+              <input id="authRegQualificationOther" name="qualification_other" type="text" placeholder="Apni qualification likhiye">
+            </div>
+            <div class="register-field">
+              <label for="authRegGoal">Course</label>
+              <div class="register-choice" data-register-choice>
+                <input id="authRegGoal" name="course_choice" type="text" placeholder="Course" autocomplete="off" required aria-autocomplete="list" aria-expanded="false" aria-controls="authCourseMenu" data-other-input="course_other">
+                <button class="choice-toggle" type="button" aria-label="Course options" aria-expanded="false">▾</button>
+                <div class="choice-menu" id="authCourseMenu" role="listbox" hidden>
+                  <button type="button" role="option" data-value="HTML">HTML</button><button type="button" role="option" data-value="CSS">CSS</button><button type="button" role="option" data-value="JavaScript">JavaScript</button>
+                  <button type="button" role="option" data-value="Python">Python</button><button type="button" role="option" data-value="Java">Java</button><button type="button" role="option" data-value="PHP">PHP</button>
+                  <button type="button" role="option" data-value="C">C</button><button type="button" role="option" data-value="C++">C++</button><button type="button" role="option" data-value="C#">C#</button>
+                  <button type="button" role="option" data-value="Excel">Excel</button><button type="button" role="option" data-value="Django">Django</button><button type="button" role="option" data-value="Backend Development">Backend Development</button>
+                  <button type="button" role="option" data-value="Web Development">Web Development</button><button type="button" role="option" data-value="Other">Other</button>
+                </div>
+              </div>
+            </div>
+            <div class="register-field" id="authRegCourseOtherField" hidden>
+              <label for="authRegCourseOther">Other course</label>
+              <input id="authRegCourseOther" name="course_other" type="text" placeholder="Apna course likhiye">
+            </div>
+            <div class="register-field">
+              <label for="authRegPhone">Phone number</label><input id="authRegPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="Apna phone number" required>
+            </div>
+            <div class="register-field">
+              <label for="authRegGender">Gender</label>
+              <div class="register-choice" data-register-choice>
+                <input id="authRegGender" name="gender" type="text" inputmode="none" placeholder="Gender" autocomplete="off" required aria-expanded="false" aria-controls="authGenderMenu">
+                <button class="choice-toggle" type="button" aria-label="Gender options" aria-expanded="false">▾</button>
+                <div class="choice-menu" id="authGenderMenu" role="listbox" hidden>
+                  <button type="button" role="option" data-value="Female">Female</button>
+                  <button type="button" role="option" data-value="Male">Male</button>
+                  <button type="button" role="option" data-value="Other">Other</button>
+                </div>
+              </div>
+            </div>
+            <div class="register-field">
+              <label for="authRegDob">Date of birth</label>
+              <input id="authRegDob" name="date_of_birth" type="date" autocomplete="bday" required>
+            </div>
+            <div class="register-field">
+              <label for="authRegPassword">Create password</label>
+              <div class="password-input-wrap">
+                <input id="authRegPassword" name="password" type="password" autocomplete="new-password" placeholder="At least 8 characters" required minlength="8">
+                <button class="password-toggle" type="button" data-password-toggle aria-label="Show password" aria-pressed="false" title="Show password"><span aria-hidden="true">👁</span></button>
+              </div>
+            </div>
+          </div>
+          <button class="register-submit-btn" type="submit">Create account <span aria-hidden="true">→</span></button>
+          <p class="auth-form-note">Already have an account? <button type="button" class="inline-link" data-open-signin>Sign in</button></p>
+        </form>
+        <section id="studentDashboard" class="student-dashboard" hidden aria-labelledby="dashboardTitle">
+          <div class="dashboard-topline"><span class="register-eyebrow">STUDENT DASHBOARD</span><button type="button" id="signOutBtn" class="signout-btn">Sign out</button></div>
+          <h2 id="dashboardTitle">Welcome!</h2><p class="auth-muted" id="dashboardEmail"></p>
+          <div class="dashboard-profile-details">
+          <p>Qualification: <span id="dashboardQualification">—</span></p>
+          <p>Course ya subject: <span id="dashboardCourse">—</span></p>
+          <p>Phone: <span id="dashboardPhone">—</span></p>
+          <p>Gender: <span id="dashboardGender">—</span></p>
+          <p>Date of birth: <span id="dashboardDob">—</span></p>
+        </div>
+          <div class="dashboard-summary"><div><span>Learning goal</span><strong id="dashboardGoal">—</strong></div><div><span>Lessons completed</span><strong id="dashboardLessons">0</strong></div></div>
+          <h3>Your learning progress</h3><p class="auth-muted dashboard-disclaimer">Progress below is read from this browser's saved course data.</p>
+          <div id="dashboardCourses" class="dashboard-courses"></div>
+          <a href="index.html#home" class="dashboard-continue">Continue learning <span>→</span></a>
+        </section>
+      </div>
+    </section>
+    <p class="auth-security-note"><strong>Development notice:</strong> student profile data is stored by the configured backend and uses an HttpOnly session cookie. Course progress still stays in this browser and is not synced between devices. Use a dummy password while testing. Before collecting real student data, configure HTTPS, backups and clear privacy rules.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

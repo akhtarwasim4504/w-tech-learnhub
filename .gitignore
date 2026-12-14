@@ -1,0 +1,8 @@
+node_modules/
+.npm-cache/
+.env
+.env.*
+!.env.example
+my-website-backend/users.db
+my-website-backend/users.db-shm
+my-website-backend/users.db-wal

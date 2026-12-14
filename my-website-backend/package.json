@@ -1,0 +1,24 @@
+{
+  "name": "my-website-backend",
+  "version": "1.0.0",
+  "description": "WTech Wasim website backend",
+  "main": "server-mysql.js",
+  "scripts": {
+    "start": "node server-mysql.js",
+    "dev": "node dev.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^16.4.7",
+    "express": "^5.3.0",
+    "mysql2": "^3.14.0"
+  }
+}

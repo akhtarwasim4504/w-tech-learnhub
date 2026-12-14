@@ -1,0 +1,660 @@
+[
+  {
+    "id": "selectors",
+    "title": "Selectors and Specificity",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "CSS selectors target elements, classes and states, while specificity decides which matching rule wins.",
+    "learningPoints": [
+      "Understand the purpose of Selectors and Specificity.",
+      "Identify the CSS properties used in Selectors and Specificity.",
+      "Trace the Selectors and Specificity rules in the preview and identify their target elements and computed values.",
+      "Use an element selector, a class selector and a :hover selector on the preview.",
+      "Compare Selectors and Specificity at a typical viewport and one interaction or boundary state, then explain the difference."
+    ],
+    "syntax": ".wtech-preview h1 { color: #1769e0; }\n.wtech-preview .sample-card { border-left: 5px solid #1769e0; }\n.wtech-preview .sample-button:hover { background: #dbeafe; }",
+    "examples": [
+      {
+        "title": "Selectors and Specificity - practical example",
+        "code": ".wtech-preview h1 { color: #1769e0; }\n.wtech-preview .sample-card { border-left: 5px solid #1769e0; }\n.wtech-preview .sample-button:hover { background: #dbeafe; }"
+      }
+    ],
+    "tryCode": ".wtech-preview h1 { color: #1769e0; }\n.wtech-preview .sample-card { border-left: 5px solid #1769e0; }\n.wtech-preview .sample-button:hover { background: #dbeafe; }",
+    "mistakes": [
+      "Applying Selectors and Specificity selectors to elements that do not exist in the preview.",
+      "When styling CSS: Selectors and Specificity, change one declaration at a time and inspect the preview.",
+      "Before relying on Selectors and Specificity, check browser support and keyboard or accessibility behavior."
+    ],
+    "important": [
+      "Keep the purpose of Selectors and Specificity visible in the example.",
+      "For CSS: Selectors and Specificity, inspect the result at relevant viewport widths or interaction states.",
+      "Keep the CSS: Selectors and Specificity rules focused and avoid unnecessary selector specificity.",
+      "After editing CSS: Selectors and Specificity, confirm the preview before changing another rule."
+    ],
+    "quiz": {
+      "question": "Which selector has higher specificity: #title or .title?",
+      "options": [
+        "An ID selector is usually more specific than a class selector.",
+        "Class selector .card targets every element that belongs to the card class.",
+        "The :hover selector is active when the pointer moves over an element.",
+        "Element selectors are always more specific than ID selectors."
+      ],
+      "answer": 0,
+      "explanation": "This question checks the core syntax and behavior of Selectors and Specificity."
+    },
+    "explanation": "<p><strong>What this means:</strong> CSS selectors target elements, classes and states, while specificity decides which matching rule wins.</p><p><strong>How to study it:</strong> Read the preview CSS, identify each selector and declaration, then change one value at a time.</p><p><strong>Example:</strong></p><pre><code>.wtech-preview h1 { color: #1769e0; }\n.wtech-preview .sample-card { border-left: 5px solid #1769e0; }\n.wtech-preview .sample-button:hover { background: #dbeafe; }</code></pre><p><strong>Practice task:</strong> Use an element selector, a class selector and a :hover selector on the preview.</p><p><strong>Self-check:</strong> Explain the result in your own words and test one normal case plus one edge case.</p>",
+    "practiceTask": "Use an element selector, a class selector and a :hover selector on the preview.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Selectors and Specificity</h3><p><strong>What will you learn?</strong> CSS selectors target elements, classes and states, while specificity decides which matching rule wins.</p><p><strong>Why is this useful?</strong> It helps you build a correct and predictable page layout.</p><p><strong>How should you study?</strong> Predict the preview result, run the CSS, then change one property.</p><p><strong>Practise:</strong> Use an element selector, a class selector and a :hover selector on the preview.</p></section>"
+  },
+  {
+    "id": "box-model",
+    "title": "Box Model",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "The box model includes content, padding, border and margin, and box-sizing controls how an element's final width is calculated.",
+    "learningPoints": [
+      "Understand the purpose of Box Model.",
+      "Identify the CSS properties used in Box Model.",
+      "Trace the Box Model rules in the preview and identify their target elements and computed values.",
+      "Set a 280px width, padding and border, then compare content-box and border-box sizing.",
+      "Compare Box Model at a typical viewport and one interaction or boundary state, then explain the difference."
+    ],
+    "syntax": "* { box-sizing: border-box; }\n.wtech-preview .sample-card {\n  width: 280px;\n  padding: 20px;\n  border: 4px solid #2563eb;\n  margin: 16px 0;\n}",
+    "examples": [
+      {
+        "title": "Box Model - practical example",
+        "code": "* { box-sizing: border-box; }\n.wtech-preview .sample-card {\n  width: 280px;\n  padding: 20px;\n  border: 4px solid #2563eb;\n  margin: 16px 0;\n}"
+      }
+    ],
+    "tryCode": "* { box-sizing: border-box; }\n.wtech-preview .sample-card {\n  width: 280px;\n  padding: 20px;\n  border: 4px solid #2563eb;\n  margin: 16px 0;\n}",
+    "mistakes": [
+      "Applying Box Model selectors to elements that do not exist in the preview.",
+      "When styling CSS: Box Model, change one declaration at a time and inspect the preview.",
+      "Before relying on Box Model, check browser support and keyboard or accessibility behavior."
+    ],
+    "important": [
+      "Keep the purpose of Box Model visible in the example.",
+      "For CSS: Box Model, inspect the result at relevant viewport widths or interaction states.",
+      "Keep the CSS: Box Model rules focused and avoid unnecessary selector specificity.",
+      "After editing CSS: Box Model, confirm the preview before changing another rule."
+    ],
+    "quiz": {
+      "question": "What does box-sizing: border-box include in the declared width?",
+      "options": [
+        "Content plus padding and border.",
+        "Only the content area.",
+        "Only the margin.",
+        "Only the border."
+      ],
+      "answer": 0,
+      "explanation": "This question checks the core syntax and behavior of Box Model."
+    },
+    "explanation": "<p><strong>What this means:</strong> The box model includes content, padding, border and margin, and box-sizing controls how an element's final width is calculated.</p><p><strong>How to study it:</strong> Read the preview CSS, identify each selector and declaration, then change one value at a time.</p><p><strong>Example:</strong></p><pre><code>* { box-sizing: border-box; }\n.wtech-preview .sample-card {\n  width: 280px;\n  padding: 20px;\n  border: 4px solid #2563eb;\n  margin: 16px 0;\n}</code></pre><p><strong>Practice task:</strong> Set a 280px width, padding and border, then compare content-box and border-box sizing.</p><p><strong>Self-check:</strong> Explain the result in your own words and test one normal case plus one edge case.</p>",
+    "practiceTask": "Set a 280px width, padding and border, then compare content-box and border-box sizing.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Box Model</h3><p><strong>What will you learn?</strong> The box model includes content, padding, border and margin, and box-sizing controls how an element's final width is calculated.</p><p><strong>Why is this useful?</strong> It helps you build a correct and predictable page layout.</p><p><strong>How should you study?</strong> Predict the preview result, run the CSS, then change one property.</p><p><strong>Practise:</strong> Set a 280px width, padding and border, then compare content-box and border-box sizing.</p></section>"
+  },
+  {
+    "id": "colors-units",
+    "title": "Colors and Units",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "CSS colors and units control visual values, responsive sizes and readable spacing with formats such as hex, rgb, hsl, px, rem and percentages.",
+    "learningPoints": [
+      "Understand the purpose of Colors and Units.",
+      "Identify the CSS properties used in Colors and Units.",
+      "Trace the Colors and Units rules in the preview and identify their target elements and computed values.",
+      "Create a blue HSL color and compare rem, percentage and max-width sizing.",
+      "Compare Colors and Units at a typical viewport and one interaction or boundary state, then explain the difference."
+    ],
+    "syntax": ":root { --lesson-blue: hsl(215 70% 45%); }\n.wtech-preview h1 { color: var(--lesson-blue); }\n.wtech-preview .sample-card {\n  padding: 1.25rem;\n  background: rgb(235 245 255);\n  width: 75%;\n  max-width: 36rem;\n}",
+    "examples": [
+      {
+        "title": "Colors and Units - practical example",
+        "code": ":root { --lesson-blue: hsl(215 70% 45%); }\n.wtech-preview h1 { color: var(--lesson-blue); }\n.wtech-preview .sample-card {\n  padding: 1.25rem;\n  background: rgb(235 245 255);\n  width: 75%;\n  max-width: 36rem;\n}"
+      }
+    ],
+    "tryCode": ":root { --lesson-blue: hsl(215 70% 45%); }\n.wtech-preview h1 { color: var(--lesson-blue); }\n.wtech-preview .sample-card {\n  padding: 1.25rem;\n  background: rgb(235 245 255);\n  width: 75%;\n  max-width: 36rem;\n}",
+    "mistakes": [
+      "Applying Colors and Units selectors to elements that do not exist in the preview.",
+      "When styling CSS: Colors and Units, change one declaration at a time and inspect the preview.",
+      "Before relying on Colors and Units, check browser support and keyboard or accessibility behavior."
+    ],
+    "important": [
+      "Keep the purpose of Colors and Units visible in the example.",
+      "For CSS: Colors and Units, inspect the result at relevant viewport widths or interaction states.",
+      "Keep the CSS: Colors and Units rules focused and avoid unnecessary selector specificity.",
+      "After editing CSS: Colors and Units, confirm the preview before changing another rule."
+    ],
+    "quiz": {
+      "question": "Which unit is relative to the root font size?",
+      "options": [
+        "rem",
+        "px",
+        "deg",
+        "ch"
+      ],
+      "answer": 0,
+      "explanation": "This question checks the core syntax and behavior of Colors and Units."
+    },
+    "explanation": "<p><strong>What this means:</strong> CSS colors and units control visual values, responsive sizes and readable spacing with formats such as hex, rgb, hsl, px, rem and percentages.</p><p><strong>How to study it:</strong> Read the preview CSS, identify each selector and declaration, then change one value at a time.</p><p><strong>Example:</strong></p><pre><code>:root { --lesson-blue: hsl(215 70% 45%); }\n.wtech-preview h1 { color: var(--lesson-blue); }\n.wtech-preview .sample-card {\n  padding: 1.25rem;\n  background: rgb(235 245 255);\n  width: 75%;\n  max-width: 36rem;\n}</code></pre><p><strong>Practice task:</strong> Create a blue HSL color and compare rem, percentage and max-width sizing.</p><p><strong>Self-check:</strong> Explain the result in your own words and test one normal case plus one edge case.</p>",
+    "practiceTask": "Create a blue HSL color and compare rem, percentage and max-width sizing.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Colors and Units</h3><p><strong>What will you learn?</strong> CSS colors and units control visual values, responsive sizes and readable spacing with formats such as hex, rgb, hsl, px, rem and percentages.</p><p><strong>Why is this useful?</strong> It helps you build a correct and predictable page layout.</p><p><strong>How should you study?</strong> Predict the preview result, run the CSS, then change one property.</p><p><strong>Practise:</strong> Create a blue HSL color and compare rem, percentage and max-width sizing.</p></section>"
+  },
+  {
+    "id": "typography",
+    "title": "Typography",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "Typography controls font family, weight, size, line height, letter spacing and readable text width.",
+    "learningPoints": [
+      "Understand the purpose of Typography.",
+      "Identify the CSS properties used in Typography.",
+      "Trace the Typography rules in the preview and identify their target elements and computed values.",
+      "Set a readable font family, line height and responsive heading size.",
+      "Compare Typography at a typical viewport and one interaction or boundary state, then explain the difference."
+    ],
+    "syntax": ".wtech-preview {\n  font-family: Georgia, serif;\n  line-height: 1.7;\n  max-width: 42rem;\n}\n.wtech-preview h1 { font-size: clamp(2rem, 6vw, 3rem); letter-spacing: .02em; }\n.wtech-preview p { font-size: 1.05rem; }",
+    "examples": [
+      {
+        "title": "Typography - practical example",
+        "code": ".wtech-preview {\n  font-family: Georgia, serif;\n  line-height: 1.7;\n  max-width: 42rem;\n}\n.wtech-preview h1 { font-size: clamp(2rem, 6vw, 3rem); letter-spacing: .02em; }\n.wtech-preview p { font-size: 1.05rem; }"
+      }
+    ],
+    "tryCode": ".wtech-preview {\n  font-family: Georgia, serif;\n  line-height: 1.7;\n  max-width: 42rem;\n}\n.wtech-preview h1 { font-size: clamp(2rem, 6vw, 3rem); letter-spacing: .02em; }\n.wtech-preview p { font-size: 1.05rem; }",
+    "mistakes": [
+      "Applying Typography selectors to elements that do not exist in the preview.",
+      "When styling CSS: Typography, change one declaration at a time and inspect the preview.",
+      "Before relying on Typography, check browser support and keyboard or accessibility behavior."
+    ],
+    "important": [
+      "Keep the purpose of Typography visible in the example.",
+      "For CSS: Typography, inspect the result at relevant viewport widths or interaction states.",
+      "Keep the CSS: Typography rules focused and avoid unnecessary selector specificity.",
+      "After editing CSS: Typography, confirm the preview before changing another rule."
+    ],
+    "quiz": {
+      "question": "Which property controls the vertical distance between text lines?",
+      "options": [
+        "line-height",
+        "letter-spacing",
+        "font-weight",
+        "text-align"
+      ],
+      "answer": 0,
+      "explanation": "This question checks the core syntax and behavior of Typography."
+    },
+    "explanation": "<p><strong>What this means:</strong> Typography controls font family, weight, size, line height, letter spacing and readable text width.</p><p><strong>How to study it:</strong> Read the preview CSS, identify each selector and declaration, then change one value at a time.</p><p><strong>Example:</strong></p><pre><code>.wtech-preview {\n  font-family: Georgia, serif;\n  line-height: 1.7;\n  max-width: 42rem;\n}\n.wtech-preview h1 { font-size: clamp(2rem, 6vw, 3rem); letter-spacing: .02em; }\n.wtech-preview p { font-size: 1.05rem; }</code></pre><p><strong>Practice task:</strong> Set a readable font family, line height and responsive heading size.</p><p><strong>Self-check:</strong> Explain the result in your own words and test one normal case plus one edge case.</p>",
+    "practiceTask": "Set a readable font family, line height and responsive heading size.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Typography</h3><p><strong>What will you learn?</strong> Typography controls font family, weight, size, line height, letter spacing and readable text width.</p><p><strong>Why is this useful?</strong> It helps you build a correct and predictable page layout.</p><p><strong>How should you study?</strong> Predict the preview result, run the CSS, then change one property.</p><p><strong>Practise:</strong> Set a readable font family, line height and responsive heading size.</p></section>"
+  },
+  {
+    "id": "flexbox",
+    "title": "Flexbox",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Flexbox lays out items along one main axis and provides alignment, justification, wrapping and flexible sizing.",
+    "learningPoints": [
+      "Understand the purpose of Flexbox.",
+      "Identify the CSS properties used in Flexbox.",
+      "Trace the Flexbox rules in the preview and identify their target elements and computed values.",
+      "Arrange the preview items in a wrapping flex row and align them consistently.",
+      "Compare Flexbox at a typical viewport and one interaction or boundary state, then explain the difference."
+    ],
+    "syntax": ".wtech-preview {\n  display: flex;\n  flex-wrap: wrap;\n  align-items: center;\n  justify-content: space-between;\n  gap: 1rem;\n}\n.wtech-preview .sample-card { flex: 1 1 220px; }",
+    "examples": [
+      {
+        "title": "Flexbox - practical example",
+        "code": ".wtech-preview {\n  display: flex;\n  flex-wrap: wrap;\n  align-items: center;\n  justify-content: space-between;\n  gap: 1rem;\n}\n.wtech-preview .sample-card { flex: 1 1 220px; }"
+      }
+    ],
+    "tryCode": ".wtech-preview {\n  display: flex;\n  flex-wrap: wrap;\n  align-items: center;\n  justify-content: space-between;\n  gap: 1rem;\n}\n.wtech-preview .sample-card { flex: 1 1 220px; }",
+    "mistakes": [
+      "Applying Flexbox selectors to elements that do not exist in the preview.",
+      "When styling CSS: Flexbox, change one declaration at a time and inspect the preview.",
+      "Before relying on Flexbox, check browser support and keyboard or accessibility behavior."
+    ],
+    "important": [
+      "Keep the purpose of Flexbox visible in the example.",
+      "For CSS: Flexbox, inspect the result at relevant viewport widths or interaction states.",
+      "Keep the CSS: Flexbox rules focused and avoid unnecessary selector specificity.",
+      "After editing CSS: Flexbox, confirm the preview before changing another rule."
+    ],
+    "quiz": {
+      "question": "Which property makes a flex container wrap its items?",
+      "options": [
+        "flex-wrap",
+        "float",
+        "display: block",
+        "clear"
+      ],
+      "answer": 0,
+      "explanation": "This question checks the core syntax and behavior of Flexbox."
+    },
+    "explanation": "<p><strong>What this means:</strong> Flexbox lays out items along one main axis and provides alignment, justification, wrapping and flexible sizing.</p><p><strong>How to study it:</strong> Read the preview CSS, identify each selector and declaration, then change one value at a time.</p><p><strong>Example:</strong></p><pre><code>.wtech-preview {\n  display: flex;\n  flex-wrap: wrap;\n  align-items: center;\n  justify-content: space-between;\n  gap: 1rem;\n}\n.wtech-preview .sample-card { flex: 1 1 220px; }</code></pre><p><strong>Practice task:</strong> Arrange the preview items in a wrapping flex row and align them consistently.</p><p><strong>Self-check:</strong> Explain the result in your own words and test one normal case plus one edge case.</p>",
+    "practiceTask": "Arrange the preview items in a wrapping flex row and align them consistently.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Flexbox</h3><p><strong>What will you learn?</strong> Flexbox lays out items along one main axis and provides alignment, justification, wrapping and flexible sizing.</p><p><strong>Why is this useful?</strong> It helps you build a correct and predictable page layout.</p><p><strong>How should you study?</strong> Predict the preview result, run the CSS, then change one property.</p><p><strong>Practise:</strong> Arrange the preview items in a wrapping flex row and align them consistently.</p></section>"
+  },
+  {
+    "id": "grid",
+    "title": "CSS Grid",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "CSS Grid creates two-dimensional layouts with named or repeated rows and columns.",
+    "learningPoints": [
+      "Understand the purpose of CSS Grid.",
+      "Identify the CSS properties used in CSS Grid.",
+      "Trace the CSS Grid rules in the preview and identify their target elements and computed values.",
+      "Create a responsive grid with auto-fit columns and a full-width heading.",
+      "Compare CSS Grid at a typical viewport and one interaction or boundary state, then explain the difference."
+    ],
+    "syntax": ".wtech-preview {\n  display: grid;\n  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));\n  gap: 1rem;\n  align-items: start;\n}\n.wtech-preview h1,\n.wtech-preview p { grid-column: 1 / -1; }",
+    "examples": [
+      {
+        "title": "CSS Grid - practical example",
+        "code": ".wtech-preview {\n  display: grid;\n  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));\n  gap: 1rem;\n  align-items: start;\n}\n.wtech-preview h1,\n.wtech-preview p { grid-column: 1 / -1; }"
+      }
+    ],
+    "tryCode": ".wtech-preview {\n  display: grid;\n  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));\n  gap: 1rem;\n  align-items: start;\n}\n.wtech-preview h1,\n.wtech-preview p { grid-column: 1 / -1; }",
+    "mistakes": [
+      "Applying CSS Grid selectors to elements that do not exist in the preview.",
+      "When styling CSS: CSS Grid, change one declaration at a time and inspect the preview.",
+      "Before relying on CSS Grid, check browser support and keyboard or accessibility behavior."
+    ],
+    "important": [
+      "Keep the purpose of CSS Grid visible in the example.",
+      "For CSS: CSS Grid, inspect the result at relevant viewport widths or interaction states.",
+      "Keep the CSS: CSS Grid rules focused and avoid unnecessary selector specificity.",
+      "After editing CSS: CSS Grid, confirm the preview before changing another rule."
+    ],
+    "quiz": {
+      "question": "Which CSS feature creates a two-dimensional row and column layout?",
+      "options": [
+        "CSS Grid",
+        "float layout",
+        "Inline text layout",
+        "position: absolute"
+      ],
+      "answer": 0,
+      "explanation": "This question checks the core syntax and behavior of CSS Grid."
+    },
+    "explanation": "<p><strong>What this means:</strong> CSS Grid creates two-dimensional layouts with named or repeated rows and columns.</p><p><strong>How to study it:</strong> Read the preview CSS, identify each selector and declaration, then change one value at a time.</p><p><strong>Example:</strong></p><pre><code>.wtech-preview {\n  display: grid;\n  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));\n  gap: 1rem;\n  align-items: start;\n}\n.wtech-preview h1,\n.wtech-preview p { grid-column: 1 / -1; }</code></pre><p><strong>Practice task:</strong> Create a responsive grid with auto-fit columns and a full-width heading.</p><p><strong>Self-check:</strong> Explain the result in your own words and test one normal case plus one edge case.</p>",
+    "practiceTask": "Create a responsive grid with auto-fit columns and a full-width heading.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to CSS Grid</h3><p><strong>What will you learn?</strong> CSS Grid creates two-dimensional layouts with named or repeated rows and columns.</p><p><strong>Why is this useful?</strong> It helps you build a correct and predictable page layout.</p><p><strong>How should you study?</strong> Predict the preview result, run the CSS, then change one property.</p><p><strong>Practise:</strong> Create a responsive grid with auto-fit columns and a full-width heading.</p></section>"
+  },
+  {
+    "id": "position",
+    "title": "Positioning and Stacking",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Positioning controls normal flow and lets an element be anchored, fixed or stacked relative to a containing block.",
+    "learningPoints": [
+      "Understand the purpose of Positioning and Stacking.",
+      "Identify the CSS properties used in Positioning and Stacking.",
+      "Trace the Positioning and Stacking rules in the preview and identify their target elements and computed values.",
+      "Position a badge in the top-right corner of the sample card.",
+      "Compare Positioning and Stacking at a typical viewport and one interaction or boundary state, then explain the difference."
+    ],
+    "syntax": ".wtech-preview .sample-card {\n  position: relative;\n  padding-top: 2.5rem;\n}\n.wtech-preview .sample-card::before {\n  content: \"NEW\";\n  position: absolute;\n  top: 12px;\n  right: 12px;\n  padding: 4px 8px;\n  border-radius: 999px;\n  background: #dbeafe;\n}",
+    "examples": [
+      {
+        "title": "Positioning and Stacking - practical example",
+        "code": ".wtech-preview .sample-card {\n  position: relative;\n  padding-top: 2.5rem;\n}\n.wtech-preview .sample-card::before {\n  content: \"NEW\";\n  position: absolute;\n  top: 12px;\n  right: 12px;\n  padding: 4px 8px;\n  border-radius: 999px;\n  background: #dbeafe;\n}"
+      }
+    ],
+    "tryCode": ".wtech-preview .sample-card {\n  position: relative;\n  padding-top: 2.5rem;\n}\n.wtech-preview .sample-card::before {\n  content: \"NEW\";\n  position: absolute;\n  top: 12px;\n  right: 12px;\n  padding: 4px 8px;\n  border-radius: 999px;\n  background: #dbeafe;\n}",
+    "mistakes": [
+      "Applying Positioning and Stacking selectors to elements that do not exist in the preview.",
+      "When styling CSS: Positioning and Stacking, change one declaration at a time and inspect the preview.",
+      "Before relying on Positioning and Stacking, check browser support and keyboard or accessibility behavior."
+    ],
+    "important": [
+      "Keep the purpose of Positioning and Stacking visible in the example.",
+      "For CSS: Positioning and Stacking, inspect the result at relevant viewport widths or interaction states.",
+      "Keep the CSS: Positioning and Stacking rules focused and avoid unnecessary selector specificity.",
+      "After editing CSS: Positioning and Stacking, confirm the preview before changing another rule."
+    ],
+    "quiz": {
+      "question": "Which position value anchors an element relative to its nearest positioned ancestor?",
+      "options": [
+        "absolute",
+        "static",
+        "inherit",
+        "initial"
+      ],
+      "answer": 0,
+      "explanation": "This question checks the core syntax and behavior of Positioning and Stacking."
+    },
+    "explanation": "<p><strong>What this means:</strong> Positioning controls normal flow and lets an element be anchored, fixed or stacked relative to a containing block.</p><p><strong>How to study it:</strong> Read the preview CSS, identify each selector and declaration, then change one value at a time.</p><p><strong>Example:</strong></p><pre><code>.wtech-preview .sample-card {\n  position: relative;\n  padding-top: 2.5rem;\n}\n.wtech-preview .sample-card::before {\n  content: \"NEW\";\n  position: absolute;\n  top: 12px;\n  right: 12px;\n  padding: 4px 8px;\n  border-radius: 999px;\n  background: #dbeafe;\n}</code></pre><p><strong>Practice task:</strong> Position a badge in the top-right corner of the sample card.</p><p><strong>Self-check:</strong> Explain the result in your own words and test one normal case plus one edge case.</p>",
+    "practiceTask": "Position a badge in the top-right corner of the sample card.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Positioning and Stacking</h3><p><strong>What will you learn?</strong> Positioning controls normal flow and lets an element be anchored, fixed or stacked relative to a containing block.</p><p><strong>Why is this useful?</strong> It helps you build a correct and predictable page layout.</p><p><strong>How should you study?</strong> Predict the preview result, run the CSS, then change one property.</p><p><strong>Practise:</strong> Position a badge in the top-right corner of the sample card.</p></section>"
+  },
+  {
+    "id": "responsive",
+    "title": "Responsive Design",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Responsive design adapts layout and typography across viewport widths using media queries and flexible values.",
+    "learningPoints": [
+      "Understand the purpose of Responsive Design.",
+      "Identify the CSS properties used in Responsive Design.",
+      "Trace the Responsive Design rules in the preview and identify their target elements and computed values.",
+      "Change the preview from two columns to one column below 700px.",
+      "Compare Responsive Design at a typical viewport and one interaction or boundary state, then explain the difference."
+    ],
+    "syntax": ".wtech-preview { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }\n@media (max-width: 700px) {\n  .wtech-preview { grid-template-columns: 1fr; }\n  .wtech-preview h1 { font-size: 1.8rem; }\n}",
+    "examples": [
+      {
+        "title": "Responsive Design - practical example",
+        "code": ".wtech-preview { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }\n@media (max-width: 700px) {\n  .wtech-preview { grid-template-columns: 1fr; }\n  .wtech-preview h1 { font-size: 1.8rem; }\n}"
+      }
+    ],
+    "tryCode": ".wtech-preview { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }\n@media (max-width: 700px) {\n  .wtech-preview { grid-template-columns: 1fr; }\n  .wtech-preview h1 { font-size: 1.8rem; }\n}",
+    "mistakes": [
+      "Applying Responsive Design selectors to elements that do not exist in the preview.",
+      "When styling CSS: Responsive Design, change one declaration at a time and inspect the preview.",
+      "Before relying on Responsive Design, check browser support and keyboard or accessibility behavior."
+    ],
+    "important": [
+      "Keep the purpose of Responsive Design visible in the example.",
+      "For CSS: Responsive Design, inspect the result at relevant viewport widths or interaction states.",
+      "Keep the CSS: Responsive Design rules focused and avoid unnecessary selector specificity.",
+      "After editing CSS: Responsive Design, confirm the preview before changing another rule."
+    ],
+    "quiz": {
+      "question": "Which media query applies when the viewport is at most 700px wide?",
+      "options": [
+        "@media (max-width: 700px)",
+        "@media (min-width: 700px)",
+        "@supports (width)",
+        "@container (700px)"
+      ],
+      "answer": 0,
+      "explanation": "This question checks the core syntax and behavior of Responsive Design."
+    },
+    "explanation": "<p><strong>What this means:</strong> Responsive design adapts layout and typography across viewport widths using media queries and flexible values.</p><p><strong>How to study it:</strong> Read the preview CSS, identify each selector and declaration, then change one value at a time.</p><p><strong>Example:</strong></p><pre><code>.wtech-preview { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }\n@media (max-width: 700px) {\n  .wtech-preview { grid-template-columns: 1fr; }\n  .wtech-preview h1 { font-size: 1.8rem; }\n}</code></pre><p><strong>Practice task:</strong> Change the preview from two columns to one column below 700px.</p><p><strong>Self-check:</strong> Explain the result in your own words and test one normal case plus one edge case.</p>",
+    "practiceTask": "Change the preview from two columns to one column below 700px.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Responsive Design</h3><p><strong>What will you learn?</strong> Responsive design adapts layout and typography across viewport widths using media queries and flexible values.</p><p><strong>Why is this useful?</strong> It helps you build a correct and predictable page layout.</p><p><strong>How should you study?</strong> Predict the preview result, run the CSS, then change one property.</p><p><strong>Practise:</strong> Change the preview from two columns to one column below 700px.</p></section>"
+  },
+  {
+    "id": "custom-properties",
+    "title": "Custom Properties",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "CSS custom properties store reusable values and allow component themes to be changed in one place.",
+    "learningPoints": [
+      "Understand the purpose of Custom Properties.",
+      "Identify the CSS properties used in Custom Properties.",
+      "Trace the Custom Properties rules in the preview and identify their target elements and computed values.",
+      "Define theme variables and reuse them for color, padding and radius.",
+      "Compare Custom Properties at a typical viewport and one interaction or boundary state, then explain the difference."
+    ],
+    "syntax": ":root {\n  --lesson-color: #1769e0;\n  --lesson-space: 1.25rem;\n  --lesson-radius: 12px;\n}\n.wtech-preview h1 { color: var(--lesson-color); }\n.wtech-preview .sample-card {\n  padding: var(--lesson-space);\n  border: 2px solid var(--lesson-color);\n  border-radius: var(--lesson-radius);\n}",
+    "examples": [
+      {
+        "title": "Custom Properties - practical example",
+        "code": ":root {\n  --lesson-color: #1769e0;\n  --lesson-space: 1.25rem;\n  --lesson-radius: 12px;\n}\n.wtech-preview h1 { color: var(--lesson-color); }\n.wtech-preview .sample-card {\n  padding: var(--lesson-space);\n  border: 2px solid var(--lesson-color);\n  border-radius: var(--lesson-radius);\n}"
+      }
+    ],
+    "tryCode": ":root {\n  --lesson-color: #1769e0;\n  --lesson-space: 1.25rem;\n  --lesson-radius: 12px;\n}\n.wtech-preview h1 { color: var(--lesson-color); }\n.wtech-preview .sample-card {\n  padding: var(--lesson-space);\n  border: 2px solid var(--lesson-color);\n  border-radius: var(--lesson-radius);\n}",
+    "mistakes": [
+      "Applying Custom Properties selectors to elements that do not exist in the preview.",
+      "When styling CSS: Custom Properties, change one declaration at a time and inspect the preview.",
+      "Before relying on Custom Properties, check browser support and keyboard or accessibility behavior."
+    ],
+    "important": [
+      "Keep the purpose of Custom Properties visible in the example.",
+      "For CSS: Custom Properties, inspect the result at relevant viewport widths or interaction states.",
+      "Keep the CSS: Custom Properties rules focused and avoid unnecessary selector specificity.",
+      "After editing CSS: Custom Properties, confirm the preview before changing another rule."
+    ],
+    "quiz": {
+      "question": "How do you read a custom property named --brand?",
+      "options": [
+        "var(--brand)",
+        "$brand",
+        "@brand",
+        "%brand"
+      ],
+      "answer": 0,
+      "explanation": "This question checks the core syntax and behavior of Custom Properties."
+    },
+    "explanation": "<p><strong>What this means:</strong> CSS custom properties store reusable values and allow component themes to be changed in one place.</p><p><strong>How to study it:</strong> Read the preview CSS, identify each selector and declaration, then change one value at a time.</p><p><strong>Example:</strong></p><pre><code>:root {\n  --lesson-color: #1769e0;\n  --lesson-space: 1.25rem;\n  --lesson-radius: 12px;\n}\n.wtech-preview h1 { color: var(--lesson-color); }\n.wtech-preview .sample-card {\n  padding: var(--lesson-space);\n  border: 2px solid var(--lesson-color);\n  border-radius: var(--lesson-radius);\n}</code></pre><p><strong>Practice task:</strong> Define theme variables and reuse them for color, padding and radius.</p><p><strong>Self-check:</strong> Explain the result in your own words and test one normal case plus one edge case.</p>",
+    "practiceTask": "Define theme variables and reuse them for color, padding and radius.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Custom Properties</h3><p><strong>What will you learn?</strong> CSS custom properties store reusable values and allow component themes to be changed in one place.</p><p><strong>Why is this useful?</strong> It helps you build a correct and predictable page layout.</p><p><strong>How should you study?</strong> Predict the preview result, run the CSS, then change one property.</p><p><strong>Practise:</strong> Define theme variables and reuse them for color, padding and radius.</p></section>"
+  },
+  {
+    "id": "transitions",
+    "title": "Transitions and Motion",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Transitions animate changes between CSS states, while keyframes describe multi-step motion.",
+    "learningPoints": [
+      "Understand the purpose of Transitions and Motion.",
+      "Identify the CSS properties used in Transitions and Motion.",
+      "Trace the Transitions and Motion rules in the preview and identify their target elements and computed values.",
+      "Add a hover transition and disable motion for users who prefer reduced motion.",
+      "Compare Transitions and Motion at a typical viewport and one interaction or boundary state, then explain the difference."
+    ],
+    "syntax": ".wtech-preview .sample-button,\n.wtech-preview .sample-card {\n  transition: transform .25s ease, background-color .25s ease, box-shadow .25s ease;\n}\n.wtech-preview .sample-button:hover {\n  transform: translateY(-4px);\n  background: #dbeafe;\n}\n@media (prefers-reduced-motion: reduce) {\n  .wtech-preview * { transition: none; }\n}",
+    "examples": [
+      {
+        "title": "Transitions and Motion - practical example",
+        "code": ".wtech-preview .sample-button,\n.wtech-preview .sample-card {\n  transition: transform .25s ease, background-color .25s ease, box-shadow .25s ease;\n}\n.wtech-preview .sample-button:hover {\n  transform: translateY(-4px);\n  background: #dbeafe;\n}\n@media (prefers-reduced-motion: reduce) {\n  .wtech-preview * { transition: none; }\n}"
+      }
+    ],
+    "tryCode": ".wtech-preview .sample-button,\n.wtech-preview .sample-card {\n  transition: transform .25s ease, background-color .25s ease, box-shadow .25s ease;\n}\n.wtech-preview .sample-button:hover {\n  transform: translateY(-4px);\n  background: #dbeafe;\n}\n@media (prefers-reduced-motion: reduce) {\n  .wtech-preview * { transition: none; }\n}",
+    "mistakes": [
+      "Applying Transitions and Motion selectors to elements that do not exist in the preview.",
+      "When styling CSS: Transitions and Motion, change one declaration at a time and inspect the preview.",
+      "Before relying on Transitions and Motion, check browser support and keyboard or accessibility behavior."
+    ],
+    "important": [
+      "Keep the purpose of Transitions and Motion visible in the example.",
+      "For CSS: Transitions and Motion, inspect the result at relevant viewport widths or interaction states.",
+      "Keep the CSS: Transitions and Motion rules focused and avoid unnecessary selector specificity.",
+      "After editing CSS: Transitions and Motion, confirm the preview before changing another rule."
+    ],
+    "quiz": {
+      "question": "Which property defines the duration and timing behavior of a hover change?",
+      "options": [
+        "transition",
+        "animation-name",
+        "transform-origin",
+        "pointer-events"
+      ],
+      "answer": 0,
+      "explanation": "This question checks the core syntax and behavior of Transitions and Motion."
+    },
+    "explanation": "<p><strong>What this means:</strong> Transitions animate changes between CSS states, while keyframes describe multi-step motion.</p><p><strong>How to study it:</strong> Read the preview CSS, identify each selector and declaration, then change one value at a time.</p><p><strong>Example:</strong></p><pre><code>.wtech-preview .sample-button,\n.wtech-preview .sample-card {\n  transition: transform .25s ease, background-color .25s ease, box-shadow .25s ease;\n}\n.wtech-preview .sample-button:hover {\n  transform: translateY(-4px);\n  background: #dbeafe;\n}\n@media (prefers-reduced-motion: reduce) {\n  .wtech-preview * { transition: none; }\n}</code></pre><p><strong>Practice task:</strong> Add a hover transition and disable motion for users who prefer reduced motion.</p><p><strong>Self-check:</strong> Explain the result in your own words and test one normal case plus one edge case.</p>",
+    "practiceTask": "Add a hover transition and disable motion for users who prefer reduced motion.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Transitions and Motion</h3><p><strong>What will you learn?</strong> Transitions animate changes between CSS states, while keyframes describe multi-step motion.</p><p><strong>Why is this useful?</strong> It helps you build a correct and predictable page layout.</p><p><strong>How should you study?</strong> Predict the preview result, run the CSS, then change one property.</p><p><strong>Practise:</strong> Add a hover transition and disable motion for users who prefer reduced motion.</p></section>"
+  },
+  {
+    "id": "pseudo",
+    "title": "Pseudo-classes and Pseudo-elements",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Pseudo-classes select states such as hover or focus, while pseudo-elements add or style generated pieces such as ::before and ::after.",
+    "learningPoints": [
+      "Understand the purpose of Pseudo-classes and Pseudo-elements.",
+      "Identify the CSS properties used in Pseudo-classes and Pseudo-elements.",
+      "Trace the Pseudo-classes and Pseudo-elements rules in the preview and identify their target elements and computed values.",
+      "Style keyboard focus and add generated text before the sample card.",
+      "Compare Pseudo-classes and Pseudo-elements at a typical viewport and one interaction or boundary state, then explain the difference."
+    ],
+    "syntax": ".wtech-preview .sample-button:focus-visible {\n  outline: 3px solid #2563eb;\n  outline-offset: 4px;\n}\n.wtech-preview .sample-card::before {\n  content: \"✓ Selected \";\n  color: #166534;\n  font-weight: 700;\n}",
+    "examples": [
+      {
+        "title": "Pseudo-classes and Pseudo-elements - practical example",
+        "code": ".wtech-preview .sample-button:focus-visible {\n  outline: 3px solid #2563eb;\n  outline-offset: 4px;\n}\n.wtech-preview .sample-card::before {\n  content: \"✓ Selected \";\n  color: #166534;\n  font-weight: 700;\n}"
+      }
+    ],
+    "tryCode": ".wtech-preview .sample-button:focus-visible {\n  outline: 3px solid #2563eb;\n  outline-offset: 4px;\n}\n.wtech-preview .sample-card::before {\n  content: \"✓ Selected \";\n  color: #166534;\n  font-weight: 700;\n}",
+    "mistakes": [
+      "Applying Pseudo-classes and Pseudo-elements selectors to elements that do not exist in the preview.",
+      "When styling CSS: Pseudo-classes and Pseudo-elements, change one declaration at a time and inspect the preview.",
+      "Before relying on Pseudo-classes and Pseudo-elements, check browser support and keyboard or accessibility behavior."
+    ],
+    "important": [
+      "Keep the purpose of Pseudo-classes and Pseudo-elements visible in the example.",
+      "For CSS: Pseudo-classes and Pseudo-elements, inspect the result at relevant viewport widths or interaction states.",
+      "Keep the CSS: Pseudo-classes and Pseudo-elements rules focused and avoid unnecessary selector specificity.",
+      "After editing CSS: Pseudo-classes and Pseudo-elements, confirm the preview before changing another rule."
+    ],
+    "quiz": {
+      "question": "Which selector adds a generated element before the content of a card?",
+      "options": [
+        ".card::before",
+        ".card:hover",
+        ".card:first-child",
+        ".card::selection"
+      ],
+      "answer": 0,
+      "explanation": "This question checks the core syntax and behavior of Pseudo-classes and Pseudo-elements."
+    },
+    "explanation": "<p><strong>What this means:</strong> Pseudo-classes select states such as hover or focus, while pseudo-elements add or style generated pieces such as ::before and ::after.</p><p><strong>How to study it:</strong> Read the preview CSS, identify each selector and declaration, then change one value at a time.</p><p><strong>Example:</strong></p><pre><code>.wtech-preview .sample-button:focus-visible {\n  outline: 3px solid #2563eb;\n  outline-offset: 4px;\n}\n.wtech-preview .sample-card::before {\n  content: \"✓ Selected \";\n  color: #166534;\n  font-weight: 700;\n}</code></pre><p><strong>Practice task:</strong> Style keyboard focus and add generated text before the sample card.</p><p><strong>Self-check:</strong> Explain the result in your own words and test one normal case plus one edge case.</p>",
+    "practiceTask": "Style keyboard focus and add generated text before the sample card.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Pseudo-classes and Pseudo-elements</h3><p><strong>What will you learn?</strong> Pseudo-classes select states such as hover or focus, while pseudo-elements add or style generated pieces such as ::before and ::after.</p><p><strong>Why is this useful?</strong> It helps you build a correct and predictable page layout.</p><p><strong>How should you study?</strong> Predict the preview result, run the CSS, then change one property.</p><p><strong>Practise:</strong> Style keyboard focus and add generated text before the sample card.</p></section>"
+  },
+  {
+    "id": "accessibility",
+    "title": "Accessible CSS",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Accessible CSS provides visible keyboard focus, readable contrast, usable target sizes and reduced-motion support.",
+    "learningPoints": [
+      "Understand the purpose of Accessible CSS.",
+      "Identify the CSS properties used in Accessible CSS.",
+      "Trace the Accessible CSS rules in the preview and identify their target elements and computed values.",
+      "Check text contrast, visible focus and touch-target height.",
+      "Compare Accessible CSS at a typical viewport and one interaction or boundary state, then explain the difference."
+    ],
+    "syntax": ".wtech-preview .sample-button,\n.wtech-preview .sample-card {\n  min-height: 44px;\n}\n.wtech-preview .sample-button:focus-visible {\n  outline: 3px solid #0f172a;\n  outline-offset: 3px;\n}\n.wtech-preview { color: #172033; }\n@media (prefers-reduced-motion: reduce) {\n  .wtech-preview * { scroll-behavior: auto; transition: none; animation: none; }\n}",
+    "examples": [
+      {
+        "title": "Accessible CSS - practical example",
+        "code": ".wtech-preview .sample-button,\n.wtech-preview .sample-card {\n  min-height: 44px;\n}\n.wtech-preview .sample-button:focus-visible {\n  outline: 3px solid #0f172a;\n  outline-offset: 3px;\n}\n.wtech-preview { color: #172033; }\n@media (prefers-reduced-motion: reduce) {\n  .wtech-preview * { scroll-behavior: auto; transition: none; animation: none; }\n}"
+      }
+    ],
+    "tryCode": ".wtech-preview .sample-button,\n.wtech-preview .sample-card {\n  min-height: 44px;\n}\n.wtech-preview .sample-button:focus-visible {\n  outline: 3px solid #0f172a;\n  outline-offset: 3px;\n}\n.wtech-preview { color: #172033; }\n@media (prefers-reduced-motion: reduce) {\n  .wtech-preview * { scroll-behavior: auto; transition: none; animation: none; }\n}",
+    "mistakes": [
+      "Applying Accessible CSS selectors to elements that do not exist in the preview.",
+      "When styling CSS: Accessible CSS, change one declaration at a time and inspect the preview.",
+      "Before relying on Accessible CSS, check browser support and keyboard or accessibility behavior."
+    ],
+    "important": [
+      "Keep the purpose of Accessible CSS visible in the example.",
+      "For CSS: Accessible CSS, inspect the result at relevant viewport widths or interaction states.",
+      "Keep the CSS: Accessible CSS rules focused and avoid unnecessary selector specificity.",
+      "After editing CSS: Accessible CSS, confirm the preview before changing another rule."
+    ],
+    "quiz": {
+      "question": "Which keyboard selector provides an accessible focus indicator only for keyboard focus?",
+      "options": [
+        ":focus-visible",
+        ":visited",
+        ":active",
+        ":last-child"
+      ],
+      "answer": 0,
+      "explanation": "This question checks the core syntax and behavior of Accessible CSS."
+    },
+    "explanation": "<p><strong>What this means:</strong> Accessible CSS provides visible keyboard focus, readable contrast, usable target sizes and reduced-motion support.</p><p><strong>How to study it:</strong> Read the preview CSS, identify each selector and declaration, then change one value at a time.</p><p><strong>Example:</strong></p><pre><code>.wtech-preview .sample-button,\n.wtech-preview .sample-card {\n  min-height: 44px;\n}\n.wtech-preview .sample-button:focus-visible {\n  outline: 3px solid #0f172a;\n  outline-offset: 3px;\n}\n.wtech-preview { color: #172033; }\n@media (prefers-reduced-motion: reduce) {\n  .wtech-preview * { scroll-behavior: auto; transition: none; animation: none; }\n}</code></pre><p><strong>Practice task:</strong> Check text contrast, visible focus and touch-target height.</p><p><strong>Self-check:</strong> Explain the result in your own words and test one normal case plus one edge case.</p>",
+    "practiceTask": "Check text contrast, visible focus and touch-target height.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Accessible CSS</h3><p><strong>What will you learn?</strong> Accessible CSS provides visible keyboard focus, readable contrast, usable target sizes and reduced-motion support.</p><p><strong>Why is this useful?</strong> It helps you build a correct and predictable page layout.</p><p><strong>How should you study?</strong> Predict the preview result, run the CSS, then change one property.</p><p><strong>Practise:</strong> Check text contrast, visible focus and touch-target height.</p></section>"
+  },
+  {
+    "id": "architecture",
+    "title": "CSS Architecture",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "CSS architecture uses predictable layers, component boundaries, design tokens and low specificity to keep large stylesheets maintainable.",
+    "learningPoints": [
+      "Understand the purpose of CSS Architecture.",
+      "Identify the CSS properties used in CSS Architecture.",
+      "Trace the CSS Architecture rules in the preview and identify their target elements and computed values.",
+      "Place base tokens and component styles into separate cascade layers.",
+      "Compare CSS Architecture at a typical viewport and one interaction or boundary state, then explain the difference."
+    ],
+    "syntax": "@layer reset, base, components;\n@layer base {\n  :root { --card-pad: 1rem; }\n}\n@layer components {\n  .wtech-preview .sample-card {\n    padding: var(--card-pad);\n    border: 1px solid #94a3b8;\n    border-radius: 10px;\n  }\n}",
+    "examples": [
+      {
+        "title": "CSS Architecture - practical example",
+        "code": "@layer reset, base, components;\n@layer base {\n  :root { --card-pad: 1rem; }\n}\n@layer components {\n  .wtech-preview .sample-card {\n    padding: var(--card-pad);\n    border: 1px solid #94a3b8;\n    border-radius: 10px;\n  }\n}"
+      }
+    ],
+    "tryCode": "@layer reset, base, components;\n@layer base {\n  :root { --card-pad: 1rem; }\n}\n@layer components {\n  .wtech-preview .sample-card {\n    padding: var(--card-pad);\n    border: 1px solid #94a3b8;\n    border-radius: 10px;\n  }\n}",
+    "mistakes": [
+      "Applying CSS Architecture selectors to elements that do not exist in the preview.",
+      "When styling CSS: CSS Architecture, change one declaration at a time and inspect the preview.",
+      "Before relying on CSS Architecture, check browser support and keyboard or accessibility behavior."
+    ],
+    "important": [
+      "Keep the purpose of CSS Architecture visible in the example.",
+      "For CSS: CSS Architecture, inspect the result at relevant viewport widths or interaction states.",
+      "Keep the CSS: CSS Architecture rules focused and avoid unnecessary selector specificity.",
+      "After editing CSS: CSS Architecture, confirm the preview before changing another rule."
+    ],
+    "quiz": {
+      "question": "What is the purpose of @layer in CSS?",
+      "options": [
+        "Control a predictable cascade order between groups of rules.",
+        "Create a JavaScript function.",
+        "Resize an image.",
+        "Select text with a regular expression."
+      ],
+      "answer": 0,
+      "explanation": "This question checks the core syntax and behavior of CSS Architecture."
+    },
+    "explanation": "<p><strong>What this means:</strong> CSS architecture uses predictable layers, component boundaries, design tokens and low specificity to keep large stylesheets maintainable.</p><p><strong>How to study it:</strong> Read the preview CSS, identify each selector and declaration, then change one value at a time.</p><p><strong>Example:</strong></p><pre><code>@layer reset, base, components;\n@layer base {\n  :root { --card-pad: 1rem; }\n}\n@layer components {\n  .wtech-preview .sample-card {\n    padding: var(--card-pad);\n    border: 1px solid #94a3b8;\n    border-radius: 10px;\n  }\n}</code></pre><p><strong>Practice task:</strong> Place base tokens and component styles into separate cascade layers.</p><p><strong>Self-check:</strong> Explain the result in your own words and test one normal case plus one edge case.</p>",
+    "practiceTask": "Place base tokens and component styles into separate cascade layers.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to CSS Architecture</h3><p><strong>What will you learn?</strong> CSS architecture uses predictable layers, component boundaries, design tokens and low specificity to keep large stylesheets maintainable.</p><p><strong>Why is this useful?</strong> It helps you build a correct and predictable page layout.</p><p><strong>How should you study?</strong> Predict the preview result, run the CSS, then change one property.</p><p><strong>Practise:</strong> Place base tokens and component styles into separate cascade layers.</p></section>"
+  },
+  {
+    "id": "container-queries",
+    "title": "Container Queries",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Container queries let reusable components adapt based on the width of their own container rather than only the viewport.",
+    "learningPoints": [
+      "Understand the purpose of Container Queries.",
+      "Identify the CSS properties used in Container Queries.",
+      "Trace the Container Queries rules in the preview and identify their target elements and computed values.",
+      "Name the preview container and make the card change layout at 500px container width.",
+      "Compare Container Queries at a typical viewport and one interaction or boundary state, then explain the difference."
+    ],
+    "syntax": ".wtech-preview {\n  container-type: inline-size;\n  container-name: preview;\n}\n.wtech-preview .sample-card { display: block; }\n@container preview (min-width: 500px) {\n  .wtech-preview .sample-card {\n    display: grid;\n    grid-template-columns: 1fr 1fr;\n    gap: 1rem;\n  }\n}",
+    "examples": [
+      {
+        "title": "Container Queries - practical example",
+        "code": ".wtech-preview {\n  container-type: inline-size;\n  container-name: preview;\n}\n.wtech-preview .sample-card { display: block; }\n@container preview (min-width: 500px) {\n  .wtech-preview .sample-card {\n    display: grid;\n    grid-template-columns: 1fr 1fr;\n    gap: 1rem;\n  }\n}"
+      }
+    ],
+    "tryCode": ".wtech-preview {\n  container-type: inline-size;\n  container-name: preview;\n}\n.wtech-preview .sample-card { display: block; }\n@container preview (min-width: 500px) {\n  .wtech-preview .sample-card {\n    display: grid;\n    grid-template-columns: 1fr 1fr;\n    gap: 1rem;\n  }\n}",
+    "mistakes": [
+      "Applying Container Queries selectors to elements that do not exist in the preview.",
+      "When styling CSS: Container Queries, change one declaration at a time and inspect the preview.",
+      "Before relying on Container Queries, check browser support and keyboard or accessibility behavior."
+    ],
+    "important": [
+      "Keep the purpose of Container Queries visible in the example.",
+      "For CSS: Container Queries, inspect the result at relevant viewport widths or interaction states.",
+      "Keep the CSS: Container Queries rules focused and avoid unnecessary selector specificity.",
+      "After editing CSS: Container Queries, confirm the preview before changing another rule."
+    ],
+    "quiz": {
+      "question": "Which rule responds to the size of a named CSS container?",
+      "options": [
+        "@container",
+        "@media",
+        "@supports",
+        "@keyframes"
+      ],
+      "answer": 0,
+      "explanation": "This question checks the core syntax and behavior of Container Queries."
+    },
+    "explanation": "<p><strong>What this means:</strong> Container queries let reusable components adapt based on the width of their own container rather than only the viewport.</p><p><strong>How to study it:</strong> Read the preview CSS, identify each selector and declaration, then change one value at a time.</p><p><strong>Example:</strong></p><pre><code>.wtech-preview {\n  container-type: inline-size;\n  container-name: preview;\n}\n.wtech-preview .sample-card { display: block; }\n@container preview (min-width: 500px) {\n  .wtech-preview .sample-card {\n    display: grid;\n    grid-template-columns: 1fr 1fr;\n    gap: 1rem;\n  }\n}</code></pre><p><strong>Practice task:</strong> Name the preview container and make the card change layout at 500px container width.</p><p><strong>Self-check:</strong> Explain the result in your own words and test one normal case plus one edge case.</p>",
+    "practiceTask": "Name the preview container and make the card change layout at 500px container width.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Container Queries</h3><p><strong>What will you learn?</strong> Container queries let reusable components adapt based on the width of their own container rather than only the viewport.</p><p><strong>Why is this useful?</strong> It helps you build a correct and predictable page layout.</p><p><strong>How should you study?</strong> Predict the preview result, run the CSS, then change one property.</p><p><strong>Practise:</strong> Name the preview container and make the card change layout at 500px container width.</p></section>"
+  }
+]

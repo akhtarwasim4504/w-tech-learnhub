@@ -1,0 +1,294 @@
+:root {
+  --course-bg: #07111f;
+  --course-panel: #0d1a2b;
+  --course-border: #20334b;
+  --course-accent: #00e5b0;
+  --course-text: #eaf2fb;
+  --course-muted: #9eacbb;
+}
+
+html[data-course],
+html[data-dynamic-course] {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+html[data-course] body,
+html[data-dynamic-course] body {
+  min-width: 0;
+  overflow-x: hidden;
+}
+
+html[data-course] .header,
+html[data-dynamic-course] .header {
+  min-height: 60px;
+}
+
+html[data-course] .html-course-layout,
+html[data-dynamic-course] .html-course-layout {
+  width: 100%;
+  max-width: 1600px;
+  min-width: 0;
+  margin: 0 auto;
+  align-items: start;
+}
+
+html[data-course] .course-sidebar,
+html[data-dynamic-course] .course-sidebar {
+  min-height: 0;
+}
+
+html[data-course] .lesson-content,
+html[data-dynamic-course] .lesson-content {
+  min-width: 0;
+  max-width: 100%;
+}
+
+html[data-course] .lesson-header,
+html[data-course] .learning-card,
+html[data-course] .lesson-box,
+html[data-dynamic-course] .lesson-header,
+html[data-dynamic-course] .learning-card,
+html[data-dynamic-course] .lesson-box {
+  min-width: 0;
+}
+
+html[data-course] .lesson-info,
+html[data-dynamic-course] .lesson-info {
+  flex-wrap: wrap;
+}
+
+html[data-course] .lesson-section,
+html[data-course] .try-yourself,
+html[data-course] .quiz-section,
+html[data-dynamic-course] .lesson-section,
+html[data-dynamic-course] .try-yourself,
+html[data-dynamic-course] .quiz-section {
+  min-width: 0;
+  max-width: 100%;
+}
+
+html[data-course] pre,
+html[data-course] code,
+html[data-course] .syntax-box,
+html[data-course] .code-example,
+html[data-dynamic-course] pre,
+html[data-dynamic-course] code,
+html[data-dynamic-course] .syntax-box,
+html[data-dynamic-course] .code-example {
+  max-width: 100%;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+html[data-course] .editor-wrapper,
+html[data-course] .output-wrapper,
+html[data-dynamic-course] .editor-wrapper,
+html[data-dynamic-course] .output-wrapper {
+  min-width: 0;
+  width: 100%;
+}
+
+html[data-course] #codeEditor,
+html[data-dynamic-course] #codeEditor {
+  min-width: 0;
+  width: 100%;
+  resize: vertical;
+  tab-size: 2;
+}
+
+html[data-course] #codeOutput,
+html[data-dynamic-course] #codeOutput {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+html[data-course] .quiz-question-card,
+html[data-dynamic-course] .quiz-question-card {
+  min-width: 0;
+  width: 100%;
+}
+
+html[data-course] .quiz-options-list,
+html[data-dynamic-course] .quiz-options-list {
+  min-width: 0;
+}
+
+html[data-course] .quiz-option,
+html[data-dynamic-course] .quiz-option {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+html[data-course] .quiz-option-text,
+html[data-dynamic-course] .quiz-option-text {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+html[data-course] .lesson-navigation,
+html[data-dynamic-course] .lesson-navigation {
+  min-width: 0;
+  width: 100%;
+}
+
+@media (max-width: 1050px) {
+  html[data-course] .html-course-layout,
+  html[data-dynamic-course] .html-course-layout {
+    grid-template-columns: 260px minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 760px) {
+  html[data-course] .header,
+  html[data-dynamic-course] .header {
+    height: 60px;
+  }
+
+  html[data-course] .html-course-layout,
+  html[data-dynamic-course] .html-course-layout {
+    display: block;
+    width: 100%;
+  }
+
+  html[data-course] .course-sidebar,
+  html[data-dynamic-course] .course-sidebar {
+    width: min(88vw, 320px);
+  }
+
+  html[data-course] .lesson-content,
+  html[data-dynamic-course] .lesson-content {
+    width: 100%;
+    padding: 18px 16px 32px;
+  }
+
+  html[data-course] .lesson-header,
+  html[data-course] .learning-card,
+  html[data-course] .lesson-box,
+  html[data-dynamic-course] .lesson-header,
+  html[data-dynamic-course] .learning-card,
+  html[data-dynamic-course] .lesson-box {
+    border-radius: 12px;
+  }
+
+  html[data-course] .lesson-header,
+  html[data-dynamic-course] .lesson-header {
+    padding: 20px 16px;
+  }
+
+  html[data-course] .lesson-header h1,
+  html[data-dynamic-course] .lesson-header h1 {
+    font-size: clamp(26px, 8vw, 36px);
+  }
+
+  html[data-course] .lesson-info,
+  html[data-dynamic-course] .lesson-info {
+    gap: 8px;
+  }
+
+  html[data-course] .lesson-box,
+  html[data-dynamic-course] .lesson-box {
+    padding: 16px;
+  }
+
+  html[data-course] .try-header,
+  html[data-course] .editor-toolbar,
+  html[data-course] .output-header,
+  html[data-dynamic-course] .try-header,
+  html[data-dynamic-course] .editor-toolbar,
+  html[data-dynamic-course] .output-header {
+    gap: 8px;
+  }
+
+  html[data-course] .editor-toolbar,
+  html[data-course] .output-header,
+  html[data-dynamic-course] .editor-toolbar,
+  html[data-dynamic-course] .output-header {
+    align-items: center;
+  }
+
+  html[data-course] .editor-actions,
+  html[data-dynamic-course] .editor-actions {
+    flex-wrap: wrap;
+  }
+
+  html[data-course] #codeEditor,
+  html[data-dynamic-course] #codeEditor {
+    min-height: 260px;
+    height: 260px;
+    font-size: 14px;
+  }
+
+  html[data-course] #codeOutput,
+  html[data-dynamic-course] #codeOutput {
+    height: 280px;
+  }
+
+  html[data-course] .quiz-option,
+  html[data-dynamic-course] .quiz-option {
+    align-items: flex-start;
+  }
+
+  html[data-course] .lesson-navigation,
+  html[data-dynamic-course] .lesson-navigation {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+  }
+}
+
+@media (max-width: 480px) {
+  html[data-course] .header,
+  html[data-dynamic-course] .header {
+    padding-inline: 12px;
+  }
+
+  html[data-course] .lesson-content,
+  html[data-dynamic-course] .lesson-content {
+    padding-inline: 10px;
+  }
+
+  html[data-course] .lesson-header h1,
+  html[data-dynamic-course] .lesson-header h1 {
+    font-size: 28px;
+  }
+
+  html[data-course] .lesson-info span,
+  html[data-dynamic-course] .lesson-info span {
+    font-size: 11px;
+  }
+
+  html[data-course] .editor-toolbar,
+  html[data-dynamic-course] .editor-toolbar {
+    align-items: flex-start;
+  }
+
+  html[data-course] .editor-actions,
+  html[data-dynamic-course] .editor-actions {
+    width: 100%;
+  }
+
+  html[data-course] .editor-actions button,
+  html[data-dynamic-course] .editor-actions button {
+    flex: 1 1 auto;
+  }
+
+  html[data-course] .lesson-navigation,
+  html[data-dynamic-course] .lesson-navigation {
+    grid-template-columns: 1fr;
+  }
+
+  html[data-course] .lesson-navigation button,
+  html[data-dynamic-course] .lesson-navigation button {
+    width: 100%;
+  }
+
+  html[data-course] .quiz-button,
+  html[data-dynamic-course] .quiz-button,
+  html[data-course] .complete-button,
+  html[data-dynamic-course] .complete-button {
+    width: 100%;
+  }
+}
+

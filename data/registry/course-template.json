@@ -1,0 +1,39 @@
+[
+  {
+    "id": "introduction",
+    "category": "Getting Started",
+    "title": "Introduction to Your Course",
+    "subtitle": "Write a short summary of what the learner will understand.",
+    "difficulty": "Beginner",
+    "duration": "10 min",
+    "heading": "Introduction",
+    "learningPoints": [
+      "Add the first learning point.",
+      "Add the second learning point.",
+      "Add the third learning point."
+    ],
+    "introduction": "<p>Write the lesson introduction here. You can use simple HTML paragraphs and lists.</p>",
+    "syntax": "Write the syntax or structure here.",
+    "explanation": "<p>Explain the topic step by step here.</p>",
+    "examples": [
+      {
+        "title": "Example 1",
+        "code": "Write an example here."
+      }
+    ],
+    "tryCode": "Write starter code here.",
+    "mistakes": [
+      "Add a common mistake here."
+    ],
+    "important": [
+      "Add an important point here."
+    ],
+    "quiz": {
+      "question": "Write a question here.",
+      "options": ["Option A", "Option B", "Option C", "Option D"],
+      "answer": 0,
+      "explanation": "Explain why the correct answer is right."
+    },
+    "practiceTask": "Write a task for the learner to practise."
+  }
+]

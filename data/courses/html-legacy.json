@@ -1,0 +1,692 @@
+[
+  {
+    "id": "introduction",
+    "title": "HTML Introduction",
+    "content": "<h2>HTML Introduction</h2>\n<p>This lesson explains <strong>HTML Introduction</strong> in simple words.</p>\n<h3>How to study it</h3>\n<ul><li>Read the example.</li><li>Predict the result.</li><li>Run the example.</li><li>Change one small detail and test it again.</li></ul>\n<h3>Example</h3>\n<pre><code>&lt;!DOCTYPE html&gt;\n&lt;html&gt;\n&lt;head&gt;\n    &lt;title&gt;My First Page&lt;/title&gt;\n&lt;/head&gt;\n&lt;body&gt;\n\n    &lt;h1&gt;Hello World&lt;/h1&gt;\n    &lt;p&gt;My first HTML page.&lt;/p&gt;\n\n&lt;/body&gt;\n&lt;/html&gt;</code></pre>\n<h3>Remember</h3>\n<p>Start with the basic example, understand each part, and then add more detail.</p>",
+    "learningPoints": [
+      "Understand what HTML Introduction means.",
+      "Describe the basic rule or process used in HTML Introduction.",
+      "Read the example and explain how each part works.",
+      "Create a small example using HTML Introduction. Change one value and explain what happens.",
+      "Test one normal case and one edge case."
+    ],
+    "mistakes": [
+      "Copying the HTML Introduction example without understanding it.",
+      "Skipping input, syntax, or boundary checks.",
+      "Changing several parts at once when a small test would reveal the cause."
+    ],
+    "important": [
+      "Keep the purpose of HTML Introduction clear.",
+      "Test one normal case and one edge case.",
+      "Read errors carefully and make one small change at a time.",
+      "Use the example as a guide, not as something to copy blindly."
+    ],
+    "practiceTask": "Create a small example using HTML Introduction. Change one value and explain what happens.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML Introduction</h3><p><strong>What will you learn?</strong> In this lesson, you will learn </p><p><strong>Why is this useful?</strong> It helps you understand which method to use, how it works, and where to look when the result is not correct.</p><p><strong>How should you study?</strong> Read the example, predict the result, and run it. Then change one small detail and observe what happens.</p><p><strong>Practise:</strong> Create a small example using HTML Introduction. Change one value and explain what happens.</p></section>",
+    "explanation": "<p><strong>What this means:</strong> </p><p><strong>How to study it:</strong> Find the input, the rule or operation, and the expected result. Change one value or line at a time so you can see what affects the answer.</p><p><strong>Example:</strong></p><pre><code>Read the example, change one value, and test the result.</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create a small example using HTML Introduction. Change one value and explain what happens.</p><p><strong>Self-check:</strong> Explain the example in your own words. Test one normal case and one edge case.</p>"
+  },
+  {
+    "id": "what-is-html",
+    "title": "What is HTML?",
+    "content": "<h2>What is HTML?</h2>\n<p>This lesson explains <strong>What is HTML?</strong> in simple words.</p>\n<h3>How to study it</h3>\n<ul><li>Read the example.</li><li>Predict the result.</li><li>Run the example.</li><li>Change one small detail and test it again.</li></ul>\n<h3>Example</h3>\n<pre><code>&lt;h1&gt;My Website&lt;/h1&gt;\n&lt;p&gt;Welcome to my website.&lt;/p&gt;</code></pre>\n<h3>Remember</h3>\n<p>Start with the basic example, understand each part, and then add more detail.</p>",
+    "learningPoints": [
+      "Understand what What is HTML? means.",
+      "Describe the basic rule or process used in What is HTML?.",
+      "Read the example and explain how each part works.",
+      "Create a small example using What is HTML?. Change one value and explain what happens.",
+      "Test one normal case and one edge case."
+    ],
+    "mistakes": [
+      "Copying the What is HTML? example without understanding it.",
+      "Skipping input, syntax, or boundary checks.",
+      "Changing several parts at once when a small test would reveal the cause."
+    ],
+    "important": [
+      "Keep the purpose of What is HTML? clear.",
+      "Test one normal case and one edge case.",
+      "Read errors carefully and make one small change at a time.",
+      "Use the example as a guide, not as something to copy blindly."
+    ],
+    "practiceTask": "Create a small example using What is HTML?. Change one value and explain what happens.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to What is HTML?</h3><p><strong>What will you learn?</strong> In this lesson, you will learn </p><p><strong>Why is this useful?</strong> It helps you understand which method to use, how it works, and where to look when the result is not correct.</p><p><strong>How should you study?</strong> Read the example, predict the result, and run it. Then change one small detail and observe what happens.</p><p><strong>Practise:</strong> Create a small example using What is HTML?. Change one value and explain what happens.</p></section>",
+    "explanation": "<p><strong>What this means:</strong> </p><p><strong>How to study it:</strong> Find the input, the rule or operation, and the expected result. Change one value or line at a time so you can see what affects the answer.</p><p><strong>Example:</strong></p><pre><code>Read the example, change one value, and test the result.</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create a small example using What is HTML?. Change one value and explain what happens.</p><p><strong>Self-check:</strong> Explain the example in your own words. Test one normal case and one edge case.</p>"
+  },
+  {
+    "id": "editors",
+    "title": "HTML Editors",
+    "content": "<h2>HTML Editors</h2>\n<p>This lesson explains <strong>HTML Editors</strong> in simple words.</p>\n<h3>How to study it</h3>\n<ul><li>Read the example.</li><li>Predict the result.</li><li>Run the example.</li><li>Change one small detail and test it again.</li></ul>\n<h3>Example</h3>\n<pre><code>&lt;!DOCTYPE html&gt;\n&lt;html&gt;\n&lt;body&gt;\n\n&lt;h1&gt;My First Website&lt;/h1&gt;\n\n&lt;/body&gt;\n&lt;/html&gt;</code></pre>\n<h3>Remember</h3>\n<p>Start with the basic example, understand each part, and then add more detail.</p>",
+    "learningPoints": [
+      "Understand what HTML Editors means.",
+      "Describe the basic rule or process used in HTML Editors.",
+      "Read the example and explain how each part works.",
+      "Create a small example using HTML Editors. Change one value and explain what happens.",
+      "Test one normal case and one edge case."
+    ],
+    "mistakes": [
+      "Copying the HTML Editors example without understanding it.",
+      "Skipping input, syntax, or boundary checks.",
+      "Changing several parts at once when a small test would reveal the cause."
+    ],
+    "important": [
+      "Keep the purpose of HTML Editors clear.",
+      "Test one normal case and one edge case.",
+      "Read errors carefully and make one small change at a time.",
+      "Use the example as a guide, not as something to copy blindly."
+    ],
+    "practiceTask": "Create a small example using HTML Editors. Change one value and explain what happens.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML Editors</h3><p><strong>What will you learn?</strong> In this lesson, you will learn </p><p><strong>Why is this useful?</strong> It helps you understand which method to use, how it works, and where to look when the result is not correct.</p><p><strong>How should you study?</strong> Read the example, predict the result, and run it. Then change one small detail and observe what happens.</p><p><strong>Practise:</strong> Create a small example using HTML Editors. Change one value and explain what happens.</p></section>",
+    "explanation": "<p><strong>What this means:</strong> </p><p><strong>How to study it:</strong> Find the input, the rule or operation, and the expected result. Change one value or line at a time so you can see what affects the answer.</p><p><strong>Example:</strong></p><pre><code>Read the example, change one value, and test the result.</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create a small example using HTML Editors. Change one value and explain what happens.</p><p><strong>Self-check:</strong> Explain the example in your own words. Test one normal case and one edge case.</p>"
+  },
+  {
+    "id": "doctype",
+    "title": "HTML Doctype",
+    "content": "<h2>HTML Doctype</h2>\n<p>This lesson explains <strong>HTML Doctype</strong> in simple words.</p>\n<h3>How to study it</h3>\n<ul><li>Read the example.</li><li>Predict the result.</li><li>Run the example.</li><li>Change one small detail and test it again.</li></ul>\n<h3>Example</h3>\n<pre><code>&lt;!DOCTYPE html&gt;</code></pre>\n<h3>Remember</h3>\n<p>Start with the basic example, understand each part, and then add more detail.</p>",
+    "learningPoints": [
+      "Understand what HTML Doctype means.",
+      "Describe the basic rule or process used in HTML Doctype.",
+      "Read the example and explain how each part works.",
+      "Create a small example using HTML Doctype. Change one value and explain what happens.",
+      "Test one normal case and one edge case."
+    ],
+    "mistakes": [
+      "Copying the HTML Doctype example without understanding it.",
+      "Skipping input, syntax, or boundary checks.",
+      "Changing several parts at once when a small test would reveal the cause."
+    ],
+    "important": [
+      "Keep the purpose of HTML Doctype clear.",
+      "Test one normal case and one edge case.",
+      "Read errors carefully and make one small change at a time.",
+      "Use the example as a guide, not as something to copy blindly."
+    ],
+    "practiceTask": "Create a small example using HTML Doctype. Change one value and explain what happens.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML Doctype</h3><p><strong>What will you learn?</strong> In this lesson, you will learn </p><p><strong>Why is this useful?</strong> It helps you understand which method to use, how it works, and where to look when the result is not correct.</p><p><strong>How should you study?</strong> Read the example, predict the result, and run it. Then change one small detail and observe what happens.</p><p><strong>Practise:</strong> Create a small example using HTML Doctype. Change one value and explain what happens.</p></section>",
+    "explanation": "<p><strong>What this means:</strong> </p><p><strong>How to study it:</strong> Find the input, the rule or operation, and the expected result. Change one value or line at a time so you can see what affects the answer.</p><p><strong>Example:</strong></p><pre><code>Read the example, change one value, and test the result.</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create a small example using HTML Doctype. Change one value and explain what happens.</p><p><strong>Self-check:</strong> Explain the example in your own words. Test one normal case and one edge case.</p>"
+  },
+  {
+    "id": "page-structure",
+    "title": "HTML Page Structure",
+    "content": "<h2>HTML Page Structure</h2>\n<p>This lesson explains <strong>HTML Page Structure</strong> in simple words.</p>\n<h3>How to study it</h3>\n<ul><li>Read the example.</li><li>Predict the result.</li><li>Run the example.</li><li>Change one small detail and test it again.</li></ul>\n<h3>Example</h3>\n<pre><code>&lt;!DOCTYPE html&gt;\n\n&lt;html&gt;\n\n&lt;head&gt;\n    &lt;title&gt;My Website&lt;/title&gt;\n&lt;/head&gt;\n\n&lt;body&gt;\n\n    &lt;h1&gt;Welcome&lt;/h1&gt;\n    &lt;p&gt;This is my website.&lt;/p&gt;\n\n&lt;/body&gt;\n\n&lt;/html&gt;</code></pre>\n<h3>Remember</h3>\n<p>Start with the basic example, understand each part, and then add more detail.</p>",
+    "learningPoints": [
+      "Understand what HTML Page Structure means.",
+      "Describe the basic rule or process used in HTML Page Structure.",
+      "Read the example and explain how each part works.",
+      "Create a small example using HTML Page Structure. Change one value and explain what happens.",
+      "Test one normal case and one edge case."
+    ],
+    "mistakes": [
+      "Copying the HTML Page Structure example without understanding it.",
+      "Skipping input, syntax, or boundary checks.",
+      "Changing several parts at once when a small test would reveal the cause."
+    ],
+    "important": [
+      "Keep the purpose of HTML Page Structure clear.",
+      "Test one normal case and one edge case.",
+      "Read errors carefully and make one small change at a time.",
+      "Use the example as a guide, not as something to copy blindly."
+    ],
+    "practiceTask": "Create a small example using HTML Page Structure. Change one value and explain what happens.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML Page Structure</h3><p><strong>What will you learn?</strong> In this lesson, you will learn </p><p><strong>Why is this useful?</strong> It helps you understand which method to use, how it works, and where to look when the result is not correct.</p><p><strong>How should you study?</strong> Read the example, predict the result, and run it. Then change one small detail and observe what happens.</p><p><strong>Practise:</strong> Create a small example using HTML Page Structure. Change one value and explain what happens.</p></section>",
+    "explanation": "<p><strong>What this means:</strong> </p><p><strong>How to study it:</strong> Find the input, the rule or operation, and the expected result. Change one value or line at a time so you can see what affects the answer.</p><p><strong>Example:</strong></p><pre><code>Read the example, change one value, and test the result.</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create a small example using HTML Page Structure. Change one value and explain what happens.</p><p><strong>Self-check:</strong> Explain the example in your own words. Test one normal case and one edge case.</p>"
+  },
+  {
+    "id": "basic",
+    "title": "HTML Basic",
+    "subtitle": "Learn the basic structure",
+    "heading": "HTML Basic",
+    "content": "<h2>HTML Basic</h2>\n<p>This lesson explains <strong>HTML Basic</strong> in simple words.</p>\n<h3>How to study it</h3>\n<ul><li>Read the example.</li><li>Predict the result.</li><li>Run the example.</li><li>Change one small detail and test it again.</li></ul>\n<h3>Example</h3>\n<pre><code>&lt;!DOCTYPE html&gt;\n&lt;html&gt;\n\n&lt;head&gt;\n    &lt;title&gt;My Page&lt;/title&gt;\n&lt;/head&gt;\n\n&lt;body&gt;\n\n    &lt;h1&gt;Hello World&lt;/h1&gt;\n\n&lt;/body&gt;\n\n&lt;/html&gt;</code></pre>\n<h3>Remember</h3>\n<p>Start with the basic example, understand each part, and then add more detail.</p>",
+    "learningPoints": [
+      "Understand what HTML Basic means.",
+      "Describe the basic rule or process used in HTML Basic.",
+      "Read the example and explain how each part works.",
+      "Create a small example using HTML Basic. Change one value and explain what happens.",
+      "Test one normal case and one edge case."
+    ],
+    "mistakes": [
+      "Copying the HTML Basic example without understanding it.",
+      "Skipping input, syntax, or boundary checks.",
+      "Changing several parts at once when a small test would reveal the cause."
+    ],
+    "important": [
+      "Keep the purpose of HTML Basic clear.",
+      "Test one normal case and one edge case.",
+      "Read errors carefully and make one small change at a time.",
+      "Use the example as a guide, not as something to copy blindly."
+    ],
+    "practiceTask": "Create a small example using HTML Basic. Change one value and explain what happens.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML Basic</h3><p><strong>What will you learn?</strong> In this lesson, you will learn learn the basic structure</p><p><strong>Why is this useful?</strong> It helps you understand which method to use, how it works, and where to look when the result is not correct.</p><p><strong>How should you study?</strong> Read the example, predict the result, and run it. Then change one small detail and observe what happens.</p><p><strong>Practise:</strong> Create a small example using HTML Basic. Change one value and explain what happens.</p></section>",
+    "explanation": "<p><strong>What this means:</strong> Learn the basic structure</p><p><strong>How to study it:</strong> Find the input, the rule or operation, and the expected result. Change one value or line at a time so you can see what affects the answer.</p><p><strong>Example:</strong></p><pre><code>Read the example, change one value, and test the result.</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create a small example using HTML Basic. Change one value and explain what happens.</p><p><strong>Self-check:</strong> Explain the example in your own words. Test one normal case and one edge case.</p>"
+  },
+  {
+    "id": "elements",
+    "title": "HTML Elements",
+    "subtitle": "Learn HTML elements",
+    "heading": "HTML Elements",
+    "content": "<h2>HTML Elements</h2>\n<p>This lesson explains <strong>HTML Elements</strong> in simple words.</p>\n<h3>How to study it</h3>\n<ul><li>Read the example.</li><li>Predict the result.</li><li>Run the example.</li><li>Change one small detail and test it again.</li></ul>\n<h3>Example</h3>\n<pre><code>&lt;p&gt;This is a paragraph.&lt;/p&gt;\n\n&lt;h1&gt;This is a heading.&lt;/h1&gt;</code></pre>\n<h3>Remember</h3>\n<p>Start with the basic example, understand each part, and then add more detail.</p>",
+    "learningPoints": [
+      "Understand what HTML Elements means.",
+      "Describe the basic rule or process used in HTML Elements.",
+      "Read the example and explain how each part works.",
+      "Create a small example using HTML Elements. Change one value and explain what happens.",
+      "Test one normal case and one edge case."
+    ],
+    "mistakes": [
+      "Copying the HTML Elements example without understanding it.",
+      "Skipping input, syntax, or boundary checks.",
+      "Changing several parts at once when a small test would reveal the cause."
+    ],
+    "important": [
+      "Keep the purpose of HTML Elements clear.",
+      "Test one normal case and one edge case.",
+      "Read errors carefully and make one small change at a time.",
+      "Use the example as a guide, not as something to copy blindly."
+    ],
+    "practiceTask": "Create a small example using HTML Elements. Change one value and explain what happens.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML Elements</h3><p><strong>What will you learn?</strong> In this lesson, you will learn learn html elements</p><p><strong>Why is this useful?</strong> It helps you understand which method to use, how it works, and where to look when the result is not correct.</p><p><strong>How should you study?</strong> Read the example, predict the result, and run it. Then change one small detail and observe what happens.</p><p><strong>Practise:</strong> Create a small example using HTML Elements. Change one value and explain what happens.</p></section>",
+    "explanation": "<p><strong>What this means:</strong> Learn HTML elements</p><p><strong>How to study it:</strong> Find the input, the rule or operation, and the expected result. Change one value or line at a time so you can see what affects the answer.</p><p><strong>Example:</strong></p><pre><code>Read the example, change one value, and test the result.</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create a small example using HTML Elements. Change one value and explain what happens.</p><p><strong>Self-check:</strong> Explain the example in your own words. Test one normal case and one edge case.</p>"
+  },
+  {
+    "id": "attributes",
+    "title": "HTML Attributes",
+    "subtitle": "Learn HTML attributes",
+    "heading": "HTML Attributes",
+    "content": "<h2>HTML Attributes</h2>\n<p>This lesson explains <strong>HTML Attributes</strong> in simple words.</p>\n<h3>How to study it</h3>\n<ul><li>Read the example.</li><li>Predict the result.</li><li>Run the example.</li><li>Change one small detail and test it again.</li></ul>\n<h3>Example</h3>\n<pre><code>&lt;a href=&quot;https://example.com&quot;&gt;\n    Visit Website\n&lt;/a&gt;</code></pre>\n<h3>Remember</h3>\n<p>Start with the basic example, understand each part, and then add more detail.</p>",
+    "learningPoints": [
+      "Understand what HTML Attributes means.",
+      "Describe the basic rule or process used in HTML Attributes.",
+      "Read the example and explain how each part works.",
+      "Create a small example using HTML Attributes. Change one value and explain what happens.",
+      "Test one normal case and one edge case."
+    ],
+    "mistakes": [
+      "Copying the HTML Attributes example without understanding it.",
+      "Skipping input, syntax, or boundary checks.",
+      "Changing several parts at once when a small test would reveal the cause."
+    ],
+    "important": [
+      "Keep the purpose of HTML Attributes clear.",
+      "Test one normal case and one edge case.",
+      "Read errors carefully and make one small change at a time.",
+      "Use the example as a guide, not as something to copy blindly."
+    ],
+    "practiceTask": "Create a small example using HTML Attributes. Change one value and explain what happens.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML Attributes</h3><p><strong>What will you learn?</strong> In this lesson, you will learn learn html attributes</p><p><strong>Why is this useful?</strong> It helps you understand which method to use, how it works, and where to look when the result is not correct.</p><p><strong>How should you study?</strong> Read the example, predict the result, and run it. Then change one small detail and observe what happens.</p><p><strong>Practise:</strong> Create a small example using HTML Attributes. Change one value and explain what happens.</p></section>",
+    "explanation": "<p><strong>What this means:</strong> Learn HTML attributes</p><p><strong>How to study it:</strong> Find the input, the rule or operation, and the expected result. Change one value or line at a time so you can see what affects the answer.</p><p><strong>Example:</strong></p><pre><code>Read the example, change one value, and test the result.</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create a small example using HTML Attributes. Change one value and explain what happens.</p><p><strong>Self-check:</strong> Explain the example in your own words. Test one normal case and one edge case.</p>"
+  },
+  {
+    "id": "headings",
+    "title": "HTML Headings",
+    "subtitle": "Learn HTML headings",
+    "heading": "HTML Headings",
+    "content": "<h2>HTML Headings</h2>\n<p>This lesson explains <strong>HTML Headings</strong> in simple words.</p>\n<h3>How to study it</h3>\n<ul><li>Read the example.</li><li>Predict the result.</li><li>Run the example.</li><li>Change one small detail and test it again.</li></ul>\n<h3>Example</h3>\n<pre><code>&lt;h1&gt;Heading 1&lt;/h1&gt;\n&lt;h2&gt;Heading 2&lt;/h2&gt;\n&lt;h3&gt;Heading 3&lt;/h3&gt;\n&lt;h4&gt;Heading 4&lt;/h4&gt;\n&lt;h5&gt;Heading 5&lt;/h5&gt;\n&lt;h6&gt;Heading 6&lt;/h6&gt;</code></pre>\n<h3>Remember</h3>\n<p>Start with the basic example, understand each part, and then add more detail.</p>",
+    "learningPoints": [
+      "Understand what HTML Headings means.",
+      "Describe the basic rule or process used in HTML Headings.",
+      "Read the example and explain how each part works.",
+      "Create a small example using HTML Headings. Change one value and explain what happens.",
+      "Test one normal case and one edge case."
+    ],
+    "mistakes": [
+      "Copying the HTML Headings example without understanding it.",
+      "Skipping input, syntax, or boundary checks.",
+      "Changing several parts at once when a small test would reveal the cause."
+    ],
+    "important": [
+      "Keep the purpose of HTML Headings clear.",
+      "Test one normal case and one edge case.",
+      "Read errors carefully and make one small change at a time.",
+      "Use the example as a guide, not as something to copy blindly."
+    ],
+    "practiceTask": "Create a small example using HTML Headings. Change one value and explain what happens.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML Headings</h3><p><strong>What will you learn?</strong> In this lesson, you will learn learn html headings</p><p><strong>Why is this useful?</strong> It helps you understand which method to use, how it works, and where to look when the result is not correct.</p><p><strong>How should you study?</strong> Read the example, predict the result, and run it. Then change one small detail and observe what happens.</p><p><strong>Practise:</strong> Create a small example using HTML Headings. Change one value and explain what happens.</p></section>",
+    "explanation": "<p><strong>What this means:</strong> Learn HTML headings</p><p><strong>How to study it:</strong> Find the input, the rule or operation, and the expected result. Change one value or line at a time so you can see what affects the answer.</p><p><strong>Example:</strong></p><pre><code>Read the example, change one value, and test the result.</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create a small example using HTML Headings. Change one value and explain what happens.</p><p><strong>Self-check:</strong> Explain the example in your own words. Test one normal case and one edge case.</p>"
+  },
+  {
+    "id": "paragraphs",
+    "title": "HTML Paragraphs",
+    "subtitle": "Learn HTML paragraphs",
+    "heading": "HTML Paragraphs",
+    "content": "<h2>HTML Paragraphs</h2>\n<p>This lesson explains <strong>HTML Paragraphs</strong> in simple words.</p>\n<h3>How to study it</h3>\n<ul><li>Read the example.</li><li>Predict the result.</li><li>Run the example.</li><li>Change one small detail and test it again.</li></ul>\n<h3>Example</h3>\n<pre><code>&lt;p&gt;\n    This is my first paragraph.\n&lt;/p&gt;\n\n&lt;p&gt;\n    This is my second paragraph.\n&lt;/p&gt;</code></pre>\n<h3>Remember</h3>\n<p>Start with the basic example, understand each part, and then add more detail.</p>",
+    "learningPoints": [
+      "Understand what HTML Paragraphs means.",
+      "Describe the basic rule or process used in HTML Paragraphs.",
+      "Read the example and explain how each part works.",
+      "Create a small example using HTML Paragraphs. Change one value and explain what happens.",
+      "Test one normal case and one edge case."
+    ],
+    "mistakes": [
+      "Copying the HTML Paragraphs example without understanding it.",
+      "Skipping input, syntax, or boundary checks.",
+      "Changing several parts at once when a small test would reveal the cause."
+    ],
+    "important": [
+      "Keep the purpose of HTML Paragraphs clear.",
+      "Test one normal case and one edge case.",
+      "Read errors carefully and make one small change at a time.",
+      "Use the example as a guide, not as something to copy blindly."
+    ],
+    "practiceTask": "Create a small example using HTML Paragraphs. Change one value and explain what happens.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML Paragraphs</h3><p><strong>What will you learn?</strong> In this lesson, you will learn learn html paragraphs</p><p><strong>Why is this useful?</strong> It helps you understand which method to use, how it works, and where to look when the result is not correct.</p><p><strong>How should you study?</strong> Read the example, predict the result, and run it. Then change one small detail and observe what happens.</p><p><strong>Practise:</strong> Create a small example using HTML Paragraphs. Change one value and explain what happens.</p></section>",
+    "explanation": "<p><strong>What this means:</strong> Learn HTML paragraphs</p><p><strong>How to study it:</strong> Find the input, the rule or operation, and the expected result. Change one value or line at a time so you can see what affects the answer.</p><p><strong>Example:</strong></p><pre><code>Read the example, change one value, and test the result.</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create a small example using HTML Paragraphs. Change one value and explain what happens.</p><p><strong>Self-check:</strong> Explain the example in your own words. Test one normal case and one edge case.</p>"
+  },
+  {
+    "id": "formatting",
+    "title": "HTML Formatting",
+    "subtitle": "Format HTML text",
+    "heading": "HTML Formatting",
+    "content": "<h2>HTML Formatting</h2>\n<p>This lesson explains <strong>HTML Formatting</strong> in simple words.</p>\n<h3>How to study it</h3>\n<ul><li>Read the example.</li><li>Predict the result.</li><li>Run the example.</li><li>Change one small detail and test it again.</li></ul>\n<h3>Example</h3>\n<pre><code>&lt;b&gt;Bold Text&lt;/b&gt;\n\n&lt;strong&gt;Important Text&lt;/strong&gt;\n\n&lt;i&gt;Italic Text&lt;/i&gt;\n\n&lt;em&gt;Emphasized Text&lt;/em&gt;\n\n&lt;mark&gt;Highlighted Text&lt;/mark&gt;\n\n&lt;small&gt;Small Text&lt;/small&gt;</code></pre>\n<h3>Remember</h3>\n<p>Start with the basic example, understand each part, and then add more detail.</p>",
+    "learningPoints": [
+      "Understand what HTML Formatting means.",
+      "Describe the basic rule or process used in HTML Formatting.",
+      "Read the example and explain how each part works.",
+      "Create a small example using HTML Formatting. Change one value and explain what happens.",
+      "Test one normal case and one edge case."
+    ],
+    "mistakes": [
+      "Copying the HTML Formatting example without understanding it.",
+      "Skipping input, syntax, or boundary checks.",
+      "Changing several parts at once when a small test would reveal the cause."
+    ],
+    "important": [
+      "Keep the purpose of HTML Formatting clear.",
+      "Test one normal case and one edge case.",
+      "Read errors carefully and make one small change at a time.",
+      "Use the example as a guide, not as something to copy blindly."
+    ],
+    "practiceTask": "Create a small example using HTML Formatting. Change one value and explain what happens.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML Formatting</h3><p><strong>What will you learn?</strong> In this lesson, you will learn format html text</p><p><strong>Why is this useful?</strong> It helps you understand which method to use, how it works, and where to look when the result is not correct.</p><p><strong>How should you study?</strong> Read the example, predict the result, and run it. Then change one small detail and observe what happens.</p><p><strong>Practise:</strong> Create a small example using HTML Formatting. Change one value and explain what happens.</p></section>",
+    "explanation": "<p><strong>What this means:</strong> Format HTML text</p><p><strong>How to study it:</strong> Find the input, the rule or operation, and the expected result. Change one value or line at a time so you can see what affects the answer.</p><p><strong>Example:</strong></p><pre><code>Read the example, change one value, and test the result.</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create a small example using HTML Formatting. Change one value and explain what happens.</p><p><strong>Self-check:</strong> Explain the example in your own words. Test one normal case and one edge case.</p>"
+  },
+  {
+    "id": "quotations",
+    "title": "HTML Quotations",
+    "subtitle": "Learn quotation elements",
+    "heading": "HTML Quotations",
+    "content": "<h2>HTML Quotations</h2>\n<p>This lesson explains <strong>HTML Quotations</strong> in simple words.</p>\n<h3>How to study it</h3>\n<ul><li>Read the example.</li><li>Predict the result.</li><li>Run the example.</li><li>Change one small detail and test it again.</li></ul>\n<h3>Example</h3>\n<pre><code>&lt;blockquote&gt;\n    This is a block quotation.\n&lt;/blockquote&gt;\n\n&lt;q&gt;\n    This is a short quotation.\n&lt;/q&gt;</code></pre>\n<h3>Remember</h3>\n<p>Start with the basic example, understand each part, and then add more detail.</p>",
+    "learningPoints": [
+      "Understand what HTML Quotations means.",
+      "Describe the basic rule or process used in HTML Quotations.",
+      "Read the example and explain how each part works.",
+      "Create a small example using HTML Quotations. Change one value and explain what happens.",
+      "Test one normal case and one edge case."
+    ],
+    "mistakes": [
+      "Copying the HTML Quotations example without understanding it.",
+      "Skipping input, syntax, or boundary checks.",
+      "Changing several parts at once when a small test would reveal the cause."
+    ],
+    "important": [
+      "Keep the purpose of HTML Quotations clear.",
+      "Test one normal case and one edge case.",
+      "Read errors carefully and make one small change at a time.",
+      "Use the example as a guide, not as something to copy blindly."
+    ],
+    "practiceTask": "Create a small example using HTML Quotations. Change one value and explain what happens.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML Quotations</h3><p><strong>What will you learn?</strong> In this lesson, you will learn learn quotation elements</p><p><strong>Why is this useful?</strong> It helps you understand which method to use, how it works, and where to look when the result is not correct.</p><p><strong>How should you study?</strong> Read the example, predict the result, and run it. Then change one small detail and observe what happens.</p><p><strong>Practise:</strong> Create a small example using HTML Quotations. Change one value and explain what happens.</p></section>",
+    "explanation": "<p><strong>What this means:</strong> Learn quotation elements</p><p><strong>How to study it:</strong> Find the input, the rule or operation, and the expected result. Change one value or line at a time so you can see what affects the answer.</p><p><strong>Example:</strong></p><pre><code>Read the example, change one value, and test the result.</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create a small example using HTML Quotations. Change one value and explain what happens.</p><p><strong>Self-check:</strong> Explain the example in your own words. Test one normal case and one edge case.</p>"
+  },
+  {
+    "id": "links",
+    "title": "HTML Links",
+    "subtitle": "Create links in HTML",
+    "heading": "HTML Links",
+    "content": "<h2>HTML Links</h2>\n<p>This lesson explains <strong>HTML Links</strong> in simple words.</p>\n<h3>How to study it</h3>\n<ul><li>Read the example.</li><li>Predict the result.</li><li>Run the example.</li><li>Change one small detail and test it again.</li></ul>\n<h3>Example</h3>\n<pre><code>&lt;a href=&quot;https://www.google.com&quot;&gt;\n    Open Google\n&lt;/a&gt;</code></pre>\n<h3>Remember</h3>\n<p>Start with the basic example, understand each part, and then add more detail.</p>",
+    "learningPoints": [
+      "Understand what HTML Links means.",
+      "Describe the basic rule or process used in HTML Links.",
+      "Read the example and explain how each part works.",
+      "Create a small example using HTML Links. Change one value and explain what happens.",
+      "Test one normal case and one edge case."
+    ],
+    "mistakes": [
+      "Copying the HTML Links example without understanding it.",
+      "Skipping input, syntax, or boundary checks.",
+      "Changing several parts at once when a small test would reveal the cause."
+    ],
+    "important": [
+      "Keep the purpose of HTML Links clear.",
+      "Test one normal case and one edge case.",
+      "Read errors carefully and make one small change at a time.",
+      "Use the example as a guide, not as something to copy blindly."
+    ],
+    "practiceTask": "Create a small example using HTML Links. Change one value and explain what happens.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML Links</h3><p><strong>What will you learn?</strong> In this lesson, you will learn create links in html</p><p><strong>Why is this useful?</strong> It helps you understand which method to use, how it works, and where to look when the result is not correct.</p><p><strong>How should you study?</strong> Read the example, predict the result, and run it. Then change one small detail and observe what happens.</p><p><strong>Practise:</strong> Create a small example using HTML Links. Change one value and explain what happens.</p></section>",
+    "explanation": "<p><strong>What this means:</strong> Create links in HTML</p><p><strong>How to study it:</strong> Find the input, the rule or operation, and the expected result. Change one value or line at a time so you can see what affects the answer.</p><p><strong>Example:</strong></p><pre><code>Read the example, change one value, and test the result.</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create a small example using HTML Links. Change one value and explain what happens.</p><p><strong>Self-check:</strong> Explain the example in your own words. Test one normal case and one edge case.</p>"
+  },
+  {
+    "id": "images",
+    "title": "HTML Images",
+    "subtitle": "Add images to webpages",
+    "heading": "HTML Images",
+    "content": "<h2>HTML Images</h2>\n<p>This lesson explains <strong>HTML Images</strong> in simple words.</p>\n<h3>How to study it</h3>\n<ul><li>Read the example.</li><li>Predict the result.</li><li>Run the example.</li><li>Change one small detail and test it again.</li></ul>\n<h3>Example</h3>\n<pre><code>&lt;img src=&quot;image.jpg&quot; \n     alt=&quot;My Image&quot; \n     width=&quot;300&quot;&gt;</code></pre>\n<h3>Remember</h3>\n<p>Start with the basic example, understand each part, and then add more detail.</p>",
+    "learningPoints": [
+      "Understand what HTML Images means.",
+      "Describe the basic rule or process used in HTML Images.",
+      "Read the example and explain how each part works.",
+      "Create a small example using HTML Images. Change one value and explain what happens.",
+      "Test one normal case and one edge case."
+    ],
+    "mistakes": [
+      "Copying the HTML Images example without understanding it.",
+      "Skipping input, syntax, or boundary checks.",
+      "Changing several parts at once when a small test would reveal the cause."
+    ],
+    "important": [
+      "Keep the purpose of HTML Images clear.",
+      "Test one normal case and one edge case.",
+      "Read errors carefully and make one small change at a time.",
+      "Use the example as a guide, not as something to copy blindly."
+    ],
+    "practiceTask": "Create a small example using HTML Images. Change one value and explain what happens.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML Images</h3><p><strong>What will you learn?</strong> In this lesson, you will learn add images to webpages</p><p><strong>Why is this useful?</strong> It helps you understand which method to use, how it works, and where to look when the result is not correct.</p><p><strong>How should you study?</strong> Read the example, predict the result, and run it. Then change one small detail and observe what happens.</p><p><strong>Practise:</strong> Create a small example using HTML Images. Change one value and explain what happens.</p></section>",
+    "explanation": "<p><strong>What this means:</strong> Add images to webpages</p><p><strong>How to study it:</strong> Find the input, the rule or operation, and the expected result. Change one value or line at a time so you can see what affects the answer.</p><p><strong>Example:</strong></p><pre><code>Read the example, change one value, and test the result.</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create a small example using HTML Images. Change one value and explain what happens.</p><p><strong>Self-check:</strong> Explain the example in your own words. Test one normal case and one edge case.</p>"
+  },
+  {
+    "id": "image-maps",
+    "title": "HTML Image Maps",
+    "subtitle": "Learn image maps",
+    "heading": "HTML Image Maps",
+    "content": "<h2>HTML Image Maps</h2>\n<p>This lesson explains <strong>HTML Image Maps</strong> in simple words.</p>\n<h3>How to study it</h3>\n<ul><li>Read the example.</li><li>Predict the result.</li><li>Run the example.</li><li>Change one small detail and test it again.</li></ul>\n<h3>Example</h3>\n<pre><code>&lt;img src=&quot;computer.jpg&quot;\n     usemap=&quot;#computer&quot;&gt;\n\n&lt;map name=&quot;computer&quot;&gt;\n\n    &lt;area shape=&quot;rect&quot;\n          coords=&quot;34,44,270,350&quot;\n          href=&quot;computer.html&quot;&gt;\n\n&lt;/map&gt;</code></pre>\n<h3>Remember</h3>\n<p>Start with the basic example, understand each part, and then add more detail.</p>",
+    "learningPoints": [
+      "Understand what HTML Image Maps means.",
+      "Describe the basic rule or process used in HTML Image Maps.",
+      "Read the example and explain how each part works.",
+      "Create a small example using HTML Image Maps. Change one value and explain what happens.",
+      "Test one normal case and one edge case."
+    ],
+    "mistakes": [
+      "Copying the HTML Image Maps example without understanding it.",
+      "Skipping input, syntax, or boundary checks.",
+      "Changing several parts at once when a small test would reveal the cause."
+    ],
+    "important": [
+      "Keep the purpose of HTML Image Maps clear.",
+      "Test one normal case and one edge case.",
+      "Read errors carefully and make one small change at a time.",
+      "Use the example as a guide, not as something to copy blindly."
+    ],
+    "practiceTask": "Create a small example using HTML Image Maps. Change one value and explain what happens.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML Image Maps</h3><p><strong>What will you learn?</strong> In this lesson, you will learn learn image maps</p><p><strong>Why is this useful?</strong> It helps you understand which method to use, how it works, and where to look when the result is not correct.</p><p><strong>How should you study?</strong> Read the example, predict the result, and run it. Then change one small detail and observe what happens.</p><p><strong>Practise:</strong> Create a small example using HTML Image Maps. Change one value and explain what happens.</p></section>",
+    "explanation": "<p><strong>What this means:</strong> Learn image maps</p><p><strong>How to study it:</strong> Find the input, the rule or operation, and the expected result. Change one value or line at a time so you can see what affects the answer.</p><p><strong>Example:</strong></p><pre><code>Read the example, change one value, and test the result.</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create a small example using HTML Image Maps. Change one value and explain what happens.</p><p><strong>Self-check:</strong> Explain the example in your own words. Test one normal case and one edge case.</p>"
+  },
+  {
+    "id": "lists",
+    "title": "HTML Lists",
+    "subtitle": "Learn HTML lists",
+    "heading": "HTML Lists",
+    "content": "<h2>HTML Lists</h2>\n<p>This lesson explains <strong>HTML Lists</strong> in simple words.</p>\n<h3>How to study it</h3>\n<ul><li>Read the example.</li><li>Predict the result.</li><li>Run the example.</li><li>Change one small detail and test it again.</li></ul>\n<h3>Example</h3>\n<pre><code>&lt;h1&gt;Hello World&lt;/h1&gt;</code></pre>\n<h3>Remember</h3>\n<p>Start with the basic example, understand each part, and then add more detail.</p>",
+    "learningPoints": [
+      "Understand what HTML Lists means.",
+      "Describe the basic rule or process used in HTML Lists.",
+      "Read the example and explain how each part works.",
+      "Create a small example using HTML Lists. Change one value and explain what happens.",
+      "Test one normal case and one edge case."
+    ],
+    "mistakes": [
+      "Copying the HTML Lists example without understanding it.",
+      "Skipping input, syntax, or boundary checks.",
+      "Changing several parts at once when a small test would reveal the cause."
+    ],
+    "important": [
+      "Keep the purpose of HTML Lists clear.",
+      "Test one normal case and one edge case.",
+      "Read errors carefully and make one small change at a time.",
+      "Use the example as a guide, not as something to copy blindly."
+    ],
+    "practiceTask": "Create a small example using HTML Lists. Change one value and explain what happens.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML Lists</h3><p><strong>What will you learn?</strong> In this lesson, you will learn learn html lists</p><p><strong>Why is this useful?</strong> It helps you understand which method to use, how it works, and where to look when the result is not correct.</p><p><strong>How should you study?</strong> Read the example, predict the result, and run it. Then change one small detail and observe what happens.</p><p><strong>Practise:</strong> Create a small example using HTML Lists. Change one value and explain what happens.</p></section>",
+    "explanation": "<p><strong>What this means:</strong> Learn HTML lists</p><p><strong>How to study it:</strong> Find the input, the rule or operation, and the expected result. Change one value or line at a time so you can see what affects the answer.</p><p><strong>Example:</strong></p><pre><code>Read the example, change one value, and test the result.</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create a small example using HTML Lists. Change one value and explain what happens.</p><p><strong>Self-check:</strong> Explain the example in your own words. Test one normal case and one edge case.</p>"
+  },
+  {
+    "id": "unordered-list",
+    "title": "Unordered Lists",
+    "subtitle": "Create unordered lists",
+    "heading": "HTML Unordered Lists",
+    "content": "<h2>Unordered Lists</h2>\n<p>This lesson explains <strong>Unordered Lists</strong> in simple words.</p>\n<h3>How to study it</h3>\n<ul><li>Read the example.</li><li>Predict the result.</li><li>Run the example.</li><li>Change one small detail and test it again.</li></ul>\n<h3>Example</h3>\n<pre><code>&lt;ul&gt;\n\n    &lt;li&gt;HTML&lt;/li&gt;\n    &lt;li&gt;CSS&lt;/li&gt;\n    &lt;li&gt;JavaScript&lt;/li&gt;\n\n&lt;/ul&gt;</code></pre>\n<h3>Remember</h3>\n<p>Start with the basic example, understand each part, and then add more detail.</p>",
+    "learningPoints": [
+      "Understand what Unordered Lists means.",
+      "Describe the basic rule or process used in Unordered Lists.",
+      "Read the example and explain how each part works.",
+      "Create a small example using Unordered Lists. Change one value and explain what happens.",
+      "Test one normal case and one edge case."
+    ],
+    "mistakes": [
+      "Copying the Unordered Lists example without understanding it.",
+      "Skipping input, syntax, or boundary checks.",
+      "Changing several parts at once when a small test would reveal the cause."
+    ],
+    "important": [
+      "Keep the purpose of Unordered Lists clear.",
+      "Test one normal case and one edge case.",
+      "Read errors carefully and make one small change at a time.",
+      "Use the example as a guide, not as something to copy blindly."
+    ],
+    "practiceTask": "Create a small example using Unordered Lists. Change one value and explain what happens.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Unordered Lists</h3><p><strong>What will you learn?</strong> In this lesson, you will learn create unordered lists</p><p><strong>Why is this useful?</strong> It helps you understand which method to use, how it works, and where to look when the result is not correct.</p><p><strong>How should you study?</strong> Read the example, predict the result, and run it. Then change one small detail and observe what happens.</p><p><strong>Practise:</strong> Create a small example using Unordered Lists. Change one value and explain what happens.</p></section>",
+    "explanation": "<p><strong>What this means:</strong> Create unordered lists</p><p><strong>How to study it:</strong> Find the input, the rule or operation, and the expected result. Change one value or line at a time so you can see what affects the answer.</p><p><strong>Example:</strong></p><pre><code>Read the example, change one value, and test the result.</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create a small example using Unordered Lists. Change one value and explain what happens.</p><p><strong>Self-check:</strong> Explain the example in your own words. Test one normal case and one edge case.</p>"
+  },
+  {
+    "id": "ordered-list",
+    "title": "Ordered Lists",
+    "subtitle": "Create ordered lists",
+    "heading": "HTML Ordered Lists",
+    "content": "<h2>Ordered Lists</h2>\n<p>This lesson explains <strong>Ordered Lists</strong> in simple words.</p>\n<h3>How to study it</h3>\n<ul><li>Read the example.</li><li>Predict the result.</li><li>Run the example.</li><li>Change one small detail and test it again.</li></ul>\n<h3>Example</h3>\n<pre><code>&lt;ol&gt;\n\n    &lt;li&gt;HTML&lt;/li&gt;\n    &lt;li&gt;CSS&lt;/li&gt;\n    &lt;li&gt;JavaScript&lt;/li&gt;\n\n&lt;/ol&gt;</code></pre>\n<h3>Remember</h3>\n<p>Start with the basic example, understand each part, and then add more detail.</p>",
+    "learningPoints": [
+      "Understand what Ordered Lists means.",
+      "Describe the basic rule or process used in Ordered Lists.",
+      "Read the example and explain how each part works.",
+      "Create a small example using Ordered Lists. Change one value and explain what happens.",
+      "Test one normal case and one edge case."
+    ],
+    "mistakes": [
+      "Copying the Ordered Lists example without understanding it.",
+      "Skipping input, syntax, or boundary checks.",
+      "Changing several parts at once when a small test would reveal the cause."
+    ],
+    "important": [
+      "Keep the purpose of Ordered Lists clear.",
+      "Test one normal case and one edge case.",
+      "Read errors carefully and make one small change at a time.",
+      "Use the example as a guide, not as something to copy blindly."
+    ],
+    "practiceTask": "Create a small example using Ordered Lists. Change one value and explain what happens.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Ordered Lists</h3><p><strong>What will you learn?</strong> In this lesson, you will learn create ordered lists</p><p><strong>Why is this useful?</strong> It helps you understand which method to use, how it works, and where to look when the result is not correct.</p><p><strong>How should you study?</strong> Read the example, predict the result, and run it. Then change one small detail and observe what happens.</p><p><strong>Practise:</strong> Create a small example using Ordered Lists. Change one value and explain what happens.</p></section>",
+    "explanation": "<p><strong>What this means:</strong> Create ordered lists</p><p><strong>How to study it:</strong> Find the input, the rule or operation, and the expected result. Change one value or line at a time so you can see what affects the answer.</p><p><strong>Example:</strong></p><pre><code>Read the example, change one value, and test the result.</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create a small example using Ordered Lists. Change one value and explain what happens.</p><p><strong>Self-check:</strong> Explain the example in your own words. Test one normal case and one edge case.</p>"
+  },
+  {
+    "id": "tables",
+    "title": "HTML Tables",
+    "subtitle": "Create tables",
+    "heading": "HTML Tables",
+    "content": "<h2>HTML Tables</h2>\n<p>This lesson explains <strong>HTML Tables</strong> in simple words.</p>\n<h3>How to study it</h3>\n<ul><li>Read the example.</li><li>Predict the result.</li><li>Run the example.</li><li>Change one small detail and test it again.</li></ul>\n<h3>Example</h3>\n<pre><code>&lt;table&gt;\n\n    &lt;tr&gt;\n        &lt;th&gt;Name&lt;/th&gt;\n        &lt;th&gt;Age&lt;/th&gt;\n    &lt;/tr&gt;\n\n    &lt;tr&gt;\n        &lt;td&gt;Wasim&lt;/td&gt;\n        &lt;td&gt;20&lt;/td&gt;\n    &lt;/tr&gt;\n\n&lt;/table&gt;</code></pre>\n<h3>Remember</h3>\n<p>Start with the basic example, understand each part, and then add more detail.</p>",
+    "learningPoints": [
+      "Understand what HTML Tables means.",
+      "Describe the basic rule or process used in HTML Tables.",
+      "Read the example and explain how each part works.",
+      "Create a small example using HTML Tables. Change one value and explain what happens.",
+      "Test one normal case and one edge case."
+    ],
+    "mistakes": [
+      "Copying the HTML Tables example without understanding it.",
+      "Skipping input, syntax, or boundary checks.",
+      "Changing several parts at once when a small test would reveal the cause."
+    ],
+    "important": [
+      "Keep the purpose of HTML Tables clear.",
+      "Test one normal case and one edge case.",
+      "Read errors carefully and make one small change at a time.",
+      "Use the example as a guide, not as something to copy blindly."
+    ],
+    "practiceTask": "Create a small example using HTML Tables. Change one value and explain what happens.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML Tables</h3><p><strong>What will you learn?</strong> In this lesson, you will learn create tables</p><p><strong>Why is this useful?</strong> It helps you understand which method to use, how it works, and where to look when the result is not correct.</p><p><strong>How should you study?</strong> Read the example, predict the result, and run it. Then change one small detail and observe what happens.</p><p><strong>Practise:</strong> Create a small example using HTML Tables. Change one value and explain what happens.</p></section>",
+    "explanation": "<p><strong>What this means:</strong> Create tables</p><p><strong>How to study it:</strong> Find the input, the rule or operation, and the expected result. Change one value or line at a time so you can see what affects the answer.</p><p><strong>Example:</strong></p><pre><code>Read the example, change one value, and test the result.</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create a small example using HTML Tables. Change one value and explain what happens.</p><p><strong>Self-check:</strong> Explain the example in your own words. Test one normal case and one edge case.</p>"
+  },
+  {
+    "id": "table-borders",
+    "title": "Table Borders",
+    "subtitle": "Add borders to tables",
+    "heading": "HTML Table Borders",
+    "content": "<h2>Table Borders</h2>\n<p>This lesson explains <strong>Table Borders</strong> in simple words.</p>\n<h3>How to study it</h3>\n<ul><li>Read the example.</li><li>Predict the result.</li><li>Run the example.</li><li>Change one small detail and test it again.</li></ul>\n<h3>Example</h3>\n<pre><code>&lt;style&gt;\n\ntable, th, td {\n    border: 1px solid black;\n}\n\n&lt;/style&gt;</code></pre>\n<h3>Remember</h3>\n<p>Start with the basic example, understand each part, and then add more detail.</p>",
+    "learningPoints": [
+      "Understand what Table Borders means.",
+      "Describe the basic rule or process used in Table Borders.",
+      "Read the example and explain how each part works.",
+      "Create a small example using Table Borders. Change one value and explain what happens.",
+      "Test one normal case and one edge case."
+    ],
+    "mistakes": [
+      "Copying the Table Borders example without understanding it.",
+      "Skipping input, syntax, or boundary checks.",
+      "Changing several parts at once when a small test would reveal the cause."
+    ],
+    "important": [
+      "Keep the purpose of Table Borders clear.",
+      "Test one normal case and one edge case.",
+      "Read errors carefully and make one small change at a time.",
+      "Use the example as a guide, not as something to copy blindly."
+    ],
+    "practiceTask": "Create a small example using Table Borders. Change one value and explain what happens.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Table Borders</h3><p><strong>What will you learn?</strong> In this lesson, you will learn add borders to tables</p><p><strong>Why is this useful?</strong> It helps you understand which method to use, how it works, and where to look when the result is not correct.</p><p><strong>How should you study?</strong> Read the example, predict the result, and run it. Then change one small detail and observe what happens.</p><p><strong>Practise:</strong> Create a small example using Table Borders. Change one value and explain what happens.</p></section>",
+    "explanation": "<p><strong>What this means:</strong> Add borders to tables</p><p><strong>How to study it:</strong> Find the input, the rule or operation, and the expected result. Change one value or line at a time so you can see what affects the answer.</p><p><strong>Example:</strong></p><pre><code>Read the example, change one value, and test the result.</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create a small example using Table Borders. Change one value and explain what happens.</p><p><strong>Self-check:</strong> Explain the example in your own words. Test one normal case and one edge case.</p>"
+  },
+  {
+    "id": "forms",
+    "title": "HTML Forms",
+    "subtitle": "Create HTML forms",
+    "heading": "HTML Forms",
+    "content": "<h2>HTML Forms</h2>\n<p>This lesson explains <strong>HTML Forms</strong> in simple words.</p>\n<h3>How to study it</h3>\n<ul><li>Read the example.</li><li>Predict the result.</li><li>Run the example.</li><li>Change one small detail and test it again.</li></ul>\n<h3>Example</h3>\n<pre><code>&lt;form&gt;\n\n    &lt;label&gt;Name:&lt;/label&gt;\n\n    &lt;input type=&quot;text&quot;&gt;\n\n    &lt;button type=&quot;submit&quot;&gt;\n        Submit\n    &lt;/button&gt;\n\n&lt;/form&gt;</code></pre>\n<h3>Remember</h3>\n<p>Start with the basic example, understand each part, and then add more detail.</p>",
+    "learningPoints": [
+      "Understand what HTML Forms means.",
+      "Describe the basic rule or process used in HTML Forms.",
+      "Read the example and explain how each part works.",
+      "Create a small example using HTML Forms. Change one value and explain what happens.",
+      "Test one normal case and one edge case."
+    ],
+    "mistakes": [
+      "Copying the HTML Forms example without understanding it.",
+      "Skipping input, syntax, or boundary checks.",
+      "Changing several parts at once when a small test would reveal the cause."
+    ],
+    "important": [
+      "Keep the purpose of HTML Forms clear.",
+      "Test one normal case and one edge case.",
+      "Read errors carefully and make one small change at a time.",
+      "Use the example as a guide, not as something to copy blindly."
+    ],
+    "practiceTask": "Create a small example using HTML Forms. Change one value and explain what happens.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML Forms</h3><p><strong>What will you learn?</strong> In this lesson, you will learn create html forms</p><p><strong>Why is this useful?</strong> It helps you understand which method to use, how it works, and where to look when the result is not correct.</p><p><strong>How should you study?</strong> Read the example, predict the result, and run it. Then change one small detail and observe what happens.</p><p><strong>Practise:</strong> Create a small example using HTML Forms. Change one value and explain what happens.</p></section>",
+    "explanation": "<p><strong>What this means:</strong> Create HTML forms</p><p><strong>How to study it:</strong> Find the input, the rule or operation, and the expected result. Change one value or line at a time so you can see what affects the answer.</p><p><strong>Example:</strong></p><pre><code>Read the example, change one value, and test the result.</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create a small example using HTML Forms. Change one value and explain what happens.</p><p><strong>Self-check:</strong> Explain the example in your own words. Test one normal case and one edge case.</p>"
+  },
+  {
+    "id": "form-elements",
+    "title": "Form Elements",
+    "subtitle": "Learn form elements",
+    "heading": "HTML Form Elements",
+    "content": "<h2>Form Elements</h2>\n<p>This lesson explains <strong>Form Elements</strong> in simple words.</p>\n<h3>How to study it</h3>\n<ul><li>Read the example.</li><li>Predict the result.</li><li>Run the example.</li><li>Change one small detail and test it again.</li></ul>\n<h3>Example</h3>\n<pre><code>&lt;form&gt;\n\n    &lt;input type=&quot;text&quot;&gt;\n\n    &lt;input type=&quot;email&quot;&gt;\n\n    &lt;input type=&quot;password&quot;&gt;\n\n    &lt;button&gt;\n        Submit\n    &lt;/button&gt;\n\n&lt;/form&gt;</code></pre>\n<h3>Remember</h3>\n<p>Start with the basic example, understand each part, and then add more detail.</p>",
+    "learningPoints": [
+      "Understand what Form Elements means.",
+      "Describe the basic rule or process used in Form Elements.",
+      "Read the example and explain how each part works.",
+      "Create a small example using Form Elements. Change one value and explain what happens.",
+      "Test one normal case and one edge case."
+    ],
+    "mistakes": [
+      "Copying the Form Elements example without understanding it.",
+      "Skipping input, syntax, or boundary checks.",
+      "Changing several parts at once when a small test would reveal the cause."
+    ],
+    "important": [
+      "Keep the purpose of Form Elements clear.",
+      "Test one normal case and one edge case.",
+      "Read errors carefully and make one small change at a time.",
+      "Use the example as a guide, not as something to copy blindly."
+    ],
+    "practiceTask": "Create a small example using Form Elements. Change one value and explain what happens.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Form Elements</h3><p><strong>What will you learn?</strong> In this lesson, you will learn learn form elements</p><p><strong>Why is this useful?</strong> It helps you understand which method to use, how it works, and where to look when the result is not correct.</p><p><strong>How should you study?</strong> Read the example, predict the result, and run it. Then change one small detail and observe what happens.</p><p><strong>Practise:</strong> Create a small example using Form Elements. Change one value and explain what happens.</p></section>",
+    "explanation": "<p><strong>What this means:</strong> Learn form elements</p><p><strong>How to study it:</strong> Find the input, the rule or operation, and the expected result. Change one value or line at a time so you can see what affects the answer.</p><p><strong>Example:</strong></p><pre><code>Read the example, change one value, and test the result.</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create a small example using Form Elements. Change one value and explain what happens.</p><p><strong>Self-check:</strong> Explain the example in your own words. Test one normal case and one edge case.</p>"
+  },
+  {
+    "id": "input-types",
+    "title": "Input Types",
+    "subtitle": "Learn different input types",
+    "heading": "HTML Input Types",
+    "content": "<h2>Input Types</h2>\n<p>This lesson explains <strong>Input Types</strong> in simple words.</p>\n<h3>How to study it</h3>\n<ul><li>Read the example.</li><li>Predict the result.</li><li>Run the example.</li><li>Change one small detail and test it again.</li></ul>\n<h3>Example</h3>\n<pre><code>&lt;input type=&quot;text&quot;&gt;\n\n&lt;input type=&quot;email&quot;&gt;\n\n&lt;input type=&quot;password&quot;&gt;\n\n&lt;input type=&quot;number&quot;&gt;\n\n&lt;input type=&quot;date&quot;&gt;\n\n&lt;input type=&quot;checkbox&quot;&gt;\n\n&lt;input type=&quot;radio&quot;&gt;\n\n&lt;input type=&quot;file&quot;&gt;</code></pre>\n<h3>Remember</h3>\n<p>Start with the basic example, understand each part, and then add more detail.</p>",
+    "learningPoints": [
+      "Understand what Input Types means.",
+      "Describe the basic rule or process used in Input Types.",
+      "Read the example and explain how each part works.",
+      "Create a small example using Input Types. Change one value and explain what happens.",
+      "Test one normal case and one edge case."
+    ],
+    "mistakes": [
+      "Copying the Input Types example without understanding it.",
+      "Skipping input, syntax, or boundary checks.",
+      "Changing several parts at once when a small test would reveal the cause."
+    ],
+    "important": [
+      "Keep the purpose of Input Types clear.",
+      "Test one normal case and one edge case.",
+      "Read errors carefully and make one small change at a time.",
+      "Use the example as a guide, not as something to copy blindly."
+    ],
+    "practiceTask": "Create a small example using Input Types. Change one value and explain what happens.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Input Types</h3><p><strong>What will you learn?</strong> In this lesson, you will learn learn different input types</p><p><strong>Why is this useful?</strong> It helps you understand which method to use, how it works, and where to look when the result is not correct.</p><p><strong>How should you study?</strong> Read the example, predict the result, and run it. Then change one small detail and observe what happens.</p><p><strong>Practise:</strong> Create a small example using Input Types. Change one value and explain what happens.</p></section>",
+    "explanation": "<p><strong>What this means:</strong> Learn different input types</p><p><strong>How to study it:</strong> Find the input, the rule or operation, and the expected result. Change one value or line at a time so you can see what affects the answer.</p><p><strong>Example:</strong></p><pre><code>Read the example, change one value, and test the result.</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create a small example using Input Types. Change one value and explain what happens.</p><p><strong>Self-check:</strong> Explain the example in your own words. Test one normal case and one edge case.</p>"
+  },
+  {
+    "id": "semantic",
+    "title": "Semantic HTML",
+    "subtitle": "Learn semantic elements",
+    "heading": "Semantic HTML",
+    "content": "<h2>Semantic HTML</h2>\n<p>This lesson explains <strong>Semantic HTML</strong> in simple words.</p>\n<h3>How to study it</h3>\n<ul><li>Read the example.</li><li>Predict the result.</li><li>Run the example.</li><li>Change one small detail and test it again.</li></ul>\n<h3>Example</h3>\n<pre><code>&lt;header&gt;\n    Website Header\n&lt;/header&gt;\n\n&lt;nav&gt;\n    Navigation\n&lt;/nav&gt;\n\n&lt;main&gt;\n    Main Content\n&lt;/main&gt;\n\n&lt;footer&gt;\n    Website Footer\n&lt;/footer&gt;</code></pre>\n<h3>Remember</h3>\n<p>Start with the basic example, understand each part, and then add more detail.</p>",
+    "learningPoints": [
+      "Understand what Semantic HTML means.",
+      "Describe the basic rule or process used in Semantic HTML.",
+      "Read the example and explain how each part works.",
+      "Create a small example using Semantic HTML. Change one value and explain what happens.",
+      "Test one normal case and one edge case."
+    ],
+    "mistakes": [
+      "Copying the Semantic HTML example without understanding it.",
+      "Skipping input, syntax, or boundary checks.",
+      "Changing several parts at once when a small test would reveal the cause."
+    ],
+    "important": [
+      "Keep the purpose of Semantic HTML clear.",
+      "Test one normal case and one edge case.",
+      "Read errors carefully and make one small change at a time.",
+      "Use the example as a guide, not as something to copy blindly."
+    ],
+    "practiceTask": "Create a small example using Semantic HTML. Change one value and explain what happens.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Semantic HTML</h3><p><strong>What will you learn?</strong> In this lesson, you will learn learn semantic elements</p><p><strong>Why is this useful?</strong> It helps you understand which method to use, how it works, and where to look when the result is not correct.</p><p><strong>How should you study?</strong> Read the example, predict the result, and run it. Then change one small detail and observe what happens.</p><p><strong>Practise:</strong> Create a small example using Semantic HTML. Change one value and explain what happens.</p></section>",
+    "explanation": "<p><strong>What this means:</strong> Learn semantic elements</p><p><strong>How to study it:</strong> Find the input, the rule or operation, and the expected result. Change one value or line at a time so you can see what affects the answer.</p><p><strong>Example:</strong></p><pre><code>Read the example, change one value, and test the result.</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create a small example using Semantic HTML. Change one value and explain what happens.</p><p><strong>Self-check:</strong> Explain the example in your own words. Test one normal case and one edge case.</p>"
+  },
+  {
+    "id": "header-footer",
+    "title": "Header & Footer",
+    "subtitle": "Create webpage header and footer",
+    "heading": "HTML Header & Footer",
+    "content": "<h2>Header &amp; Footer</h2>\n<p>This lesson explains <strong>Header &amp; Footer</strong> in simple words.</p>\n<h3>How to study it</h3>\n<ul><li>Read the example.</li><li>Predict the result.</li><li>Run the example.</li><li>Change one small detail and test it again.</li></ul>\n<h3>Example</h3>\n<pre><code>&lt;header&gt;\n\n    &lt;h1&gt;My Website&lt;/h1&gt;\n\n&lt;/header&gt;\n\n&lt;main&gt;\n\n    &lt;p&gt;\n        Welcome to my website.\n    &lt;/p&gt;\n\n&lt;/main&gt;\n\n&lt;footer&gt;\n\n    &lt;p&gt;\n        Copyright 2026\n    &lt;/p&gt;\n\n&lt;/footer&gt;</code></pre>\n<h3>Remember</h3>\n<p>Start with the basic example, understand each part, and then add more detail.</p>",
+    "learningPoints": [
+      "Understand what Header & Footer means.",
+      "Describe the basic rule or process used in Header & Footer.",
+      "Read the example and explain how each part works.",
+      "Create a small example using Header & Footer. Change one value and explain what happens.",
+      "Test one normal case and one edge case."
+    ],
+    "mistakes": [
+      "Copying the Header & Footer example without understanding it.",
+      "Skipping input, syntax, or boundary checks.",
+      "Changing several parts at once when a small test would reveal the cause."
+    ],
+    "important": [
+      "Keep the purpose of Header & Footer clear.",
+      "Test one normal case and one edge case.",
+      "Read errors carefully and make one small change at a time.",
+      "Use the example as a guide, not as something to copy blindly."
+    ],
+    "practiceTask": "Create a small example using Header & Footer. Change one value and explain what happens.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Header &amp; Footer</h3><p><strong>What will you learn?</strong> In this lesson, you will learn create webpage header and footer</p><p><strong>Why is this useful?</strong> It helps you understand which method to use, how it works, and where to look when the result is not correct.</p><p><strong>How should you study?</strong> Read the example, predict the result, and run it. Then change one small detail and observe what happens.</p><p><strong>Practise:</strong> Create a small example using Header &amp; Footer. Change one value and explain what happens.</p></section>",
+    "explanation": "<p><strong>What this means:</strong> Create webpage header and footer</p><p><strong>How to study it:</strong> Find the input, the rule or operation, and the expected result. Change one value or line at a time so you can see what affects the answer.</p><p><strong>Example:</strong></p><pre><code>Read the example, change one value, and test the result.</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create a small example using Header &amp; Footer. Change one value and explain what happens.</p><p><strong>Self-check:</strong> Explain the example in your own words. Test one normal case and one edge case.</p>"
+  }
+]

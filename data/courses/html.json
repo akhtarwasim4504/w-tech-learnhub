@@ -1,0 +1,1706 @@
+[
+  {
+    "id": "introduction",
+    "title": "HTML Introduction",
+    "subtitle": "HTML (HyperText Markup Language) is the standard building block used to create and structure web pages. It acts like the skeleton of a website, telling web browsers how to organize and display text, images, and links.",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 10 min",
+    "heading": "Introduction to HTML",
+    "learningPoints": [
+      "Explain the main idea of HTML: HTML Introduction and why it matters.",
+      "Identify the rule that applies to HTML: HTML Introduction and describe when it is useful.",
+      "Trace the HTML: HTML Introduction example and explain what each important part contributes.",
+      "Create a minimal HTML document and identify the document type, head, title, and body.",
+      "Test a typical and an edge case for HTML: HTML Introduction, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML Introduction</h3><p><strong>What will you learn?</strong> In this lesson, you will learn html (hypertext markup language) is the standard building block used to create and structure web pages. it acts like the skeleton of a website, telling web browsers how to organize and display text, images, and links.</p><p><strong>Why is this useful?</strong> This HTML lesson shows how HTML Introduction applies and what its result means.</p><p><strong>How should you study?</strong> For HTML Introduction, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Create a minimal HTML document and identify the document type, head, title, and body.</p></section>",
+    "syntax": "<h1>Hello World</h1>",
+    "explanation": "<p><strong>What this means:</strong> HTML (HyperText Markup Language) is the standard building block used to create and structure web pages. It acts like the skeleton of a website, telling web browsers how to organize and display text, images, and links.</p><p><strong>How to study it:</strong> In this HTML example, identify the input, the HTML Introduction rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>&lt;h1&gt;Hello World&lt;/h1&gt;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create a minimal HTML document and identify the document type, head, title, and body.</p><p><strong>Self-check:</strong> Explain how the HTML Introduction example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Example 1 - Basic Heading",
+        "code": "<!DOCTYPE html>\n<html>\n<head>\n    <title>My First Page</title>\n</head>\n\n<body>\n\n    <h1>Hello World!</h1>\n\n</body>\n</html>"
+      },
+      {
+        "title": "Example 2 - Heading and Paragraph",
+        "code": "<h1>My Website</h1>\n\n<p>Welcome to my website.</p>"
+      }
+    ],
+    "tryCode": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>HTML Introduction</title>\n</head>\n<body>\n\n    <h1>Hello World!</h1>\n\n    <p>Welcome to my first HTML page.</p>\n\n\n</body>\n</html>",
+    "mistakes": [
+      "In the HTML: HTML Introduction example, identify each step before adapting it.",
+      "For HTML: HTML Introduction, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging HTML: HTML Introduction, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use HTML: HTML Introduction for the problem it addresses, and explain why it fits.",
+      "For HTML: HTML Introduction, verify one typical case and one edge case.",
+      "When a test for HTML: HTML Introduction fails, use the error to guide one focused correction.",
+      "Adapt the HTML: HTML Introduction example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of HTML Introduction in HTML?",
+      "options": [
+        "Learn what HTML is and why it is used.",
+        "Understand the role of HTML in web development.",
+        "Understand the purpose of the HTML DOCTYPE declaration.",
+        "Learn how to add inline styles to HTML elements."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of HTML Introduction: HTML (HyperText Markup Language) is the standard building block used to create and structure web pages. It acts like the skeleton of a website, telling web browsers how to organize and display text, images, and links."
+    },
+    "practiceTask": "Create a minimal HTML document and identify the document type, head, title, and body."
+  },
+  {
+    "id": "what-is-html",
+    "title": "What is HTML?",
+    "subtitle": "Understand the role of HTML in web development.",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 8 min",
+    "heading": "What is HTML?",
+    "learningPoints": [
+      "Explain the main idea of HTML: What is HTML? and why it matters.",
+      "Identify the rule that applies to HTML: What is HTML? and describe when it is useful.",
+      "Trace the HTML: What is HTML? example and explain what each important part contributes.",
+      "Write a small page with a heading and paragraph, then inspect its element tree in DevTools.",
+      "Test a typical and an edge case for HTML: What is HTML?, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to What is HTML?</h3><p><strong>What will you learn?</strong> In this lesson, you will learn understand the role of html in web development.</p><p><strong>Why is this useful?</strong> This HTML lesson shows how What is HTML? applies and what its result means.</p><p><strong>How should you study?</strong> For What is HTML?, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Write a small page with a heading and paragraph, then inspect its element tree in DevTools.</p></section>",
+    "syntax": "<tag>Content</tag>",
+    "explanation": "<p><strong>What this means:</strong> Understand the role of HTML in web development.</p><p><strong>How to study it:</strong> In this HTML example, identify the input, the What is HTML? rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>&lt;tag&gt;Content&lt;/tag&gt;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Write a small page with a heading and paragraph, then inspect its element tree in DevTools.</p><p><strong>Self-check:</strong> Explain how the What is HTML? example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Paragraph",
+        "code": "<p>This is my paragraph.</p>"
+      },
+      {
+        "title": "Heading",
+        "code": "<h1>This is my heading</h1>"
+      }
+    ],
+    "tryCode": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>What is HTML?</title>\n</head>\n<body>\n\n    <h1>My Website</h1>\n\n    <p>HTML creates webpage structure.</p>\n\n\n</body>\n</html>",
+    "mistakes": [
+      "In the HTML: What is HTML? example, identify each step before adapting it.",
+      "For HTML: What is HTML?, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging HTML: What is HTML?, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use HTML: What is HTML? for the problem it addresses, and explain why it fits.",
+      "For HTML: What is HTML?, verify one typical case and one edge case.",
+      "When a test for HTML: What is HTML? fails, use the error to guide one focused correction.",
+      "Adapt the HTML: What is HTML? example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of What is HTML? in HTML?",
+      "options": [
+        "Understand the basic structure of an HTML document.",
+        "Use elements by meaning so browsers, search engines, and assistive technology understand page structure.",
+        "A section groups a thematic part of a page and normally has a heading; use div for styling-only groups.",
+        "Understand the role of HTML in web development."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of What is HTML?: Understand the role of HTML in web development."
+    },
+    "practiceTask": "Write a small page with a heading and paragraph, then inspect its element tree in DevTools."
+  },
+  {
+    "id": "editors",
+    "title": "HTML Editors",
+    "subtitle": "Learn how to write and edit HTML code.",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 7 min",
+    "heading": "HTML Editors",
+    "learningPoints": [
+      "Explain the main idea of HTML: HTML Editors and why it matters.",
+      "Identify the rule that applies to HTML: HTML Editors and describe when it is useful.",
+      "Trace the HTML: HTML Editors example and explain what each important part contributes.",
+      "Create and save an HTML file, open it in a browser, and confirm that edits appear after refresh.",
+      "Test a typical and an edge case for HTML: HTML Editors, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML Editors</h3><p><strong>What will you learn?</strong> In this lesson, you will learn learn how to write and edit html code.</p><p><strong>Why is this useful?</strong> This HTML lesson shows how HTML Editors applies and what its result means.</p><p><strong>How should you study?</strong> For HTML Editors, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Create and save an HTML file, open it in a browser, and confirm that edits appear after refresh.</p></section>",
+    "syntax": "<!DOCTYPE html>\n<html>\n<body>\n\n</body>\n</html>",
+    "explanation": "<p><strong>What this means:</strong> Learn how to write and edit HTML code.</p><p><strong>How to study it:</strong> In this HTML example, identify the input, the HTML Editors rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>&lt;!DOCTYPE html&gt;\n&lt;html&gt;\n&lt;body&gt;\n\n&lt;/body&gt;\n&lt;/html&gt;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create and save an HTML file, open it in a browser, and confirm that edits appear after refresh.</p><p><strong>Self-check:</strong> Explain how the HTML Editors example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Simple HTML File",
+        "code": "<!DOCTYPE html>\n\n<html>\n\n<body>\n\n    <h1>My Website</h1>\n\n</body>\n\n</html>"
+      }
+    ],
+    "tryCode": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>HTML Editors</title>\n</head>\n<body>\n\n    <h1>My First Website</h1>\n\n    <p>I am learning HTML.</p>\n\n\n</body>\n</html>",
+    "mistakes": [
+      "In the HTML: HTML Editors example, identify each step before adapting it.",
+      "For HTML: HTML Editors, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging HTML: HTML Editors, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use HTML: HTML Editors for the problem it addresses, and explain why it fits.",
+      "For HTML: HTML Editors, verify one typical case and one edge case.",
+      "When a test for HTML: HTML Editors fails, use the error to guide one focused correction.",
+      "Adapt the HTML: HTML Editors example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of HTML Editors in HTML?",
+      "options": [
+        "Article is self-contained content that could be reused or distributed independently, such as a post or news story.",
+        "Character references display reserved characters. Use UTF-8 for ordinary text.",
+        "Learn how to write and edit HTML code.",
+        "Learn how to write comments in HTML."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of HTML Editors: Learn how to write and edit HTML code."
+    },
+    "practiceTask": "Create and save an HTML file, open it in a browser, and confirm that edits appear after refresh."
+  },
+  {
+    "id": "doctype",
+    "title": "HTML DOCTYPE",
+    "subtitle": "Understand the purpose of the HTML DOCTYPE declaration.",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 5 min",
+    "heading": "HTML DOCTYPE",
+    "learningPoints": [
+      "Explain the main idea of HTML: HTML DOCTYPE and why it matters.",
+      "Identify the rule that applies to HTML: HTML DOCTYPE and describe when it is useful.",
+      "Trace the HTML: HTML DOCTYPE example and explain what each important part contributes.",
+      "Add the HTML5 doctype at the beginning of a document and compare standards-mode behavior.",
+      "Test a typical and an edge case for HTML: HTML DOCTYPE, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML DOCTYPE</h3><p><strong>What will you learn?</strong> In this lesson, you will learn understand the purpose of the html doctype declaration.</p><p><strong>Why is this useful?</strong> This HTML lesson shows how HTML DOCTYPE applies and what its result means.</p><p><strong>How should you study?</strong> For HTML DOCTYPE, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Add the HTML5 doctype at the beginning of a document and compare standards-mode behavior.</p></section>",
+    "syntax": "<!DOCTYPE html>",
+    "explanation": "<p><strong>What this means:</strong> Understand the purpose of the HTML DOCTYPE declaration.</p><p><strong>How to study it:</strong> In this HTML example, identify the input, the HTML DOCTYPE rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>&lt;!DOCTYPE html&gt;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Add the HTML5 doctype at the beginning of a document and compare standards-mode behavior.</p><p><strong>Self-check:</strong> Explain how the HTML DOCTYPE example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "HTML5 DOCTYPE",
+        "code": "<!DOCTYPE html>\n\n<html>\n\n<body>\n\n    <h1>Hello</h1>\n\n</body>\n\n</html>"
+      }
+    ],
+    "tryCode": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>HTML DOCTYPE</title>\n</head>\n<body>\n\n    <h1>HTML5 Page</h1>\n\n    <p>This page uses HTML5.</p>\n\n\n</body>\n</html>",
+    "mistakes": [
+      "In the HTML: HTML DOCTYPE example, identify each step before adapting it.",
+      "For HTML: HTML DOCTYPE, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging HTML: HTML DOCTYPE, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use HTML: HTML DOCTYPE for the problem it addresses, and explain why it fits.",
+      "For HTML: HTML DOCTYPE, verify one typical case and one edge case.",
+      "When a test for HTML: HTML DOCTYPE fails, use the error to guide one focused correction.",
+      "Adapt the HTML: HTML DOCTYPE example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of HTML DOCTYPE in HTML?",
+      "options": [
+        "Geolocation requires user permission and a secure context. Handle denial and request location only when needed. This is a JavaScript API.",
+        "Understand the purpose of the HTML DOCTYPE declaration.",
+        "Use footer for authorship, related links, or contact details for its nearest page or section.",
+        "Iframes embed another browsing context. Give one a title, restrict capabilities with sandbox when possible, and lazy-load below-the-fold embeds."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of HTML DOCTYPE: Understand the purpose of the HTML DOCTYPE declaration."
+    },
+    "practiceTask": "Add the HTML5 doctype at the beginning of a document and compare standards-mode behavior."
+  },
+  {
+    "id": "page-structure",
+    "title": "HTML Page Structure",
+    "subtitle": "Understand the basic structure of an HTML document.",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 10 min",
+    "heading": "HTML Page Structure",
+    "learningPoints": [
+      "Explain the main idea of HTML: HTML Page Structure and why it matters.",
+      "Identify the rule that applies to HTML: HTML Page Structure and describe when it is useful.",
+      "Trace the HTML: HTML Page Structure example and explain what each important part contributes.",
+      "Build a page with head metadata and semantic body sections, then validate the nesting.",
+      "Test a typical and an edge case for HTML: HTML Page Structure, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML Page Structure</h3><p><strong>What will you learn?</strong> In this lesson, you will learn understand the basic structure of an html document.</p><p><strong>Why is this useful?</strong> This HTML lesson shows how HTML Page Structure applies and what its result means.</p><p><strong>How should you study?</strong> For HTML Page Structure, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a page with head metadata and semantic body sections, then validate the nesting.</p></section>",
+    "syntax": "<!DOCTYPE html>\n\n<html>\n\n<head>\n\n    <title>Page Title</title>\n\n</head>\n\n<body>\n\n    Page Content\n\n</body>\n\n</html>",
+    "explanation": "<p><strong>What this means:</strong> Understand the basic structure of an HTML document.</p><p><strong>How to study it:</strong> In this HTML example, identify the input, the HTML Page Structure rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>&lt;!DOCTYPE html&gt;\n\n&lt;html&gt;\n\n&lt;head&gt;\n\n    &lt;title&gt;Page Title&lt;/title&gt;\n\n&lt;/head&gt;\n\n&lt;body&gt;\n\n    Page Content\n\n&lt;/body&gt;\n\n&lt;/html&gt;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a page with head metadata and semantic body sections, then validate the nesting.</p><p><strong>Self-check:</strong> Explain how the HTML Page Structure example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Complete HTML Structure",
+        "code": "<!DOCTYPE html>\n\n<html>\n\n<head>\n\n    <title>My Website</title>\n\n</head>\n\n<body>\n\n    <h1>Welcome</h1>\n\n    <p>This is my website.</p>\n\n</body>\n\n</html>"
+      }
+    ],
+    "tryCode": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>HTML Page Structure</title>\n</head>\n<body>\n\n    <h1>Welcome to My Website</h1>\n\n    <p>I am learning HTML.</p>\n\n\n</body>\n</html>",
+    "mistakes": [
+      "In the HTML: HTML Page Structure example, identify each step before adapting it.",
+      "For HTML: HTML Page Structure, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging HTML: HTML Page Structure, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use HTML: HTML Page Structure for the problem it addresses, and explain why it fits.",
+      "For HTML: HTML Page Structure, verify one typical case and one edge case.",
+      "When a test for HTML: HTML Page Structure fails, use the error to guide one focused correction.",
+      "Adapt the HTML: HTML Page Structure example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of HTML Page Structure in HTML?",
+      "options": [
+        "Understand the basic structure of an HTML document.",
+        "Article is self-contained content that could be reused or distributed independently, such as a post or news story.",
+        "Canvas is a script-driven bitmap drawing surface. Provide fallback text and an accessible description.",
+        "Picture selects alternate image sources. Keep img as fallback; its alt text describes the displayed image."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of HTML Page Structure: Understand the basic structure of an HTML document."
+    },
+    "practiceTask": "Build a page with head metadata and semantic body sections, then validate the nesting."
+  },
+  {
+    "id": "styles",
+    "title": "HTML Styles",
+    "subtitle": "Learn how to add inline styles to HTML elements.",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 10 min",
+    "heading": "HTML Styles",
+    "learningPoints": [
+      "Explain the main idea of HTML: HTML Styles and why it matters.",
+      "Identify the rule that applies to HTML: HTML Styles and describe when it is useful.",
+      "Trace the HTML: HTML Styles example and explain what each important part contributes.",
+      "Apply a small inline or linked style and identify which approach is more maintainable.",
+      "Test a typical and an edge case for HTML: HTML Styles, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML Styles</h3><p><strong>What will you learn?</strong> In this lesson, you will learn learn how to add inline styles to html elements.</p><p><strong>Why is this useful?</strong> This HTML lesson shows how HTML Styles applies and what its result means.</p><p><strong>How should you study?</strong> For HTML Styles, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Apply a small inline or linked style and identify which approach is more maintainable.</p></section>",
+    "syntax": "<tag style=\"property:value;\">Content</tag>",
+    "explanation": "<p><strong>What this means:</strong> Learn how to add inline styles to HTML elements.</p><p><strong>How to study it:</strong> In this HTML example, identify the input, the HTML Styles rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>&lt;tag style=&quot;property:value;&quot;&gt;Content&lt;/tag&gt;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Apply a small inline or linked style and identify which approach is more maintainable.</p><p><strong>Self-check:</strong> Explain how the HTML Styles example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Text Color",
+        "code": "<h1 style=\"color:red;\">\n    Red Heading\n</h1>"
+      },
+      {
+        "title": "Background Color",
+        "code": "<p style=\"background-color:yellow;\">\n    Yellow Background\n</p>"
+      },
+      {
+        "title": "Font Size",
+        "code": "<p style=\"font-size:25px;\">\n    Large Text\n</p>"
+      }
+    ],
+    "tryCode": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>HTML Styles</title>\n</head>\n<body>\n\n    <h1 style=\"color:blue;\">\n        My Blue Heading\n    </h1>\n\n    <p style=\"color:red;\">\n        This is red text.\n    </p>\n\n    <p style=\"font-size:25px;\">\n        Large paragraph.\n    </p>\n\n\n</body>\n</html>",
+    "mistakes": [
+      "In the HTML: HTML Styles example, identify each step before adapting it.",
+      "For HTML: HTML Styles, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging HTML: HTML Styles, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use HTML: HTML Styles for the problem it addresses, and explain why it fits.",
+      "For HTML: HTML Styles, verify one typical case and one edge case.",
+      "When a test for HTML: HTML Styles fails, use the error to guide one focused correction.",
+      "Adapt the HTML: HTML Styles example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of HTML Styles in HTML?",
+      "options": [
+        "Responsive markup can offer image variants; CSS controls layout and responsive design.",
+        "A worker runs JavaScript off the main thread and exchanges messages; it cannot manipulate the DOM directly.",
+        "Learn how to write and edit HTML code.",
+        "Learn how to add inline styles to HTML elements."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of HTML Styles: Learn how to add inline styles to HTML elements."
+    },
+    "practiceTask": "Apply a small inline or linked style and identify which approach is more maintainable."
+  },
+  {
+    "id": "colors",
+    "title": "HTML Colors",
+    "subtitle": "Learn how to use colors in HTML.",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 10 min",
+    "heading": "HTML Colors",
+    "learningPoints": [
+      "Explain the main idea of HTML: HTML Colors and why it matters.",
+      "Identify the rule that applies to HTML: HTML Colors and describe when it is useful.",
+      "Trace the HTML: HTML Colors example and explain what each important part contributes.",
+      "Use readable foreground/background colors and check contrast for body text.",
+      "Test a typical and an edge case for HTML: HTML Colors, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML Colors</h3><p><strong>What will you learn?</strong> In this lesson, you will learn learn how to use colors in html.</p><p><strong>Why is this useful?</strong> This HTML lesson shows how HTML Colors applies and what its result means.</p><p><strong>How should you study?</strong> For HTML Colors, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Use readable foreground/background colors and check contrast for body text.</p></section>",
+    "syntax": "style=\"color:red;\"",
+    "explanation": "<p><strong>What this means:</strong> Learn how to use colors in HTML.</p><p><strong>How to study it:</strong> In this HTML example, identify the input, the HTML Colors rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>style=&quot;color:red;&quot;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Use readable foreground/background colors and check contrast for body text.</p><p><strong>Self-check:</strong> Explain how the HTML Colors example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Color Name",
+        "code": "<h1 style=\"color:blue;\">\n    Blue Heading\n</h1>"
+      },
+      {
+        "title": "HEX Color",
+        "code": "<p style=\"color:#ff0000;\">\n    Red Text\n</p>"
+      }
+    ],
+    "tryCode": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>HTML Colors</title>\n</head>\n<body>\n\n    <h1 style=\"color:green;\">\n        Green Heading\n    </h1>\n\n    <p style=\"color:#ff0000;\">\n        Red Paragraph\n    </p>\n\n    <p style=\"background-color:yellow;\">\n        Yellow Background\n    </p>\n\n\n</body>\n</html>",
+    "mistakes": [
+      "In the HTML: HTML Colors example, identify each step before adapting it.",
+      "For HTML: HTML Colors, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging HTML: HTML Colors, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use HTML: HTML Colors for the problem it addresses, and explain why it fits.",
+      "For HTML: HTML Colors, verify one typical case and one edge case.",
+      "When a test for HTML: HTML Colors fails, use the error to guide one focused correction.",
+      "Adapt the HTML: HTML Colors example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of HTML Colors in HTML?",
+      "options": [
+        "Picture selects alternate image sources. Keep img as fallback; its alt text describes the displayed image.",
+        "Use footer for authorship, related links, or contact details for its nearest page or section.",
+        "Learn how to use colors in HTML.",
+        "Character references display reserved characters. Use UTF-8 for ordinary text."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of HTML Colors: Learn how to use colors in HTML."
+    },
+    "practiceTask": "Use readable foreground/background colors and check contrast for body text."
+  },
+  {
+    "id": "comments",
+    "title": "HTML Comments",
+    "subtitle": "Learn how to write comments in HTML.",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 5 min",
+    "heading": "HTML Comments",
+    "learningPoints": [
+      "Explain the main idea of HTML: HTML Comments and why it matters.",
+      "Identify the rule that applies to HTML: HTML Comments and describe when it is useful.",
+      "Trace the HTML: HTML Comments example and explain what each important part contributes.",
+      "Add a comment explaining a non-obvious section without placing sensitive information in it.",
+      "Test a typical and an edge case for HTML: HTML Comments, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML Comments</h3><p><strong>What will you learn?</strong> In this lesson, you will learn learn how to write comments in html.</p><p><strong>Why is this useful?</strong> This HTML lesson shows how HTML Comments applies and what its result means.</p><p><strong>How should you study?</strong> For HTML Comments, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Add a comment explaining a non-obvious section without placing sensitive information in it.</p></section>",
+    "syntax": "<!-- Your comment here -->",
+    "explanation": "<p><strong>What this means:</strong> Learn how to write comments in HTML.</p><p><strong>How to study it:</strong> In this HTML example, identify the input, the HTML Comments rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>&lt;!-- Your comment here --&gt;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Add a comment explaining a non-obvious section without placing sensitive information in it.</p><p><strong>Self-check:</strong> Explain how the HTML Comments example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Simple Comment",
+        "code": "<!-- This is a comment -->\n\n<h1>Hello World</h1>"
+      },
+      {
+        "title": "Section Comment",
+        "code": "<!-- Header Section -->\n\n<header>\n\n    <h1>My Website</h1>\n\n</header>"
+      }
+    ],
+    "tryCode": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>HTML Comments</title>\n</head>\n<body>\n\n    <!-- Main Heading -->\n\n    <h1>My Website</h1>\n\n    <!-- Paragraph -->\n\n    <p>Welcome to my website.</p>\n\n\n</body>\n</html>",
+    "mistakes": [
+      "In the HTML: HTML Comments example, identify each step before adapting it.",
+      "For HTML: HTML Comments, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging HTML: HTML Comments, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use HTML: HTML Comments for the problem it addresses, and explain why it fits.",
+      "For HTML: HTML Comments, verify one typical case and one edge case.",
+      "When a test for HTML: HTML Comments fails, use the error to guide one focused correction.",
+      "Adapt the HTML: HTML Comments example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of HTML Comments in HTML?",
+      "options": [
+        "The viewport meta tag maps the mobile layout viewport to device width. Do not disable zoom.",
+        "Learn how to write comments in HTML.",
+        "Declare UTF-8 early in the document head and save the file using the same encoding.",
+        "Learn what HTML is and why it is used."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of HTML Comments: Learn how to write comments in HTML."
+    },
+    "practiceTask": "Add a comment explaining a non-obvious section without placing sensitive information in it."
+  },
+  {
+    "id": "semantic",
+    "title": "Semantic HTML",
+    "subtitle": "Use elements by meaning so browsers, search engines, and assistive technology understand page structure.",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 15 min",
+    "heading": "Semantic HTML",
+    "learningPoints": [
+      "Explain the main idea of HTML: Semantic HTML and why it matters.",
+      "Identify the rule that applies to HTML: Semantic HTML and describe when it is useful.",
+      "Trace the HTML: Semantic HTML example and explain what each important part contributes.",
+      "Replace generic containers with meaningful header, nav, main, section, and footer elements.",
+      "Test a typical and an edge case for HTML: Semantic HTML, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Semantic HTML</h3><p><strong>What will you learn?</strong> In this lesson, you will learn use elements by meaning so browsers, search engines, and assistive technology understand page structure.</p><p><strong>Why is this useful?</strong> This HTML lesson shows how Semantic HTML applies and what its result means.</p><p><strong>How should you study?</strong> For Semantic HTML, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Replace generic containers with meaningful header, nav, main, section, and footer elements.</p></section>",
+    "syntax": "<header>Site header</header>\n<nav aria-label=\"Main\">...</nav>\n<main><article><h1>News</h1><p>Story...</p></article></main>\n<footer>Contact</footer>",
+    "explanation": "<p><strong>What this means:</strong> Use elements by meaning so browsers, search engines, and assistive technology understand page structure.</p><p><strong>How to study it:</strong> In this HTML example, identify the input, the Semantic HTML rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>&lt;header&gt;Site header&lt;/header&gt;\n&lt;nav aria-label=&quot;Main&quot;&gt;...&lt;/nav&gt;\n&lt;main&gt;&lt;article&gt;&lt;h1&gt;News&lt;/h1&gt;&lt;p&gt;Story...&lt;/p&gt;&lt;/article&gt;&lt;/main&gt;\n&lt;footer&gt;Contact&lt;/footer&gt;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Replace generic containers with meaningful header, nav, main, section, and footer elements.</p><p><strong>Self-check:</strong> Explain how the Semantic HTML example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Semantic HTML — practical example",
+        "code": "<header>Site header</header>\n<nav aria-label=\"Main\">...</nav>\n<main><article><h1>News</h1><p>Story...</p></article></main>\n<footer>Contact</footer>"
+      }
+    ],
+    "tryCode": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Semantic HTML</title>\n</head>\n<body>\n  <header><a href=\"#main\">W.Tech learning</a><nav aria-label=\"Main navigation\"><a href=\"#main\">Home</a><a href=\"#about\">About</a></nav></header><main id=\"main\"><article><h1>Semantic HTML</h1><p>Meaningful elements describe the page structure.</p></article><section id=\"about\" aria-labelledby=\"about-title\"><h2 id=\"about-title\">About this page</h2><p>Use a section for a distinct topic.</p></section></main><footer><p>Course example</p></footer>\n</body>\n</html>",
+    "mistakes": [
+      "In the HTML: Semantic HTML example, identify each step before adapting it.",
+      "For HTML: Semantic HTML, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging HTML: Semantic HTML, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use HTML: Semantic HTML for the problem it addresses, and explain why it fits.",
+      "For HTML: Semantic HTML, verify one typical case and one edge case.",
+      "When a test for HTML: Semantic HTML fails, use the error to guide one focused correction.",
+      "Adapt the HTML: Semantic HTML example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Semantic HTML in HTML?",
+      "options": [
+        "Use elements by meaning so browsers, search engines, and assistive technology understand page structure.",
+        "localStorage persists strings; sessionStorage lasts for a tab session. Never store secrets or trust stored values. These are JavaScript APIs.",
+        "Learn how to add inline styles to HTML elements.",
+        "Inline SVG describes scalable vector graphics. Name meaningful graphics and hide decorative graphics from assistive technology."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Semantic HTML: Use elements by meaning so browsers, search engines, and assistive technology understand page structure."
+    },
+    "practiceTask": "Replace generic containers with meaningful header, nav, main, section, and footer elements."
+  },
+  {
+    "id": "header",
+    "title": "HTML Header",
+    "subtitle": "Use header for introductory content belonging to a page or section.",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 15 min",
+    "heading": "HTML Header",
+    "learningPoints": [
+      "Explain the main idea of HTML: HTML Header and why it matters.",
+      "Identify the rule that applies to HTML: HTML Header and describe when it is useful.",
+      "Trace the HTML: HTML Header example and explain what each important part contributes.",
+      "Build a header with a site title and ensure its heading hierarchy is logical.",
+      "Test a typical and an edge case for HTML: HTML Header, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML Header</h3><p><strong>What will you learn?</strong> In this lesson, you will learn use header for introductory content belonging to a page or section.</p><p><strong>Why is this useful?</strong> This HTML lesson shows how HTML Header applies and what its result means.</p><p><strong>How should you study?</strong> For HTML Header, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a header with a site title and ensure its heading hierarchy is logical.</p></section>",
+    "syntax": "<header><a href=\"/\">W.Tech</a><h1>Web standards</h1></header>",
+    "explanation": "<p><strong>What this means:</strong> Use header for introductory content belonging to a page or section.</p><p><strong>How to study it:</strong> In this HTML example, identify the input, the HTML Header rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>&lt;header&gt;&lt;a href=&quot;/&quot;&gt;W.Tech&lt;/a&gt;&lt;h1&gt;Web standards&lt;/h1&gt;&lt;/header&gt;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a header with a site title and ensure its heading hierarchy is logical.</p><p><strong>Self-check:</strong> Explain how the HTML Header example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "HTML Header — practical example",
+        "code": "<header><a href=\"/\">W.Tech</a><h1>Web standards</h1></header>"
+      }
+    ],
+    "tryCode": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>HTML Header</title>\n</head>\n<body>\n  <header><a href=\"#main\">W.Tech</a><h1>Web standards</h1><p>Learning HTML step by step</p></header><main id=\"main\"><p>The header provides introductory content.</p></main>\n</body>\n</html>",
+    "mistakes": [
+      "In the HTML: HTML Header example, identify each step before adapting it.",
+      "For HTML: HTML Header, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging HTML: HTML Header, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use HTML: HTML Header for the problem it addresses, and explain why it fits.",
+      "For HTML: HTML Header, verify one typical case and one edge case.",
+      "When a test for HTML: HTML Header fails, use the error to guide one focused correction.",
+      "Adapt the HTML: HTML Header example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of HTML Header in HTML?",
+      "options": [
+        "A worker runs JavaScript off the main thread and exchanges messages; it cannot manipulate the DOM directly.",
+        "Use nav for major navigation and label multiple navigation regions with distinct accessible names.",
+        "ARIA adds accessible names, roles, and states when native HTML cannot express a custom widget. Prefer native controls and synchronize state.",
+        "Use header for introductory content belonging to a page or section."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of HTML Header: Use header for introductory content belonging to a page or section."
+    },
+    "practiceTask": "Build a header with a site title and ensure its heading hierarchy is logical."
+  },
+  {
+    "id": "footer",
+    "title": "HTML Footer",
+    "subtitle": "Use footer for authorship, related links, or contact details for its nearest page or section.",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 15 min",
+    "heading": "HTML Footer",
+    "learningPoints": [
+      "Explain the main idea of HTML: HTML Footer and why it matters.",
+      "Identify the rule that applies to HTML: HTML Footer and describe when it is useful.",
+      "Trace the HTML: HTML Footer example and explain what each important part contributes.",
+      "Add footer information and links that remain understandable when read out of context.",
+      "Test a typical and an edge case for HTML: HTML Footer, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML Footer</h3><p><strong>What will you learn?</strong> In this lesson, you will learn use footer for authorship, related links, or contact details for its nearest page or section.</p><p><strong>Why is this useful?</strong> This HTML lesson shows how HTML Footer applies and what its result means.</p><p><strong>How should you study?</strong> For HTML Footer, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Add footer information and links that remain understandable when read out of context.</p></section>",
+    "syntax": "<footer><p>Written by Wasim</p><a href=\"/contact\">Contact</a></footer>",
+    "explanation": "<p><strong>What this means:</strong> Use footer for authorship, related links, or contact details for its nearest page or section.</p><p><strong>How to study it:</strong> In this HTML example, identify the input, the HTML Footer rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>&lt;footer&gt;&lt;p&gt;Written by Wasim&lt;/p&gt;&lt;a href=&quot;/contact&quot;&gt;Contact&lt;/a&gt;&lt;/footer&gt;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Add footer information and links that remain understandable when read out of context.</p><p><strong>Self-check:</strong> Explain how the HTML Footer example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "HTML Footer — practical example",
+        "code": "<footer><p>Written by Wasim</p><a href=\"/contact\">Contact</a></footer>"
+      }
+    ],
+    "tryCode": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>HTML Footer</title>\n</head>\n<body>\n  <main><h1>Course page</h1><p>Lesson content goes here.</p></main><footer><p>Written by Wasim</p><a href=\"mailto:hello@example.test\">Contact</a></footer>\n</body>\n</html>",
+    "mistakes": [
+      "In the HTML: HTML Footer example, identify each step before adapting it.",
+      "For HTML: HTML Footer, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging HTML: HTML Footer, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use HTML: HTML Footer for the problem it addresses, and explain why it fits.",
+      "For HTML: HTML Footer, verify one typical case and one edge case.",
+      "When a test for HTML: HTML Footer fails, use the error to guide one focused correction.",
+      "Adapt the HTML: HTML Footer example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of HTML Footer in HTML?",
+      "options": [
+        "Responsive markup can offer image variants; CSS controls layout and responsive design.",
+        "Learn what HTML is and why it is used.",
+        "Use footer for authorship, related links, or contact details for its nearest page or section.",
+        "ARIA adds accessible names, roles, and states when native HTML cannot express a custom widget. Prefer native controls and synchronize state."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of HTML Footer: Use footer for authorship, related links, or contact details for its nearest page or section."
+    },
+    "practiceTask": "Add footer information and links that remain understandable when read out of context."
+  },
+  {
+    "id": "nav",
+    "title": "HTML Navigation",
+    "subtitle": "Use nav for major navigation and label multiple navigation regions with distinct accessible names.",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 15 min",
+    "heading": "HTML Navigation",
+    "learningPoints": [
+      "Explain the main idea of HTML: HTML Navigation and why it matters.",
+      "Identify the rule that applies to HTML: HTML Navigation and describe when it is useful.",
+      "Trace the HTML: HTML Navigation example and explain what each important part contributes.",
+      "Create two navigation regions with distinct accessible labels and working in-page links.",
+      "Test a typical and an edge case for HTML: HTML Navigation, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML Navigation</h3><p><strong>What will you learn?</strong> In this lesson, you will learn use nav for major navigation and label multiple navigation regions with distinct accessible names.</p><p><strong>Why is this useful?</strong> This HTML lesson shows how HTML Navigation applies and what its result means.</p><p><strong>How should you study?</strong> For HTML Navigation, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Create two navigation regions with distinct accessible labels and working in-page links.</p></section>",
+    "syntax": "<nav aria-label=\"Course chapters\"><a href=\"#forms\">Forms</a><a href=\"#media\">Media</a></nav>",
+    "explanation": "<p><strong>What this means:</strong> Use nav for major navigation and label multiple navigation regions with distinct accessible names.</p><p><strong>How to study it:</strong> In this HTML example, identify the input, the HTML Navigation rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>&lt;nav aria-label=&quot;Course chapters&quot;&gt;&lt;a href=&quot;#forms&quot;&gt;Forms&lt;/a&gt;&lt;a href=&quot;#media&quot;&gt;Media&lt;/a&gt;&lt;/nav&gt;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create two navigation regions with distinct accessible labels and working in-page links.</p><p><strong>Self-check:</strong> Explain how the HTML Navigation example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "HTML Navigation — practical example",
+        "code": "<nav aria-label=\"Course chapters\"><a href=\"#forms\">Forms</a><a href=\"#media\">Media</a></nav>"
+      }
+    ],
+    "tryCode": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>HTML Navigation</title>\n</head>\n<body>\n  <header><h1>Course guide</h1><nav aria-label=\"Course chapters\"><a href=\"#forms\">Forms</a> <a href=\"#media\">Media</a></nav></header><main><section id=\"forms\"><h2>Forms</h2></section><section id=\"media\"><h2>Media</h2></section></main>\n</body>\n</html>",
+    "mistakes": [
+      "In the HTML: HTML Navigation example, identify each step before adapting it.",
+      "For HTML: HTML Navigation, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging HTML: HTML Navigation, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use HTML: HTML Navigation for the problem it addresses, and explain why it fits.",
+      "For HTML: HTML Navigation, verify one typical case and one edge case.",
+      "When a test for HTML: HTML Navigation fails, use the error to guide one focused correction.",
+      "Adapt the HTML: HTML Navigation example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of HTML Navigation in HTML?",
+      "options": [
+        "Learn how to write comments in HTML.",
+        "Use nav for major navigation and label multiple navigation regions with distinct accessible names.",
+        "Use form action and method deliberately. Native validation helps users, but server-side validation is still required.",
+        "URLs encode reserved characters. Encode individual query values with JavaScript encodeURIComponent."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of HTML Navigation: Use nav for major navigation and label multiple navigation regions with distinct accessible names."
+    },
+    "practiceTask": "Create two navigation regions with distinct accessible labels and working in-page links."
+  },
+  {
+    "id": "section",
+    "title": "HTML Section",
+    "subtitle": "A section groups a thematic part of a page and normally has a heading; use div for styling-only groups.",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 15 min",
+    "heading": "HTML Section",
+    "learningPoints": [
+      "Explain the main idea of HTML: HTML Section and why it matters.",
+      "Identify the rule that applies to HTML: HTML Section and describe when it is useful.",
+      "Trace the HTML: HTML Section example and explain what each important part contributes.",
+      "Group related content into a section with a meaningful heading.",
+      "Test a typical and an edge case for HTML: HTML Section, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML Section</h3><p><strong>What will you learn?</strong> In this lesson, you will learn a section groups a thematic part of a page and normally has a heading; use div for styling-only groups.</p><p><strong>Why is this useful?</strong> This HTML lesson shows how HTML Section applies and what its result means.</p><p><strong>How should you study?</strong> For HTML Section, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Group related content into a section with a meaningful heading.</p></section>",
+    "syntax": "<section aria-labelledby=\"features\"><h2 id=\"features\">Features</h2><p>Useful details...</p></section>",
+    "explanation": "<p><strong>What this means:</strong> A section groups a thematic part of a page and normally has a heading; use div for styling-only groups.</p><p><strong>How to study it:</strong> In this HTML example, identify the input, the HTML Section rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>&lt;section aria-labelledby=&quot;features&quot;&gt;&lt;h2 id=&quot;features&quot;&gt;Features&lt;/h2&gt;&lt;p&gt;Useful details...&lt;/p&gt;&lt;/section&gt;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Group related content into a section with a meaningful heading.</p><p><strong>Self-check:</strong> Explain how the HTML Section example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "HTML Section — practical example",
+        "code": "<section aria-labelledby=\"features\"><h2 id=\"features\">Features</h2><p>Useful details...</p></section>"
+      }
+    ],
+    "tryCode": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>HTML Section</title>\n</head>\n<body>\n  <main><section aria-labelledby=\"features\"><h1 id=\"features\">Features</h1><p>Related content is grouped under a descriptive heading.</p></section></main>\n</body>\n</html>",
+    "mistakes": [
+      "In the HTML: HTML Section example, identify each step before adapting it.",
+      "For HTML: HTML Section, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging HTML: HTML Section, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use HTML: HTML Section for the problem it addresses, and explain why it fits.",
+      "For HTML: HTML Section, verify one typical case and one edge case.",
+      "When a test for HTML: HTML Section fails, use the error to guide one focused correction.",
+      "Adapt the HTML: HTML Section example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of HTML Section in HTML?",
+      "options": [
+        "A section groups a thematic part of a page and normally has a heading; use div for styling-only groups.",
+        "This code does not execute. It only organizes content in the document.",
+        "Geolocation requires user permission and a secure context. Handle denial and request location only when needed. This is a JavaScript API.",
+        "Figure groups self-contained media or code with an optional caption; informative images need useful alt text."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of HTML Section: A section groups a thematic part of a page and normally has a heading; use div for styling-only groups."
+    },
+    "practiceTask": "Group related content into a section with a meaningful heading."
+  },
+  {
+    "id": "article",
+    "title": "HTML Article",
+    "subtitle": "Article is self-contained content that could be reused or distributed independently, such as a post or news story.",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 15 min",
+    "heading": "HTML Article",
+    "learningPoints": [
+      "Explain the main idea of HTML: HTML Article and why it matters.",
+      "Identify the rule that applies to HTML: HTML Article and describe when it is useful.",
+      "Trace the HTML: HTML Article example and explain what each important part contributes.",
+      "Create a self-contained article with a title and content that still makes sense on its own.",
+      "Test a typical and an edge case for HTML: HTML Article, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML Article</h3><p><strong>What will you learn?</strong> In this lesson, you will learn article is self-contained content that could be reused or distributed independently, such as a post or news story.</p><p><strong>Why is this useful?</strong> This HTML lesson shows how HTML Article applies and what its result means.</p><p><strong>How should you study?</strong> For HTML Article, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Create a self-contained article with a title and content that still makes sense on its own.</p></section>",
+    "syntax": "<article><h2>Browser news</h2><p>Details...</p><time datetime=\"2026-10-07\">October 7, 2026</time></article>",
+    "explanation": "<p><strong>What this means:</strong> Article is self-contained content that could be reused or distributed independently, such as a post or news story.</p><p><strong>How to study it:</strong> In this HTML example, identify the input, the HTML Article rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>&lt;article&gt;&lt;h2&gt;Browser news&lt;/h2&gt;&lt;p&gt;Details...&lt;/p&gt;&lt;time datetime=&quot;2026-10-07&quot;&gt;October 7, 2026&lt;/time&gt;&lt;/article&gt;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create a self-contained article with a title and content that still makes sense on its own.</p><p><strong>Self-check:</strong> Explain how the HTML Article example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "HTML Article — practical example",
+        "code": "<article><h2>Browser news</h2><p>Details...</p><time datetime=\"2026-10-07\">October 7, 2026</time></article>"
+      }
+    ],
+    "tryCode": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>HTML Article</title>\n</head>\n<body>\n  <main><article><h1>Browser news</h1><p>Semantic HTML helps describe independent content.</p><time datetime=\"2026-10-07\">October 7, 2026</time></article></main>\n</body>\n</html>",
+    "mistakes": [
+      "In the HTML: HTML Article example, identify each step before adapting it.",
+      "For HTML: HTML Article, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging HTML: HTML Article, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use HTML: HTML Article for the problem it addresses, and explain why it fits.",
+      "For HTML: HTML Article, verify one typical case and one edge case.",
+      "When a test for HTML: HTML Article fails, use the error to guide one focused correction.",
+      "Adapt the HTML: HTML Article example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of HTML Article in HTML?",
+      "options": [
+        "Learn how to write and edit HTML code.",
+        "ARIA adds accessible names, roles, and states when native HTML cannot express a custom widget. Prefer native controls and synchronize state.",
+        "Declare UTF-8 early in the document head and save the file using the same encoding.",
+        "Article is self-contained content that could be reused or distributed independently, such as a post or news story."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of HTML Article: Article is self-contained content that could be reused or distributed independently, such as a post or news story."
+    },
+    "practiceTask": "Create a self-contained article with a title and content that still makes sense on its own."
+  },
+  {
+    "id": "aside",
+    "title": "HTML Aside",
+    "subtitle": "Aside contains complementary content related to nearby content, such as a glossary or related links.",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 15 min",
+    "heading": "HTML Aside",
+    "learningPoints": [
+      "Explain the main idea of HTML: HTML Aside and why it matters.",
+      "Identify the rule that applies to HTML: HTML Aside and describe when it is useful.",
+      "Trace the HTML: HTML Aside example and explain what each important part contributes.",
+      "Add related but secondary content without making it the main reading flow.",
+      "Test a typical and an edge case for HTML: HTML Aside, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML Aside</h3><p><strong>What will you learn?</strong> In this lesson, you will learn aside contains complementary content related to nearby content, such as a glossary or related links.</p><p><strong>Why is this useful?</strong> This HTML lesson shows how HTML Aside applies and what its result means.</p><p><strong>How should you study?</strong> For HTML Aside, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Add related but secondary content without making it the main reading flow.</p></section>",
+    "syntax": "<aside aria-labelledby=\"related\"><h2 id=\"related\">Related</h2><a href=\"/forms\">Forms guide</a></aside>",
+    "explanation": "<p><strong>What this means:</strong> Aside contains complementary content related to nearby content, such as a glossary or related links.</p><p><strong>How to study it:</strong> In this HTML example, identify the input, the HTML Aside rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>&lt;aside aria-labelledby=&quot;related&quot;&gt;&lt;h2 id=&quot;related&quot;&gt;Related&lt;/h2&gt;&lt;a href=&quot;/forms&quot;&gt;Forms guide&lt;/a&gt;&lt;/aside&gt;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Add related but secondary content without making it the main reading flow.</p><p><strong>Self-check:</strong> Explain how the HTML Aside example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "HTML Aside — practical example",
+        "code": "<aside aria-labelledby=\"related\"><h2 id=\"related\">Related</h2><a href=\"/forms\">Forms guide</a></aside>"
+      }
+    ],
+    "tryCode": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>HTML Aside</title>\n</head>\n<body>\n  <main><article><h1>HTML Forms</h1><p>Forms collect information from visitors.</p></article><aside aria-labelledby=\"related\"><h2 id=\"related\">Related</h2><a href=\"#forms\">Forms guide</a></aside></main>\n</body>\n</html>",
+    "mistakes": [
+      "In the HTML: HTML Aside example, identify each step before adapting it.",
+      "For HTML: HTML Aside, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging HTML: HTML Aside, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use HTML: HTML Aside for the problem it addresses, and explain why it fits.",
+      "For HTML: HTML Aside, verify one typical case and one edge case.",
+      "When a test for HTML: HTML Aside fails, use the error to guide one focused correction.",
+      "Adapt the HTML: HTML Aside example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of HTML Aside in HTML?",
+      "options": [
+        "This approach changes styling only; it does not change the program's data or logic.",
+        "Browser APIs expose capabilities mostly through JavaScript. Check support, permissions, errors, and secure-context requirements.",
+        "Aside contains complementary content related to nearby content, such as a glossary or related links.",
+        "Learn how to add inline styles to HTML elements."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of HTML Aside: Aside contains complementary content related to nearby content, such as a glossary or related links."
+    },
+    "practiceTask": "Add related but secondary content without making it the main reading flow."
+  },
+  {
+    "id": "figure",
+    "title": "HTML Figure",
+    "subtitle": "Figure groups self-contained media or code with an optional caption; informative images need useful alt text.",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 15 min",
+    "heading": "HTML Figure",
+    "learningPoints": [
+      "Explain the main idea of HTML: HTML Figure and why it matters.",
+      "Identify the rule that applies to HTML: HTML Figure and describe when it is useful.",
+      "Trace the HTML: HTML Figure example and explain what each important part contributes.",
+      "Pair an image with a figcaption and ensure the image has useful alternative text.",
+      "Test a typical and an edge case for HTML: HTML Figure, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML Figure</h3><p><strong>What will you learn?</strong> In this lesson, you will learn figure groups self-contained media or code with an optional caption; informative images need useful alt text.</p><p><strong>Why is this useful?</strong> This HTML lesson shows how HTML Figure applies and what its result means.</p><p><strong>How should you study?</strong> For HTML Figure, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Pair an image with a figcaption and ensure the image has useful alternative text.</p></section>",
+    "syntax": "<figure><img src=\"diagram.png\" alt=\"A form sends data to a server\"><figcaption>Form submission flow.</figcaption></figure>",
+    "explanation": "<p><strong>What this means:</strong> Figure groups self-contained media or code with an optional caption; informative images need useful alt text.</p><p><strong>How to study it:</strong> In this HTML example, identify the input, the HTML Figure rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>&lt;figure&gt;&lt;img src=&quot;diagram.png&quot; alt=&quot;A form sends data to a server&quot;&gt;&lt;figcaption&gt;Form submission flow.&lt;/figcaption&gt;&lt;/figure&gt;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Pair an image with a figcaption and ensure the image has useful alternative text.</p><p><strong>Self-check:</strong> Explain how the HTML Figure example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "HTML Figure — practical example",
+        "code": "<figure><img src=\"diagram.png\" alt=\"A form sends data to a server\"><figcaption>Form submission flow.</figcaption></figure>"
+      }
+    ],
+    "tryCode": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>HTML Figure</title>\n</head>\n<body>\n  <main><h1>Figure and caption</h1><figure><img src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNjAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTYwIDEwMCI+PHJlY3Qgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxMDAiIGZpbGw9IiNlNmY0ZjEiLz48Y2lyY2xlIGN4PSI4MCIgY3k9IjUwIiByPSIzMiIgZmlsbD0iIzA4N2Y2ZSIvPjwvc3ZnPg==\" alt=\"Blue circle on a pale background\"><figcaption>A simple illustration with its caption.</figcaption></figure></main>\n</body>\n</html>",
+    "mistakes": [
+      "In the HTML: HTML Figure example, identify each step before adapting it.",
+      "For HTML: HTML Figure, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging HTML: HTML Figure, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use HTML: HTML Figure for the problem it addresses, and explain why it fits.",
+      "For HTML: HTML Figure, verify one typical case and one edge case.",
+      "When a test for HTML: HTML Figure fails, use the error to guide one focused correction.",
+      "Adapt the HTML: HTML Figure example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of HTML Figure in HTML?",
+      "options": [
+        "This approach changes styling only; it does not change the program's data or logic.",
+        "Figure groups self-contained media or code with an optional caption; informative images need useful alt text.",
+        "Use elements by meaning so browsers, search engines, and assistive technology understand page structure.",
+        "Understand the purpose of the HTML DOCTYPE declaration."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of HTML Figure: Figure groups self-contained media or code with an optional caption; informative images need useful alt text."
+    },
+    "practiceTask": "Pair an image with a figcaption and ensure the image has useful alternative text."
+  },
+  {
+    "id": "responsive",
+    "title": "Responsive HTML",
+    "subtitle": "Responsive markup can offer image variants; CSS controls layout and responsive design.",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 15 min",
+    "heading": "Responsive HTML",
+    "learningPoints": [
+      "Explain the main idea of HTML: Responsive HTML and why it matters.",
+      "Identify the rule that applies to HTML: Responsive HTML and describe when it is useful.",
+      "Trace the HTML: Responsive HTML example and explain what each important part contributes.",
+      "Use responsive image and viewport patterns, then test the page on a narrow screen.",
+      "Test a typical and an edge case for HTML: Responsive HTML, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Responsive HTML</h3><p><strong>What will you learn?</strong> In this lesson, you will learn responsive markup can offer image variants; css controls layout and responsive design.</p><p><strong>Why is this useful?</strong> This HTML lesson shows how Responsive HTML applies and what its result means.</p><p><strong>How should you study?</strong> For Responsive HTML, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Use responsive image and viewport patterns, then test the page on a narrow screen.</p></section>",
+    "syntax": "<img src=\"small.jpg\" srcset=\"small.jpg 480w, large.jpg 1200w\" sizes=\"(max-width: 600px) 100vw, 600px\" alt=\"Mountain at sunrise\">",
+    "explanation": "<p><strong>What this means:</strong> Responsive markup can offer image variants; CSS controls layout and responsive design.</p><p><strong>How to study it:</strong> In this HTML example, identify the input, the Responsive HTML rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>&lt;img src=&quot;small.jpg&quot; srcset=&quot;small.jpg 480w, large.jpg 1200w&quot; sizes=&quot;(max-width: 600px) 100vw, 600px&quot; alt=&quot;Mountain at sunrise&quot;&gt;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Use responsive image and viewport patterns, then test the page on a narrow screen.</p><p><strong>Self-check:</strong> Explain how the Responsive HTML example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Responsive HTML — practical example",
+        "code": "<img src=\"small.jpg\" srcset=\"small.jpg 480w, large.jpg 1200w\" sizes=\"(max-width: 600px) 100vw, 600px\" alt=\"Mountain at sunrise\">"
+      }
+    ],
+    "tryCode": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Responsive HTML</title>\n</head>\n<body>\n  <main><h1>Responsive image</h1><p>The browser can choose an image source based on available widths.</p><img src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNjAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTYwIDEwMCI+PHJlY3Qgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxMDAiIGZpbGw9IiNlNmY0ZjEiLz48Y2lyY2xlIGN4PSI4MCIgY3k9IjUwIiByPSIzMiIgZmlsbD0iIzA4N2Y2ZSIvPjwvc3ZnPg==\" srcset=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNjAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTYwIDEwMCI+PHJlY3Qgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxMDAiIGZpbGw9IiNlNmY0ZjEiLz48Y2lyY2xlIGN4PSI4MCIgY3k9IjUwIiByPSIzMiIgZmlsbD0iIzA4N2Y2ZSIvPjwvc3ZnPg== 160w, data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNjAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTYwIDEwMCI+PHJlY3Qgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxMDAiIGZpbGw9IiNlNmY0ZjEiLz48Y2lyY2xlIGN4PSI4MCIgY3k9IjUwIiByPSIzMiIgZmlsbD0iIzA4N2Y2ZSIvPjwvc3ZnPg== 320w\" sizes=\"(max-width: 600px) 100vw, 160px\" width=\"160\" height=\"100\" alt=\"Blue circle on a pale background\"></main>\n</body>\n</html>",
+    "mistakes": [
+      "In the HTML: Responsive HTML example, identify each step before adapting it.",
+      "For HTML: Responsive HTML, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging HTML: Responsive HTML, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use HTML: Responsive HTML for the problem it addresses, and explain why it fits.",
+      "For HTML: Responsive HTML, verify one typical case and one edge case.",
+      "When a test for HTML: Responsive HTML fails, use the error to guide one focused correction.",
+      "Adapt the HTML: Responsive HTML example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Responsive HTML in HTML?",
+      "options": [
+        "Responsive markup can offer image variants; CSS controls layout and responsive design.",
+        "Use nav for major navigation and label multiple navigation regions with distinct accessible names.",
+        "Use elements by meaning so browsers, search engines, and assistive technology understand page structure.",
+        "Learn how to add inline styles to HTML elements."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Responsive HTML: Responsive markup can offer image variants; CSS controls layout and responsive design."
+    },
+    "practiceTask": "Use responsive image and viewport patterns, then test the page on a narrow screen."
+  },
+  {
+    "id": "viewport",
+    "title": "Viewport Meta Tag",
+    "subtitle": "The viewport meta tag maps the mobile layout viewport to device width. Do not disable zoom.",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 15 min",
+    "heading": "Viewport Meta Tag",
+    "learningPoints": [
+      "Explain the main idea of HTML: Viewport Meta Tag and why it matters.",
+      "Identify the rule that applies to HTML: Viewport Meta Tag and describe when it is useful.",
+      "Trace the HTML: Viewport Meta Tag example and explain what each important part contributes.",
+      "Add the viewport meta tag and compare the layout on a mobile-sized viewport.",
+      "Test a typical and an edge case for HTML: Viewport Meta Tag, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Viewport Meta Tag</h3><p><strong>What will you learn?</strong> In this lesson, you will learn the viewport meta tag maps the mobile layout viewport to device width. do not disable zoom.</p><p><strong>Why is this useful?</strong> This HTML lesson shows how Viewport Meta Tag applies and what its result means.</p><p><strong>How should you study?</strong> For Viewport Meta Tag, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Add the viewport meta tag and compare the layout on a mobile-sized viewport.</p></section>",
+    "syntax": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">",
+    "explanation": "<p><strong>What this means:</strong> The viewport meta tag maps the mobile layout viewport to device width. Do not disable zoom.</p><p><strong>How to study it:</strong> In this HTML example, identify the input, the Viewport Meta Tag rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Add the viewport meta tag and compare the layout on a mobile-sized viewport.</p><p><strong>Self-check:</strong> Explain how the Viewport Meta Tag example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Viewport Meta Tag — practical example",
+        "code": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
+      }
+    ],
+    "tryCode": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Viewport Meta Tag</title>\n</head>\n<body>\n  <main><h1>Viewport settings</h1><p>The document head already includes a viewport meta tag. Resize this page or use browser device emulation to compare the layout.</p></main>\n</body>\n</html>",
+    "mistakes": [
+      "In the HTML: Viewport Meta Tag example, identify each step before adapting it.",
+      "For HTML: Viewport Meta Tag, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging HTML: Viewport Meta Tag, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use HTML: Viewport Meta Tag for the problem it addresses, and explain why it fits.",
+      "For HTML: Viewport Meta Tag, verify one typical case and one edge case.",
+      "When a test for HTML: Viewport Meta Tag fails, use the error to guide one focused correction.",
+      "Adapt the HTML: Viewport Meta Tag example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Viewport Meta Tag in HTML?",
+      "options": [
+        "Aside contains complementary content related to nearby content, such as a glossary or related links.",
+        "Article is self-contained content that could be reused or distributed independently, such as a post or news story.",
+        "A section groups a thematic part of a page and normally has a heading; use div for styling-only groups.",
+        "The viewport meta tag maps the mobile layout viewport to device width. Do not disable zoom."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Viewport Meta Tag: The viewport meta tag maps the mobile layout viewport to device width. Do not disable zoom."
+    },
+    "practiceTask": "Add the viewport meta tag and compare the layout on a mobile-sized viewport."
+  },
+  {
+    "id": "iframes",
+    "title": "HTML Iframes",
+    "subtitle": "Iframes embed another browsing context. Give one a title, restrict capabilities with sandbox when possible, and lazy-load below-the-fold embeds.",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 15 min",
+    "heading": "HTML Iframes",
+    "learningPoints": [
+      "Explain the main idea of HTML: HTML Iframes and why it matters.",
+      "Identify the rule that applies to HTML: HTML Iframes and describe when it is useful.",
+      "Trace the HTML: HTML Iframes example and explain what each important part contributes.",
+      "Embed a trusted page with a descriptive title and restrict permissions where possible.",
+      "Test a typical and an edge case for HTML: HTML Iframes, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML Iframes</h3><p><strong>What will you learn?</strong> In this lesson, you will learn iframes embed another browsing context. give one a title, restrict capabilities with sandbox when possible, and lazy-load below-the-fold embeds.</p><p><strong>Why is this useful?</strong> This HTML lesson shows how HTML Iframes applies and what its result means.</p><p><strong>How should you study?</strong> For HTML Iframes, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Embed a trusted page with a descriptive title and restrict permissions where possible.</p></section>",
+    "syntax": "<iframe src=\"https://example.com/embed\" title=\"Example content\" loading=\"lazy\" sandbox=\"allow-scripts\"></iframe>",
+    "explanation": "<p><strong>What this means:</strong> Iframes embed another browsing context. Give one a title, restrict capabilities with sandbox when possible, and lazy-load below-the-fold embeds.</p><p><strong>How to study it:</strong> In this HTML example, identify the input, the HTML Iframes rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>&lt;iframe src=&quot;https://example.com/embed&quot; title=&quot;Example content&quot; loading=&quot;lazy&quot; sandbox=&quot;allow-scripts&quot;&gt;&lt;/iframe&gt;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Embed a trusted page with a descriptive title and restrict permissions where possible.</p><p><strong>Self-check:</strong> Explain how the HTML Iframes example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "HTML Iframes — practical example",
+        "code": "<iframe src=\"https://example.com/embed\" title=\"Example content\" loading=\"lazy\" sandbox=\"allow-scripts\"></iframe>"
+      }
+    ],
+    "tryCode": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>HTML Iframes</title>\n</head>\n<body>\n  <main><h1>Embedded content</h1><iframe title=\"Local embedded example\" loading=\"lazy\" sandbox srcdoc=\"&lt;p&gt;This text is rendered inside a sandboxed frame.&lt;/p&gt;\"></iframe></main>\n</body>\n</html>",
+    "mistakes": [
+      "In the HTML: HTML Iframes example, identify each step before adapting it.",
+      "For HTML: HTML Iframes, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging HTML: HTML Iframes, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use HTML: HTML Iframes for the problem it addresses, and explain why it fits.",
+      "For HTML: HTML Iframes, verify one typical case and one edge case.",
+      "When a test for HTML: HTML Iframes fails, use the error to guide one focused correction.",
+      "Adapt the HTML: HTML Iframes example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of HTML Iframes in HTML?",
+      "options": [
+        "Character references display reserved characters. Use UTF-8 for ordinary text.",
+        "Unicode characters can be written directly in UTF-8 documents; numeric references are another option.",
+        "Iframes embed another browsing context. Give one a title, restrict capabilities with sandbox when possible, and lazy-load below-the-fold embeds.",
+        "The viewport meta tag maps the mobile layout viewport to device width. Do not disable zoom."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of HTML Iframes: Iframes embed another browsing context. Give one a title, restrict capabilities with sandbox when possible, and lazy-load below-the-fold embeds."
+    },
+    "practiceTask": "Embed a trusted page with a descriptive title and restrict permissions where possible."
+  },
+  {
+    "id": "entities",
+    "title": "HTML Entities",
+    "subtitle": "Character references display reserved characters. Use UTF-8 for ordinary text.",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 15 min",
+    "heading": "HTML Entities",
+    "learningPoints": [
+      "Explain the main idea of HTML: HTML Entities and why it matters.",
+      "Identify the rule that applies to HTML: HTML Entities and describe when it is useful.",
+      "Trace the HTML: HTML Entities example and explain what each important part contributes.",
+      "Display reserved characters using the appropriate HTML entity.",
+      "Test a typical and an edge case for HTML: HTML Entities, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML Entities</h3><p><strong>What will you learn?</strong> In this lesson, you will learn character references display reserved characters. use utf-8 for ordinary text.</p><p><strong>Why is this useful?</strong> This HTML lesson shows how HTML Entities applies and what its result means.</p><p><strong>How should you study?</strong> For HTML Entities, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Display reserved characters using the appropriate HTML entity.</p></section>",
+    "syntax": "<p>Use &lt;strong&gt; for emphasis; save 5&nbsp;minutes.</p>",
+    "explanation": "<p><strong>What this means:</strong> Character references display reserved characters. Use UTF-8 for ordinary text.</p><p><strong>How to study it:</strong> In this HTML example, identify the input, the HTML Entities rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>&lt;p&gt;Use &amp;lt;strong&amp;gt; for emphasis; save 5&amp;nbsp;minutes.&lt;/p&gt;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Display reserved characters using the appropriate HTML entity.</p><p><strong>Self-check:</strong> Explain how the HTML Entities example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "HTML Entities — practical example",
+        "code": "<p>Use &lt;strong&gt; for emphasis; save 5&nbsp;minutes.</p>"
+      }
+    ],
+    "tryCode": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>HTML Entities</title>\n</head>\n<body>\n  <main><h1>Character references</h1><p>Write &amp;lt;strong&amp;gt; to display &lt;strong&gt; as text; save 5&nbsp;minutes.</p></main>\n</body>\n</html>",
+    "mistakes": [
+      "In the HTML: HTML Entities example, identify each step before adapting it.",
+      "For HTML: HTML Entities, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging HTML: HTML Entities, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use HTML: HTML Entities for the problem it addresses, and explain why it fits.",
+      "For HTML: HTML Entities, verify one typical case and one edge case.",
+      "When a test for HTML: HTML Entities fails, use the error to guide one focused correction.",
+      "Adapt the HTML: HTML Entities example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of HTML Entities in HTML?",
+      "options": [
+        "Native drag and drop uses events; drop targets must prevent default dragover. Provide keyboard alternatives.",
+        "Character references display reserved characters. Use UTF-8 for ordinary text.",
+        "URLs encode reserved characters. Encode individual query values with JavaScript encodeURIComponent.",
+        "Inline SVG describes scalable vector graphics. Name meaningful graphics and hide decorative graphics from assistive technology."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of HTML Entities: Character references display reserved characters. Use UTF-8 for ordinary text."
+    },
+    "practiceTask": "Display reserved characters using the appropriate HTML entity."
+  },
+  {
+    "id": "symbols",
+    "title": "HTML Symbols",
+    "subtitle": "Unicode characters can be written directly in UTF-8 documents; numeric references are another option.",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 15 min",
+    "heading": "HTML Symbols",
+    "learningPoints": [
+      "Explain the main idea of HTML: HTML Symbols and why it matters.",
+      "Identify the rule that applies to HTML: HTML Symbols and describe when it is useful.",
+      "Trace the HTML: HTML Symbols example and explain what each important part contributes.",
+      "Add a symbol and verify that the chosen character is supported and understandable.",
+      "Test a typical and an edge case for HTML: HTML Symbols, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML Symbols</h3><p><strong>What will you learn?</strong> In this lesson, you will learn unicode characters can be written directly in utf-8 documents; numeric references are another option.</p><p><strong>Why is this useful?</strong> This HTML lesson shows how HTML Symbols applies and what its result means.</p><p><strong>How should you study?</strong> For HTML Symbols, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Add a symbol and verify that the chosen character is supported and understandable.</p></section>",
+    "syntax": "<meta charset=\"UTF-8\"><p>Copyright: &copy; 2026</p><p>Arrow: &#8594;</p>",
+    "explanation": "<p><strong>What this means:</strong> Unicode characters can be written directly in UTF-8 documents; numeric references are another option.</p><p><strong>How to study it:</strong> In this HTML example, identify the input, the HTML Symbols rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>&lt;meta charset=&quot;UTF-8&quot;&gt;&lt;p&gt;Copyright: &amp;copy; 2026&lt;/p&gt;&lt;p&gt;Arrow: &amp;#8594;&lt;/p&gt;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Add a symbol and verify that the chosen character is supported and understandable.</p><p><strong>Self-check:</strong> Explain how the HTML Symbols example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "HTML Symbols — practical example",
+        "code": "<meta charset=\"UTF-8\"><p>Copyright: &copy; 2026</p><p>Arrow: &#8594;</p>"
+      }
+    ],
+    "tryCode": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>HTML Symbols</title>\n</head>\n<body>\n  <main><h1>Symbols and Unicode</h1><p>Copyright: &copy; 2026</p><p>Arrow: &#8594;</p><p>Direct UTF-8 text: caf?</p></main>\n</body>\n</html>",
+    "mistakes": [
+      "In the HTML: HTML Symbols example, identify each step before adapting it.",
+      "For HTML: HTML Symbols, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging HTML: HTML Symbols, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use HTML: HTML Symbols for the problem it addresses, and explain why it fits.",
+      "For HTML: HTML Symbols, verify one typical case and one edge case.",
+      "When a test for HTML: HTML Symbols fails, use the error to guide one focused correction.",
+      "Adapt the HTML: HTML Symbols example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of HTML Symbols in HTML?",
+      "options": [
+        "Unicode characters can be written directly in UTF-8 documents; numeric references are another option.",
+        "Inline SVG describes scalable vector graphics. Name meaningful graphics and hide decorative graphics from assistive technology.",
+        "Browser APIs expose capabilities mostly through JavaScript. Check support, permissions, errors, and secure-context requirements.",
+        "Use form action and method deliberately. Native validation helps users, but server-side validation is still required."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of HTML Symbols: Unicode characters can be written directly in UTF-8 documents; numeric references are another option."
+    },
+    "practiceTask": "Add a symbol and verify that the chosen character is supported and understandable."
+  },
+  {
+    "id": "url-encoding",
+    "title": "URL Encoding",
+    "subtitle": "URLs encode reserved characters. Encode individual query values with JavaScript encodeURIComponent.",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 15 min",
+    "heading": "URL Encoding",
+    "learningPoints": [
+      "Explain the main idea of HTML: URL Encoding and why it matters.",
+      "Identify the rule that applies to HTML: URL Encoding and describe when it is useful.",
+      "Trace the HTML: URL Encoding example and explain what each important part contributes.",
+      "Encode spaces and reserved characters in a sample URL parameter.",
+      "Test a typical and an edge case for HTML: URL Encoding, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to URL Encoding</h3><p><strong>What will you learn?</strong> In this lesson, you will learn urls encode reserved characters. encode individual query values with javascript encodeuricomponent.</p><p><strong>Why is this useful?</strong> This HTML lesson shows how URL Encoding applies and what its result means.</p><p><strong>How should you study?</strong> For URL Encoding, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Encode spaces and reserved characters in a sample URL parameter.</p></section>",
+    "syntax": "<a href=\"search.html?q=html%20forms\">Search for HTML forms</a>",
+    "explanation": "<p><strong>What this means:</strong> URLs encode reserved characters. Encode individual query values with JavaScript encodeURIComponent.</p><p><strong>How to study it:</strong> In this HTML example, identify the input, the URL Encoding rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>&lt;a href=&quot;search.html?q=html%20forms&quot;&gt;Search for HTML forms&lt;/a&gt;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Encode spaces and reserved characters in a sample URL parameter.</p><p><strong>Self-check:</strong> Explain how the URL Encoding example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "URL Encoding — practical example",
+        "code": "<a href=\"search.html?q=html%20forms\">Search for HTML forms</a>"
+      }
+    ],
+    "tryCode": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>URL Encoding</title>\n</head>\n<body>\n  <main><h1>URL query example</h1><a href=\"search.html?q=html%20forms\">Search for HTML forms</a><p>The space in the query value is percent-encoded.</p></main>\n</body>\n</html>",
+    "mistakes": [
+      "In the HTML: URL Encoding example, identify each step before adapting it.",
+      "For HTML: URL Encoding, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging HTML: URL Encoding, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use HTML: URL Encoding for the problem it addresses, and explain why it fits.",
+      "For HTML: URL Encoding, verify one typical case and one edge case.",
+      "When a test for HTML: URL Encoding fails, use the error to guide one focused correction.",
+      "Adapt the HTML: URL Encoding example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of URL Encoding in HTML?",
+      "options": [
+        "Native drag and drop uses events; drop targets must prevent default dragover. Provide keyboard alternatives.",
+        "Use form action and method deliberately. Native validation helps users, but server-side validation is still required.",
+        "Understand the purpose of the HTML DOCTYPE declaration.",
+        "URLs encode reserved characters. Encode individual query values with JavaScript encodeURIComponent."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of URL Encoding: URLs encode reserved characters. Encode individual query values with JavaScript encodeURIComponent."
+    },
+    "practiceTask": "Encode spaces and reserved characters in a sample URL parameter."
+  },
+  {
+    "id": "character-sets",
+    "title": "Character Encoding",
+    "subtitle": "Declare UTF-8 early in the document head and save the file using the same encoding.",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 15 min",
+    "heading": "Character Encoding",
+    "learningPoints": [
+      "Explain the main idea of HTML: Character Encoding and why it matters.",
+      "Identify the rule that applies to HTML: Character Encoding and describe when it is useful.",
+      "Trace the HTML: Character Encoding example and explain what each important part contributes.",
+      "Keep the UTF-8 declaration in the document head and add text containing accented characters; confirm it displays correctly.",
+      "Test a typical and an edge case for HTML: Character Encoding, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Character Encoding</h3><p><strong>What will you learn?</strong> In this lesson, you will learn declare utf-8 early in the document head and save the file using the same encoding.</p><p><strong>Why is this useful?</strong> This HTML lesson shows how Character Encoding applies and what its result means.</p><p><strong>How should you study?</strong> For Character Encoding, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Keep the UTF-8 declaration in the document head and add text containing accented characters; confirm it displays correctly.</p></section>",
+    "syntax": "<head><meta charset=\"UTF-8\"><title>Résumé</title></head>",
+    "explanation": "<p><strong>What this means:</strong> Declare UTF-8 early in the document head and save the file using the same encoding.</p><p><strong>How to study it:</strong> In this HTML example, identify the input, the Character Encoding rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>&lt;head&gt;&lt;meta charset=&quot;UTF-8&quot;&gt;&lt;title&gt;Résumé&lt;/title&gt;&lt;/head&gt;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Keep the UTF-8 declaration in the document head and add text containing accented characters; confirm it displays correctly.</p><p><strong>Self-check:</strong> Explain how the Character Encoding example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Character Encoding — practical example",
+        "code": "<head><meta charset=\"UTF-8\"><title>Résumé</title></head>"
+      }
+    ],
+    "tryCode": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Character Encoding</title>\n</head>\n<body>\n  <main><h1>Character encoding</h1><p>UTF-8 displays accented text correctly: R?sum?, caf?, na?ve.</p></main>\n</body>\n</html>",
+    "mistakes": [
+      "In the HTML: Character Encoding example, identify each step before adapting it.",
+      "For HTML: Character Encoding, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging HTML: Character Encoding, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use HTML: Character Encoding for the problem it addresses, and explain why it fits.",
+      "For HTML: Character Encoding, verify one typical case and one edge case.",
+      "When a test for HTML: Character Encoding fails, use the error to guide one focused correction.",
+      "Adapt the HTML: Character Encoding example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Character Encoding in HTML?",
+      "options": [
+        "Understand the role of HTML in web development.",
+        "Use footer for authorship, related links, or contact details for its nearest page or section.",
+        "Declare UTF-8 early in the document head and save the file using the same encoding.",
+        "Start with semantic elements, logical headings, keyboard support, visible labels, and text alternatives; test with keyboard and assistive technology."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Character Encoding: Declare UTF-8 early in the document head and save the file using the same encoding."
+    },
+    "practiceTask": "Keep the UTF-8 declaration in the document head and add text containing accented characters; confirm it displays correctly."
+  },
+  {
+    "id": "canvas",
+    "title": "HTML Canvas",
+    "subtitle": "Canvas is a script-driven bitmap drawing surface. Provide fallback text and an accessible description.",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 15 min",
+    "heading": "HTML Canvas",
+    "learningPoints": [
+      "Explain the main idea of HTML: HTML Canvas and why it matters.",
+      "Identify the rule that applies to HTML: HTML Canvas and describe when it is useful.",
+      "Trace the HTML: HTML Canvas example and explain what each important part contributes.",
+      "Draw a simple shape on a canvas and provide accessible fallback text or an equivalent description.",
+      "Test a typical and an edge case for HTML: HTML Canvas, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML Canvas</h3><p><strong>What will you learn?</strong> In this lesson, you will learn canvas is a script-driven bitmap drawing surface. provide fallback text and an accessible description.</p><p><strong>Why is this useful?</strong> This HTML lesson shows how HTML Canvas applies and what its result means.</p><p><strong>How should you study?</strong> For HTML Canvas, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Draw a simple shape on a canvas and provide accessible fallback text or an equivalent description.</p></section>",
+    "syntax": "<canvas id=\"chart\" width=\"320\" height=\"160\">Bar chart of monthly totals.</canvas>\n<script>const c=document.querySelector(\"#chart\").getContext(\"2d\"); c.fillStyle=\"teal\"; c.fillRect(20,20,90,100);</script>",
+    "explanation": "<p><strong>What this means:</strong> Canvas is a script-driven bitmap drawing surface. Provide fallback text and an accessible description.</p><p><strong>How to study it:</strong> In this HTML example, identify the input, the HTML Canvas rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>&lt;canvas id=&quot;chart&quot; width=&quot;320&quot; height=&quot;160&quot;&gt;Bar chart of monthly totals.&lt;/canvas&gt;\n&lt;script&gt;const c=document.querySelector(&quot;#chart&quot;).getContext(&quot;2d&quot;); c.fillStyle=&quot;teal&quot;; c.fillRect(20,20,90,100);&lt;/script&gt;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Draw a simple shape on a canvas and provide accessible fallback text or an equivalent description.</p><p><strong>Self-check:</strong> Explain how the HTML Canvas example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "HTML Canvas — practical example",
+        "code": "<canvas id=\"chart\" width=\"320\" height=\"160\">Bar chart of monthly totals.</canvas>\n<script>const c=document.querySelector(\"#chart\").getContext(\"2d\"); c.fillStyle=\"teal\"; c.fillRect(20,20,90,100);</script>"
+      }
+    ],
+    "tryCode": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>HTML Canvas</title>\n</head>\n<body>\n  <main><h1>Canvas with fallback</h1><canvas id=\"chart\" width=\"320\" height=\"160\">Bar chart of monthly totals. A text equivalent should be provided nearby.</canvas><script>const canvas = document.querySelector(\"#chart\");\nconst context = canvas.getContext(\"2d\");\ncontext.fillStyle = \"teal\";\ncontext.fillRect(20, 20, 90, 100);</script></main>\n</body>\n</html>",
+    "mistakes": [
+      "In the HTML: HTML Canvas example, identify each step before adapting it.",
+      "For HTML: HTML Canvas, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging HTML: HTML Canvas, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use HTML: HTML Canvas for the problem it addresses, and explain why it fits.",
+      "For HTML: HTML Canvas, verify one typical case and one edge case.",
+      "When a test for HTML: HTML Canvas fails, use the error to guide one focused correction.",
+      "Adapt the HTML: HTML Canvas example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of HTML Canvas in HTML?",
+      "options": [
+        "The viewport meta tag maps the mobile layout viewport to device width. Do not disable zoom.",
+        "Canvas is a script-driven bitmap drawing surface. Provide fallback text and an accessible description.",
+        "Picture selects alternate image sources. Keep img as fallback; its alt text describes the displayed image.",
+        "Learn how to use colors in HTML."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of HTML Canvas: Canvas is a script-driven bitmap drawing surface. Provide fallback text and an accessible description."
+    },
+    "practiceTask": "Draw a simple shape on a canvas and provide accessible fallback text or an equivalent description."
+  },
+  {
+    "id": "svg",
+    "title": "HTML SVG",
+    "subtitle": "Inline SVG describes scalable vector graphics. Name meaningful graphics and hide decorative graphics from assistive technology.",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 15 min",
+    "heading": "HTML SVG",
+    "learningPoints": [
+      "Explain the main idea of HTML: HTML SVG and why it matters.",
+      "Identify the rule that applies to HTML: HTML SVG and describe when it is useful.",
+      "Trace the HTML: HTML SVG example and explain what each important part contributes.",
+      "Create a small SVG icon with a viewBox and an accessible title where needed.",
+      "Test a typical and an edge case for HTML: HTML SVG, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML SVG</h3><p><strong>What will you learn?</strong> In this lesson, you will learn inline svg describes scalable vector graphics. name meaningful graphics and hide decorative graphics from assistive technology.</p><p><strong>Why is this useful?</strong> This HTML lesson shows how HTML SVG applies and what its result means.</p><p><strong>How should you study?</strong> For HTML SVG, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Create a small SVG icon with a viewBox and an accessible title where needed.</p></section>",
+    "syntax": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-labelledby=\"t\"><title id=\"t\">Blue circle</title><circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"blue\" /></svg>",
+    "explanation": "<p><strong>What this means:</strong> Inline SVG describes scalable vector graphics. Name meaningful graphics and hide decorative graphics from assistive technology.</p><p><strong>How to study it:</strong> In this HTML example, identify the input, the HTML SVG rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>&lt;svg viewBox=&quot;0 0 100 100&quot; role=&quot;img&quot; aria-labelledby=&quot;t&quot;&gt;&lt;title id=&quot;t&quot;&gt;Blue circle&lt;/title&gt;&lt;circle cx=&quot;50&quot; cy=&quot;50&quot; r=&quot;40&quot; fill=&quot;blue&quot; /&gt;&lt;/svg&gt;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create a small SVG icon with a viewBox and an accessible title where needed.</p><p><strong>Self-check:</strong> Explain how the HTML SVG example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "HTML SVG — practical example",
+        "code": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-labelledby=\"t\"><title id=\"t\">Blue circle</title><circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"blue\" /></svg>"
+      }
+    ],
+    "tryCode": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>HTML SVG</title>\n</head>\n<body>\n  <main><h1>Inline SVG</h1><svg viewBox=\"0 0 100 100\" role=\"img\" aria-labelledby=\"circle-title\"><title id=\"circle-title\">Blue circle</title><circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"blue\"></circle></svg></main>\n</body>\n</html>",
+    "mistakes": [
+      "In the HTML: HTML SVG example, identify each step before adapting it.",
+      "For HTML: HTML SVG, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging HTML: HTML SVG, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use HTML: HTML SVG for the problem it addresses, and explain why it fits.",
+      "For HTML: HTML SVG, verify one typical case and one edge case.",
+      "When a test for HTML: HTML SVG fails, use the error to guide one focused correction.",
+      "Adapt the HTML: HTML SVG example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of HTML SVG in HTML?",
+      "options": [
+        "Inline SVG describes scalable vector graphics. Name meaningful graphics and hide decorative graphics from assistive technology.",
+        "This approach changes styling only; it does not change the program's data or logic.",
+        "Use nav for major navigation and label multiple navigation regions with distinct accessible names.",
+        "localStorage persists strings; sessionStorage lasts for a tab session. Never store secrets or trust stored values. These are JavaScript APIs."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of HTML SVG: Inline SVG describes scalable vector graphics. Name meaningful graphics and hide decorative graphics from assistive technology."
+    },
+    "practiceTask": "Create a small SVG icon with a viewBox and an accessible title where needed."
+  },
+  {
+    "id": "web-storage",
+    "title": "Web Storage",
+    "subtitle": "localStorage persists strings; sessionStorage lasts for a tab session. Never store secrets or trust stored values. These are JavaScript APIs.",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 15 min",
+    "heading": "Web Storage",
+    "learningPoints": [
+      "Explain the main idea of HTML: Web Storage and why it matters.",
+      "Identify the rule that applies to HTML: Web Storage and describe when it is useful.",
+      "Trace the HTML: Web Storage example and explain what each important part contributes.",
+      "Add a button that saves a non-sensitive theme preference, reload the page to read it, and add a control to clear it.",
+      "Test a typical and an edge case for HTML: Web Storage, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Web Storage</h3><p><strong>What will you learn?</strong> In this lesson, you will learn localstorage persists strings; sessionstorage lasts for a tab session. never store secrets or trust stored values. these are javascript apis.</p><p><strong>Why is this useful?</strong> This HTML lesson shows how Web Storage applies and what its result means.</p><p><strong>How should you study?</strong> For Web Storage, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Add a button that saves a non-sensitive theme preference, reload the page to read it, and add a control to clear it.</p></section>",
+    "syntax": "localStorage.setItem(\"theme\", \"dark\");\nconst theme = localStorage.getItem(\"theme\") || \"light\";",
+    "explanation": "<p><strong>What this means:</strong> localStorage persists strings; sessionStorage lasts for a tab session. Never store secrets or trust stored values. These are JavaScript APIs.</p><p><strong>How to study it:</strong> In this HTML example, identify the input, the Web Storage rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>localStorage.setItem(&quot;theme&quot;, &quot;dark&quot;);\nconst theme = localStorage.getItem(&quot;theme&quot;) || &quot;light&quot;;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Add a button that saves a non-sensitive theme preference, reload the page to read it, and add a control to clear it.</p><p><strong>Self-check:</strong> Explain how the Web Storage example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Web Storage — practical example",
+        "code": "localStorage.setItem(\"theme\", \"dark\");\nconst theme = localStorage.getItem(\"theme\") || \"light\";"
+      }
+    ],
+    "tryCode": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Web Storage</title>\n</head>\n<body>\n  <main><h1>Web Storage (JavaScript)</h1><p>Click to save a non-sensitive theme preference in this browser.</p><button id=\"save-theme\" type=\"button\">Save dark theme</button><button id=\"clear-theme\" type=\"button\">Clear saved theme</button><p id=\"theme-status\" role=\"status\">No preference loaded.</p><script>const status = document.querySelector(\"#theme-status\");\ntry {\n  const savedTheme = localStorage.getItem(\"course-theme\") || \"light\";\n  status.textContent = `Current theme: ${savedTheme}`;\n  document.querySelector(\"#save-theme\").addEventListener(\"click\", () => {\n    try { localStorage.setItem(\"course-theme\", \"dark\"); status.textContent = \"Saved theme: dark\"; }\n    catch (error) { status.textContent = \"Could not save this preference.\"; }\n  });\n  document.querySelector(\"#clear-theme\").addEventListener(\"click\", () => {\n    try { localStorage.removeItem(\"course-theme\"); status.textContent = \"Saved theme cleared.\"; }\n    catch (error) { status.textContent = \"Could not clear this preference.\"; }\n  });\n} catch (error) {\n  status.textContent = \"Storage is unavailable in this browser context.\";\n}</script></main>\n</body>\n</html>",
+    "mistakes": [
+      "In the HTML: Web Storage example, identify each step before adapting it.",
+      "For HTML: Web Storage, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging HTML: Web Storage, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use HTML: Web Storage for the problem it addresses, and explain why it fits.",
+      "For HTML: Web Storage, verify one typical case and one edge case.",
+      "When a test for HTML: Web Storage fails, use the error to guide one focused correction.",
+      "Adapt the HTML: Web Storage example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Web Storage in HTML?",
+      "options": [
+        "Understand the role of HTML in web development.",
+        "Responsive markup can offer image variants; CSS controls layout and responsive design.",
+        "Associate controls with visible labels, group related fields, explain errors in text, and preserve keyboard operation.",
+        "localStorage persists strings; sessionStorage lasts for a tab session. Never store secrets or trust stored values. These are JavaScript APIs."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Web Storage: localStorage persists strings; sessionStorage lasts for a tab session. Never store secrets or trust stored values. These are JavaScript APIs."
+    },
+    "practiceTask": "Add a button that saves a non-sensitive theme preference, reload the page to read it, and add a control to clear it."
+  },
+  {
+    "id": "geolocation",
+    "title": "Geolocation API",
+    "subtitle": "Geolocation requires user permission and a secure context. Handle denial and request location only when needed. This is a JavaScript API.",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 15 min",
+    "heading": "Geolocation API",
+    "learningPoints": [
+      "Explain the main idea of HTML: Geolocation API and why it matters.",
+      "Identify the rule that applies to HTML: Geolocation API and describe when it is useful.",
+      "Trace the HTML: Geolocation API example and explain what each important part contributes.",
+      "Request a location only after a button click and show a useful message when permission is denied or unavailable.",
+      "Test a typical and an edge case for HTML: Geolocation API, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Geolocation API</h3><p><strong>What will you learn?</strong> In this lesson, you will learn geolocation requires user permission and a secure context. handle denial and request location only when needed. this is a javascript api.</p><p><strong>Why is this useful?</strong> This HTML lesson shows how Geolocation API applies and what its result means.</p><p><strong>How should you study?</strong> For Geolocation API, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Request a location only after a button click and show a useful message when permission is denied or unavailable.</p></section>",
+    "syntax": "navigator.geolocation.getCurrentPosition(p => console.log(p.coords.latitude), e => console.log(\"Location unavailable\"));",
+    "explanation": "<p><strong>What this means:</strong> Geolocation requires user permission and a secure context. Handle denial and request location only when needed. This is a JavaScript API.</p><p><strong>How to study it:</strong> In this HTML example, identify the input, the Geolocation API rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>navigator.geolocation.getCurrentPosition(p =&gt; console.log(p.coords.latitude), e =&gt; console.log(&quot;Location unavailable&quot;));</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Request a location only after a button click and show a useful message when permission is denied or unavailable.</p><p><strong>Self-check:</strong> Explain how the Geolocation API example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Geolocation API — practical example",
+        "code": "navigator.geolocation.getCurrentPosition(p => console.log(p.coords.latitude), e => console.log(\"Location unavailable\"));"
+      }
+    ],
+    "tryCode": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Geolocation API</title>\n</head>\n<body>\n  <main><h1>Geolocation API (JavaScript)</h1><p>Location is requested only after you press the button. Permission may be denied.</p><button id=\"locate\" type=\"button\">Request my location</button><p id=\"location-status\" role=\"status\">Location has not been requested.</p><script>const locationStatus = document.querySelector(\"#location-status\");\ndocument.querySelector(\"#locate\").addEventListener(\"click\", () => {\n  if (!window.isSecureContext || !navigator.geolocation) {\n    locationStatus.textContent = \"Geolocation requires a supported browser and secure context.\";\n    return;\n  }\n  navigator.geolocation.getCurrentPosition(\n    position => { locationStatus.textContent = `Latitude: ${position.coords.latitude.toFixed(4)}`; },\n    () => { locationStatus.textContent = \"Location unavailable or permission denied.\"; }\n  );\n});</script></main>\n</body>\n</html>",
+    "mistakes": [
+      "In the HTML: Geolocation API example, identify each step before adapting it.",
+      "For HTML: Geolocation API, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging HTML: Geolocation API, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use HTML: Geolocation API for the problem it addresses, and explain why it fits.",
+      "For HTML: Geolocation API, verify one typical case and one edge case.",
+      "When a test for HTML: Geolocation API fails, use the error to guide one focused correction.",
+      "Adapt the HTML: Geolocation API example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Geolocation API in HTML?",
+      "options": [
+        "URLs encode reserved characters. Encode individual query values with JavaScript encodeURIComponent.",
+        "Understand the role of HTML in web development.",
+        "Geolocation requires user permission and a secure context. Handle denial and request location only when needed. This is a JavaScript API.",
+        "Understand the basic structure of an HTML document."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Geolocation API: Geolocation requires user permission and a secure context. Handle denial and request location only when needed. This is a JavaScript API."
+    },
+    "practiceTask": "Request a location only after a button click and show a useful message when permission is denied or unavailable."
+  },
+  {
+    "id": "drag-drop",
+    "title": "Drag and Drop API",
+    "subtitle": "Native drag and drop uses events; drop targets must prevent default dragover. Provide keyboard alternatives.",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 15 min",
+    "heading": "Drag and Drop API",
+    "learningPoints": [
+      "Explain the main idea of HTML: Drag and Drop API and why it matters.",
+      "Identify the rule that applies to HTML: Drag and Drop API and describe when it is useful.",
+      "Trace the HTML: Drag and Drop API example and explain what each important part contributes.",
+      "Move an item to a drop target by dragging it or by activating a keyboard-operable button.",
+      "Test a typical and an edge case for HTML: Drag and Drop API, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Drag and Drop API</h3><p><strong>What will you learn?</strong> In this lesson, you will learn native drag and drop uses events; drop targets must prevent default dragover. provide keyboard alternatives.</p><p><strong>Why is this useful?</strong> This HTML lesson shows how Drag and Drop API applies and what its result means.</p><p><strong>How should you study?</strong> For Drag and Drop API, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Move an item to a drop target by dragging it or by activating a keyboard-operable button.</p></section>",
+    "syntax": "<div draggable=\"true\" id=\"card\">Move this card</div><div id=\"target\">Drop here</div>\n<script>const card = document.querySelector(\"#card\");\nconst target = document.querySelector(\"#target\");\ncard.addEventListener(\"dragstart\", event => event.dataTransfer.setData(\"text/plain\", \"card\"));\ntarget.addEventListener(\"dragover\", event => event.preventDefault());\ntarget.addEventListener(\"drop\", event => { event.preventDefault(); target.append(card); });</script>",
+    "explanation": "<p><strong>What this means:</strong> Native drag and drop uses events; drop targets must prevent default dragover. Provide keyboard alternatives.</p><p><strong>How to study it:</strong> In this HTML example, identify the input, the Drag and Drop API rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>&lt;div draggable=&quot;true&quot; id=&quot;card&quot;&gt;Move this card&lt;/div&gt;&lt;div id=&quot;target&quot;&gt;Drop here&lt;/div&gt;\n&lt;script&gt;const card = document.querySelector(&quot;#card&quot;);\nconst target = document.querySelector(&quot;#target&quot;);\ncard.addEventListener(&quot;dragstart&quot;, event =&gt; event.dataTransfer.setData(&quot;text/plain&quot;, &quot;card&quot;));\ntarget.addEventListener(&quot;dragover&quot;, event =&gt; event.preventDefault());\ntarget.addEventListener(&quot;drop&quot;, event =&gt; { event.preventDefault(); target.append(card); });&lt;/script&gt;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Move an item to a drop target by dragging it or by activating a keyboard-operable button.</p><p><strong>Self-check:</strong> Explain how the Drag and Drop API example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Drag and Drop API — practical example",
+        "code": "<div draggable=\"true\" id=\"card\">Move this card</div><div id=\"target\">Drop here</div>\n<script>const card = document.querySelector(\"#card\");\nconst target = document.querySelector(\"#target\");\ncard.addEventListener(\"dragstart\", event => event.dataTransfer.setData(\"text/plain\", \"card\"));\ntarget.addEventListener(\"dragover\", event => event.preventDefault());\ntarget.addEventListener(\"drop\", event => { event.preventDefault(); target.append(card); });</script>"
+      }
+    ],
+    "tryCode": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Drag and Drop API</title>\n</head>\n<body>\n  <main><h1>Drag and drop with keyboard alternative</h1><p>Drag the card to the target, or use the button.</p><div id=\"card\" draggable=\"true\" tabindex=\"0\" aria-label=\"Movable course card\">Course card</div><div id=\"target\" aria-label=\"Drop target\">Drop target</div><button id=\"move-card\" type=\"button\">Move card to target</button><p id=\"move-status\" role=\"status\"></p><script>const card = document.querySelector(\"#card\");\nconst target = document.querySelector(\"#target\");\nconst status = document.querySelector(\"#move-status\");\nfunction moveCard() { target.append(card); status.textContent = \"Card moved to target.\"; }\ncard.addEventListener(\"dragstart\", event => event.dataTransfer.setData(\"text/plain\", \"course-card\"));\ntarget.addEventListener(\"dragover\", event => event.preventDefault());\ntarget.addEventListener(\"drop\", event => { event.preventDefault(); moveCard(); });\ndocument.querySelector(\"#move-card\").addEventListener(\"click\", moveCard);</script></main>\n</body>\n</html>",
+    "mistakes": [
+      "In the HTML: Drag and Drop API example, identify each step before adapting it.",
+      "For HTML: Drag and Drop API, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging HTML: Drag and Drop API, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use HTML: Drag and Drop API for the problem it addresses, and explain why it fits.",
+      "For HTML: Drag and Drop API, verify one typical case and one edge case.",
+      "When a test for HTML: Drag and Drop API fails, use the error to guide one focused correction.",
+      "Adapt the HTML: Drag and Drop API example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Drag and Drop API in HTML?",
+      "options": [
+        "Use elements by meaning so browsers, search engines, and assistive technology understand page structure.",
+        "Native drag and drop uses events; drop targets must prevent default dragover. Provide keyboard alternatives.",
+        "Learn how to write comments in HTML.",
+        "Geolocation requires user permission and a secure context. Handle denial and request location only when needed. This is a JavaScript API."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Drag and Drop API: Native drag and drop uses events; drop targets must prevent default dragover. Provide keyboard alternatives."
+    },
+    "practiceTask": "Move an item to a drop target by dragging it or by activating a keyboard-operable button."
+  },
+  {
+    "id": "web-workers",
+    "title": "Web Workers",
+    "subtitle": "A worker runs JavaScript off the main thread and exchanges messages; it cannot manipulate the DOM directly.",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 15 min",
+    "heading": "Web Workers",
+    "learningPoints": [
+      "Explain the main idea of HTML: Web Workers and why it matters.",
+      "Identify the rule that applies to HTML: Web Workers and describe when it is useful.",
+      "Trace the HTML: Web Workers example and explain what each important part contributes.",
+      "Send a number to a worker, display its response, and handle unsupported browsers or worker errors.",
+      "Test a typical and an edge case for HTML: Web Workers, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Web Workers</h3><p><strong>What will you learn?</strong> In this lesson, you will learn a worker runs javascript off the main thread and exchanges messages; it cannot manipulate the dom directly.</p><p><strong>Why is this useful?</strong> This HTML lesson shows how Web Workers applies and what its result means.</p><p><strong>How should you study?</strong> For Web Workers, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Send a number to a worker, display its response, and handle unsupported browsers or worker errors.</p></section>",
+    "syntax": "// page.js: const w=new Worker(\"worker.js\"); w.postMessage(21); w.onmessage=e=>console.log(e.data);\n// worker.js: onmessage=e=>postMessage(e.data*2);",
+    "explanation": "<p><strong>What this means:</strong> A worker runs JavaScript off the main thread and exchanges messages; it cannot manipulate the DOM directly.</p><p><strong>How to study it:</strong> In this HTML example, identify the input, the Web Workers rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>// page.js: const w=new Worker(&quot;worker.js&quot;); w.postMessage(21); w.onmessage=e=&gt;console.log(e.data);\n// worker.js: onmessage=e=&gt;postMessage(e.data*2);</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Send a number to a worker, display its response, and handle unsupported browsers or worker errors.</p><p><strong>Self-check:</strong> Explain how the Web Workers example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Web Workers — practical example",
+        "code": "// page.js: const w=new Worker(\"worker.js\"); w.postMessage(21); w.onmessage=e=>console.log(e.data);\n// worker.js: onmessage=e=>postMessage(e.data*2);"
+      }
+    ],
+    "tryCode": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Web Workers</title>\n</head>\n<body>\n  <main><h1>Web Worker example</h1><p>The worker doubles a number off the main thread.</p><button id=\"start-worker\" type=\"button\">Start worker</button><p id=\"worker-status\" role=\"status\">Worker is idle.</p><script>const workerStatus = document.querySelector(\"#worker-status\");\ndocument.querySelector(\"#start-worker\").addEventListener(\"click\", () => {\n  if (!(\"Worker\" in window)) { workerStatus.textContent = \"Web Workers are not supported here.\"; return; }\n  const workerCode = \"onmessage = event => postMessage(event.data * 2);\";\n  const workerUrl = URL.createObjectURL(new Blob([workerCode], { type: \"text/javascript\" }));\n  const worker = new Worker(workerUrl);\n  worker.onmessage = event => { workerStatus.textContent = `Result: ${event.data}`; worker.terminate(); URL.revokeObjectURL(workerUrl); };\n  worker.onerror = () => { workerStatus.textContent = \"Worker failed.\"; worker.terminate(); URL.revokeObjectURL(workerUrl); };\n  worker.postMessage(21);\n});</script></main>\n</body>\n</html>",
+    "mistakes": [
+      "In the HTML: Web Workers example, identify each step before adapting it.",
+      "For HTML: Web Workers, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging HTML: Web Workers, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use HTML: Web Workers for the problem it addresses, and explain why it fits.",
+      "For HTML: Web Workers, verify one typical case and one edge case.",
+      "When a test for HTML: Web Workers fails, use the error to guide one focused correction.",
+      "Adapt the HTML: Web Workers example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Web Workers in HTML?",
+      "options": [
+        "A worker runs JavaScript off the main thread and exchanges messages; it cannot manipulate the DOM directly.",
+        "Use footer for authorship, related links, or contact details for its nearest page or section.",
+        "Associate controls with visible labels, group related fields, explain errors in text, and preserve keyboard operation.",
+        "Figure groups self-contained media or code with an optional caption; informative images need useful alt text."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Web Workers: A worker runs JavaScript off the main thread and exchanges messages; it cannot manipulate the DOM directly."
+    },
+    "practiceTask": "Send a number to a worker, display its response, and handle unsupported browsers or worker errors."
+  },
+  {
+    "id": "web-apis",
+    "title": "Web APIs",
+    "subtitle": "Browser APIs expose capabilities mostly through JavaScript. Check support, permissions, errors, and secure-context requirements.",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 15 min",
+    "heading": "Web APIs",
+    "learningPoints": [
+      "Explain the main idea of HTML: Web APIs and why it matters.",
+      "Identify the rule that applies to HTML: Web APIs and describe when it is useful.",
+      "Trace the HTML: Web APIs example and explain what each important part contributes.",
+      "Use the Clipboard API after a button click, then provide manual-copy guidance when it is unavailable.",
+      "Test a typical and an edge case for HTML: Web APIs, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Web APIs</h3><p><strong>What will you learn?</strong> In this lesson, you will learn browser apis expose capabilities mostly through javascript. check support, permissions, errors, and secure-context requirements.</p><p><strong>Why is this useful?</strong> This HTML lesson shows how Web APIs applies and what its result means.</p><p><strong>How should you study?</strong> For Web APIs, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Use the Clipboard API after a button click, then provide manual-copy guidance when it is unavailable.</p></section>",
+    "syntax": "async function copyText() {\n  if (!(\"clipboard\" in navigator)) {\n    // Offer a manual-copy fallback.\n    return;\n  }\n  await navigator.clipboard.writeText(\"Copied\");\n}",
+    "explanation": "<p><strong>What this means:</strong> Browser APIs expose capabilities mostly through JavaScript. Check support, permissions, errors, and secure-context requirements.</p><p><strong>How to study it:</strong> In this HTML example, identify the input, the Web APIs rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>async function copyText() {\n  if (!(&quot;clipboard&quot; in navigator)) {\n    // Offer a manual-copy fallback.\n    return;\n  }\n  await navigator.clipboard.writeText(&quot;Copied&quot;);\n}</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Use the Clipboard API after a button click, then provide manual-copy guidance when it is unavailable.</p><p><strong>Self-check:</strong> Explain how the Web APIs example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Web APIs — practical example",
+        "code": "async function copyText() {\n  if (!(\"clipboard\" in navigator)) {\n    // Offer a manual-copy fallback.\n    return;\n  }\n  await navigator.clipboard.writeText(\"Copied\");\n}"
+      }
+    ],
+    "tryCode": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Web APIs</title>\n</head>\n<body>\n  <main><h1>Clipboard API (JavaScript)</h1><button id=\"copy-text\" type=\"button\">Copy example text</button><p id=\"copy-status\" role=\"status\">Clipboard has not been used.</p><p id=\"manual-copy\">Example text: copied text</p><script>const copyStatus = document.querySelector(\"#copy-status\");\ndocument.querySelector(\"#copy-text\").addEventListener(\"click\", async () => {\n  if (!navigator.clipboard || !window.isSecureContext) { copyStatus.textContent = \"Clipboard API unavailable. Select and copy the example text manually.\"; return; }\n  try { await navigator.clipboard.writeText(\"copied text\"); copyStatus.textContent = \"Text copied.\"; }\n  catch { copyStatus.textContent = \"Copy was not permitted. Select and copy the example text manually.\"; }\n});</script></main>\n</body>\n</html>",
+    "mistakes": [
+      "In the HTML: Web APIs example, identify each step before adapting it.",
+      "For HTML: Web APIs, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging HTML: Web APIs, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use HTML: Web APIs for the problem it addresses, and explain why it fits.",
+      "For HTML: Web APIs, verify one typical case and one edge case.",
+      "When a test for HTML: Web APIs fails, use the error to guide one focused correction.",
+      "Adapt the HTML: Web APIs example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Web APIs in HTML?",
+      "options": [
+        "Article is self-contained content that could be reused or distributed independently, such as a post or news story.",
+        "This code does not execute. It only organizes content in the document.",
+        "Declare UTF-8 early in the document head and save the file using the same encoding.",
+        "Browser APIs expose capabilities mostly through JavaScript. Check support, permissions, errors, and secure-context requirements."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Web APIs: Browser APIs expose capabilities mostly through JavaScript. Check support, permissions, errors, and secure-context requirements."
+    },
+    "practiceTask": "Use the Clipboard API after a button click, then provide manual-copy guidance when it is unavailable."
+  },
+  {
+    "id": "accessibility",
+    "title": "HTML Accessibility",
+    "subtitle": "Start with semantic elements, logical headings, keyboard support, visible labels, and text alternatives; test with keyboard and assistive technology.",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 15 min",
+    "heading": "HTML Accessibility",
+    "learningPoints": [
+      "Explain the main idea of HTML: HTML Accessibility and why it matters.",
+      "Identify the rule that applies to HTML: HTML Accessibility and describe when it is useful.",
+      "Trace the HTML: HTML Accessibility example and explain what each important part contributes.",
+      "Test headings, landmarks, link names, keyboard navigation, and alternative text.",
+      "Test a typical and an edge case for HTML: HTML Accessibility, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML Accessibility</h3><p><strong>What will you learn?</strong> In this lesson, you will learn start with semantic elements, logical headings, keyboard support, visible labels, and text alternatives; test with keyboard and assistive technology.</p><p><strong>Why is this useful?</strong> This HTML lesson shows how HTML Accessibility applies and what its result means.</p><p><strong>How should you study?</strong> For HTML Accessibility, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Test headings, landmarks, link names, keyboard navigation, and alternative text.</p></section>",
+    "syntax": "<main><h1>Account settings</h1><a href=\"#email\">Skip to email settings</a><section id=\"email\"><h2>Email</h2>...</section></main>",
+    "explanation": "<p><strong>What this means:</strong> Start with semantic elements, logical headings, keyboard support, visible labels, and text alternatives; test with keyboard and assistive technology.</p><p><strong>How to study it:</strong> In this HTML example, identify the input, the HTML Accessibility rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>&lt;main&gt;&lt;h1&gt;Account settings&lt;/h1&gt;&lt;a href=&quot;#email&quot;&gt;Skip to email settings&lt;/a&gt;&lt;section id=&quot;email&quot;&gt;&lt;h2&gt;Email&lt;/h2&gt;...&lt;/section&gt;&lt;/main&gt;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Test headings, landmarks, link names, keyboard navigation, and alternative text.</p><p><strong>Self-check:</strong> Explain how the HTML Accessibility example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "HTML Accessibility — practical example",
+        "code": "<main><h1>Account settings</h1><a href=\"#email\">Skip to email settings</a><section id=\"email\"><h2>Email</h2>...</section></main>"
+      }
+    ],
+    "tryCode": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>HTML Accessibility</title>\n</head>\n<body>\n  <main><a href=\"#email\">Skip to email settings</a><h1>Account settings</h1><section id=\"email\" aria-labelledby=\"email-title\"><h2 id=\"email-title\">Email</h2><p>Change the email address associated with your account.</p><label for=\"email-address\">Email address</label><input id=\"email-address\" type=\"email\" autocomplete=\"email\"></section></main>\n</body>\n</html>",
+    "mistakes": [
+      "In the HTML: HTML Accessibility example, identify each step before adapting it.",
+      "For HTML: HTML Accessibility, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging HTML: HTML Accessibility, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use HTML: HTML Accessibility for the problem it addresses, and explain why it fits.",
+      "For HTML: HTML Accessibility, verify one typical case and one edge case.",
+      "When a test for HTML: HTML Accessibility fails, use the error to guide one focused correction.",
+      "Adapt the HTML: HTML Accessibility example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of HTML Accessibility in HTML?",
+      "options": [
+        "Understand the basic structure of an HTML document.",
+        "Browser APIs expose capabilities mostly through JavaScript. Check support, permissions, errors, and secure-context requirements.",
+        "Start with semantic elements, logical headings, keyboard support, visible labels, and text alternatives; test with keyboard and assistive technology.",
+        "Responsive markup can offer image variants; CSS controls layout and responsive design."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of HTML Accessibility: Start with semantic elements, logical headings, keyboard support, visible labels, and text alternatives; test with keyboard and assistive technology."
+    },
+    "practiceTask": "Test headings, landmarks, link names, keyboard navigation, and alternative text."
+  },
+  {
+    "id": "aria",
+    "title": "ARIA",
+    "subtitle": "ARIA adds accessible names, roles, and states when native HTML cannot express a custom widget. Prefer native controls and synchronize state.",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 15 min",
+    "heading": "ARIA",
+    "learningPoints": [
+      "Explain the main idea of HTML: ARIA and why it matters.",
+      "Identify the rule that applies to HTML: ARIA and describe when it is useful.",
+      "Trace the HTML: ARIA example and explain what each important part contributes.",
+      "Use native HTML semantics first and add ARIA only when it supplies missing meaning.",
+      "Test a typical and an edge case for HTML: ARIA, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to ARIA</h3><p><strong>What will you learn?</strong> In this lesson, you will learn aria adds accessible names, roles, and states when native html cannot express a custom widget. prefer native controls and synchronize state.</p><p><strong>Why is this useful?</strong> This HTML lesson shows how ARIA applies and what its result means.</p><p><strong>How should you study?</strong> For ARIA, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Use native HTML semantics first and add ARIA only when it supplies missing meaning.</p></section>",
+    "syntax": "<button aria-expanded=\"false\" aria-controls=\"details\">Show details</button><div id=\"details\" hidden>More information</div>",
+    "explanation": "<p><strong>What this means:</strong> ARIA adds accessible names, roles, and states when native HTML cannot express a custom widget. Prefer native controls and synchronize state.</p><p><strong>How to study it:</strong> In this HTML example, identify the input, the ARIA rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>&lt;button aria-expanded=&quot;false&quot; aria-controls=&quot;details&quot;&gt;Show details&lt;/button&gt;&lt;div id=&quot;details&quot; hidden&gt;More information&lt;/div&gt;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Use native HTML semantics first and add ARIA only when it supplies missing meaning.</p><p><strong>Self-check:</strong> Explain how the ARIA example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "ARIA — practical example",
+        "code": "<button aria-expanded=\"false\" aria-controls=\"details\">Show details</button><div id=\"details\" hidden>More information</div>"
+      }
+    ],
+    "tryCode": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>ARIA</title>\n</head>\n<body>\n  <main><h1>Disclosure button</h1><button id=\"details-toggle\" type=\"button\" aria-expanded=\"false\" aria-controls=\"details\">Show details</button><div id=\"details\" hidden><p>Additional information is available here.</p></div><script>const toggle = document.querySelector(\"#details-toggle\");\nconst details = document.querySelector(\"#details\");\ntoggle.addEventListener(\"click\", () => {\n  const expanded = toggle.getAttribute(\"aria-expanded\") === \"true\";\n  toggle.setAttribute(\"aria-expanded\", String(!expanded));\n  details.hidden = expanded;\n  toggle.textContent = expanded ? \"Show details\" : \"Hide details\";\n});</script></main>\n</body>\n</html>",
+    "mistakes": [
+      "In the HTML: ARIA example, identify each step before adapting it.",
+      "For HTML: ARIA, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging HTML: ARIA, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use HTML: ARIA for the problem it addresses, and explain why it fits.",
+      "For HTML: ARIA, verify one typical case and one edge case.",
+      "When a test for HTML: ARIA fails, use the error to guide one focused correction.",
+      "Adapt the HTML: ARIA example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of ARIA in HTML?",
+      "options": [
+        "This code does not execute. It only organizes content in the document.",
+        "ARIA adds accessible names, roles, and states when native HTML cannot express a custom widget. Prefer native controls and synchronize state.",
+        "Character references display reserved characters. Use UTF-8 for ordinary text.",
+        "Use header for introductory content belonging to a page or section."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of ARIA: ARIA adds accessible names, roles, and states when native HTML cannot express a custom widget. Prefer native controls and synchronize state."
+    },
+    "practiceTask": "Use native HTML semantics first and add ARIA only when it supplies missing meaning."
+  },
+  {
+    "id": "accessible-forms",
+    "title": "Accessible Forms",
+    "subtitle": "Associate controls with visible labels, group related fields, explain errors in text, and preserve keyboard operation.",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 15 min",
+    "heading": "Accessible Forms",
+    "learningPoints": [
+      "Explain the main idea of HTML: Accessible Forms and why it matters.",
+      "Identify the rule that applies to HTML: Accessible Forms and describe when it is useful.",
+      "Trace the HTML: Accessible Forms example and explain what each important part contributes.",
+      "Add a visible label, required email input, help text, and a submit button; test keyboard navigation and invalid input.",
+      "Test a typical and an edge case for HTML: Accessible Forms, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Accessible Forms</h3><p><strong>What will you learn?</strong> In this lesson, you will learn associate controls with visible labels, group related fields, explain errors in text, and preserve keyboard operation.</p><p><strong>Why is this useful?</strong> This HTML lesson shows how Accessible Forms applies and what its result means.</p><p><strong>How should you study?</strong> For Accessible Forms, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Add a visible label, required email input, help text, and a submit button; test keyboard navigation and invalid input.</p></section>",
+    "syntax": "<label for=\"email\">Email</label><input id=\"email\" name=\"email\" type=\"email\" required aria-describedby=\"help\"><p id=\"help\">We send a confirmation link.</p>",
+    "explanation": "<p><strong>What this means:</strong> Associate controls with visible labels, group related fields, explain errors in text, and preserve keyboard operation.</p><p><strong>How to study it:</strong> In this HTML example, identify the input, the Accessible Forms rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>&lt;label for=&quot;email&quot;&gt;Email&lt;/label&gt;&lt;input id=&quot;email&quot; name=&quot;email&quot; type=&quot;email&quot; required aria-describedby=&quot;help&quot;&gt;&lt;p id=&quot;help&quot;&gt;We send a confirmation link.&lt;/p&gt;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Add a visible label, required email input, help text, and a submit button; test keyboard navigation and invalid input.</p><p><strong>Self-check:</strong> Explain how the Accessible Forms example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Accessible Forms — practical example",
+        "code": "<label for=\"email\">Email</label><input id=\"email\" name=\"email\" type=\"email\" required aria-describedby=\"help\"><p id=\"help\">We send a confirmation link.</p>"
+      }
+    ],
+    "tryCode": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Accessible Forms</title>\n</head>\n<body>\n  <main><h1>Accessible email form</h1><form><label for=\"email\">Email</label><input id=\"email\" name=\"email\" type=\"email\" required aria-describedby=\"email-help\"><p id=\"email-help\">We send a confirmation link to this address.</p><button type=\"submit\">Continue</button></form></main>\n</body>\n</html>",
+    "mistakes": [
+      "In the HTML: Accessible Forms example, identify each step before adapting it.",
+      "For HTML: Accessible Forms, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging HTML: Accessible Forms, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use HTML: Accessible Forms for the problem it addresses, and explain why it fits.",
+      "For HTML: Accessible Forms, verify one typical case and one edge case.",
+      "When a test for HTML: Accessible Forms fails, use the error to guide one focused correction.",
+      "Adapt the HTML: Accessible Forms example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Accessible Forms in HTML?",
+      "options": [
+        "Associate controls with visible labels, group related fields, explain errors in text, and preserve keyboard operation.",
+        "Declare UTF-8 early in the document head and save the file using the same encoding.",
+        "Aside contains complementary content related to nearby content, such as a glossary or related links.",
+        "Learn how to use colors in HTML."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Accessible Forms: Associate controls with visible labels, group related fields, explain errors in text, and preserve keyboard operation."
+    },
+    "practiceTask": "Add a visible label, required email input, help text, and a submit button; test keyboard navigation and invalid input."
+  },
+  {
+    "id": "picture",
+    "title": "HTML Picture",
+    "subtitle": "Picture selects alternate image sources. Keep img as fallback; its alt text describes the displayed image.",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 15 min",
+    "heading": "HTML Picture",
+    "learningPoints": [
+      "Explain the main idea of HTML: HTML Picture and why it matters.",
+      "Identify the rule that applies to HTML: HTML Picture and describe when it is useful.",
+      "Trace the HTML: HTML Picture example and explain what each important part contributes.",
+      "Use picture/source for an appropriate responsive image and keep a useful fallback img.",
+      "Test a typical and an edge case for HTML: HTML Picture, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to HTML Picture</h3><p><strong>What will you learn?</strong> In this lesson, you will learn picture selects alternate image sources. keep img as fallback; its alt text describes the displayed image.</p><p><strong>Why is this useful?</strong> This HTML lesson shows how HTML Picture applies and what its result means.</p><p><strong>How should you study?</strong> For HTML Picture, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Use picture/source for an appropriate responsive image and keep a useful fallback img.</p></section>",
+    "syntax": "<picture><source media=\"(max-width: 600px)\" srcset=\"portrait.jpg\"><source type=\"image/avif\" srcset=\"photo.avif\"><img src=\"photo.jpg\" alt=\"Red bridge over a river\"></picture>",
+    "explanation": "<p><strong>What this means:</strong> Picture selects alternate image sources. Keep img as fallback; its alt text describes the displayed image.</p><p><strong>How to study it:</strong> In this HTML example, identify the input, the HTML Picture rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>&lt;picture&gt;&lt;source media=&quot;(max-width: 600px)&quot; srcset=&quot;portrait.jpg&quot;&gt;&lt;source type=&quot;image/avif&quot; srcset=&quot;photo.avif&quot;&gt;&lt;img src=&quot;photo.jpg&quot; alt=&quot;Red bridge over a river&quot;&gt;&lt;/picture&gt;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Use picture/source for an appropriate responsive image and keep a useful fallback img.</p><p><strong>Self-check:</strong> Explain how the HTML Picture example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "HTML Picture — practical example",
+        "code": "<picture><source media=\"(max-width: 600px)\" srcset=\"portrait.jpg\"><source type=\"image/avif\" srcset=\"photo.avif\"><img src=\"photo.jpg\" alt=\"Red bridge over a river\"></picture>"
+      }
+    ],
+    "tryCode": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>HTML Picture</title>\n</head>\n<body>\n  <main><h1>Responsive picture</h1><p>The img remains the fallback and provides alternative text.</p><picture><source media=\"(max-width: 600px)\" srcset=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNjAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTYwIDEwMCI+PHJlY3Qgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxMDAiIGZpbGw9IiNlNmY0ZjEiLz48Y2lyY2xlIGN4PSI4MCIgY3k9IjUwIiByPSIzMiIgZmlsbD0iIzA4N2Y2ZSIvPjwvc3ZnPg== 1x\"><img src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNjAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTYwIDEwMCI+PHJlY3Qgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxMDAiIGZpbGw9IiNlNmY0ZjEiLz48Y2lyY2xlIGN4PSI4MCIgY3k9IjUwIiByPSIzMiIgZmlsbD0iIzA4N2Y2ZSIvPjwvc3ZnPg==\" width=\"160\" height=\"100\" alt=\"Blue circle on a pale background\"></picture></main>\n</body>\n</html>",
+    "mistakes": [
+      "In the HTML: HTML Picture example, identify each step before adapting it.",
+      "For HTML: HTML Picture, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging HTML: HTML Picture, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use HTML: HTML Picture for the problem it addresses, and explain why it fits.",
+      "For HTML: HTML Picture, verify one typical case and one edge case.",
+      "When a test for HTML: HTML Picture fails, use the error to guide one focused correction.",
+      "Adapt the HTML: HTML Picture example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of HTML Picture in HTML?",
+      "options": [
+        "localStorage persists strings; sessionStorage lasts for a tab session. Never store secrets or trust stored values. These are JavaScript APIs.",
+        "Character references display reserved characters. Use UTF-8 for ordinary text.",
+        "Article is self-contained content that could be reused or distributed independently, such as a post or news story.",
+        "Picture selects alternate image sources. Keep img as fallback; its alt text describes the displayed image."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of HTML Picture: Picture selects alternate image sources. Keep img as fallback; its alt text describes the displayed image."
+    },
+    "practiceTask": "Use picture/source for an appropriate responsive image and keep a useful fallback img."
+  },
+  {
+    "id": "form-attributes",
+    "title": "Form Validation and Submission",
+    "subtitle": "Use form action and method deliberately. Native validation helps users, but server-side validation is still required.",
+    "difficulty": "🟣 Advanced",
+    "duration": "⏱️ 15 min",
+    "heading": "Form Validation and Submission",
+    "learningPoints": [
+      "Explain the main idea of HTML: Form Validation and Submission and why it matters.",
+      "Identify the rule that applies to HTML: Form Validation and Submission and describe when it is useful.",
+      "Trace the HTML: Form Validation and Submission example and explain what each important part contributes.",
+      "Test the required email field with valid and invalid values, then explain why real submissions also need server-side validation.",
+      "Test a typical and an edge case for HTML: Form Validation and Submission, then compare the results."
+    ],
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Form Validation and Submission</h3><p><strong>What will you learn?</strong> In this lesson, you will learn use form action and method deliberately. native validation helps users, but server-side validation is still required.</p><p><strong>Why is this useful?</strong> This HTML lesson shows how Form Validation and Submission applies and what its result means.</p><p><strong>How should you study?</strong> For Form Validation and Submission, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Test the required email field with valid and invalid values, then explain why real submissions also need server-side validation.</p></section>",
+    "syntax": "<form action=\"/subscribe\" method=\"post\"><label for=\"mail\">Email</label><input id=\"mail\" name=\"email\" type=\"email\" required><button>Subscribe</button></form>",
+    "explanation": "<p><strong>What this means:</strong> Use form action and method deliberately. Native validation helps users, but server-side validation is still required.</p><p><strong>How to study it:</strong> In this HTML example, identify the input, the Form Validation and Submission rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>&lt;form action=&quot;/subscribe&quot; method=&quot;post&quot;&gt;&lt;label for=&quot;mail&quot;&gt;Email&lt;/label&gt;&lt;input id=&quot;mail&quot; name=&quot;email&quot; type=&quot;email&quot; required&gt;&lt;button&gt;Subscribe&lt;/button&gt;&lt;/form&gt;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Test the required email field with valid and invalid values, then explain why real submissions also need server-side validation.</p><p><strong>Self-check:</strong> Explain how the Form Validation and Submission example works, then test one typical case and one edge case.</p>",
+    "examples": [
+      {
+        "title": "Form Validation and Submission — practical example",
+        "code": "<form action=\"/subscribe\" method=\"post\"><label for=\"mail\">Email</label><input id=\"mail\" name=\"email\" type=\"email\" required><button>Subscribe</button></form>"
+      }
+    ],
+    "tryCode": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Form Validation and Submission</title>\n</head>\n<body>\n  <main><h1>Form validation and submission</h1><p>This demo shows browser-side validation only; a real service must validate submitted data on the server.</p><form id=\"subscribe\" action=\"#\" method=\"get\"><label for=\"mail\">Email</label><input id=\"mail\" name=\"email\" type=\"email\" required><button type=\"submit\">Subscribe</button></form><p id=\"form-status\" role=\"status\"></p><script>document.querySelector(\"#subscribe\").addEventListener(\"submit\", event => {\n  event.preventDefault();\n  document.querySelector(\"#form-status\").textContent = \"Browser validation passed. Connect a server endpoint to process this form.\";\n});</script></main>\n</body>\n</html>",
+    "mistakes": [
+      "In the HTML: Form Validation and Submission example, identify each step before adapting it.",
+      "For HTML: Form Validation and Submission, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging HTML: Form Validation and Submission, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use HTML: Form Validation and Submission for the problem it addresses, and explain why it fits.",
+      "For HTML: Form Validation and Submission, verify one typical case and one edge case.",
+      "When a test for HTML: Form Validation and Submission fails, use the error to guide one focused correction.",
+      "Adapt the HTML: Form Validation and Submission example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Form Validation and Submission in HTML?",
+      "options": [
+        "Inline SVG describes scalable vector graphics. Name meaningful graphics and hide decorative graphics from assistive technology.",
+        "Unicode characters can be written directly in UTF-8 documents; numeric references are another option.",
+        "Use form action and method deliberately. Native validation helps users, but server-side validation is still required.",
+        "A worker runs JavaScript off the main thread and exchanges messages; it cannot manipulate the DOM directly."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Form Validation and Submission: Use form action and method deliberately. Native validation helps users, but server-side validation is still required."
+    },
+    "practiceTask": "Test the required email field with valid and invalid values, then explain why real submissions also need server-side validation."
+  }
+]

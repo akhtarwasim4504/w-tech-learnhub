@@ -1,0 +1,12 @@
+{
+  "name": "wtech-wasim-site",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install:backend": "npm --prefix my-website-backend install",
+    "start": "npm --prefix my-website-backend start",
+    "dev": "npm --prefix my-website-backend run dev",
+    "check": "node scripts/check-project.js",
+    "test:api": "node scripts/test-auth-api.js"
+  }
+}

@@ -1,0 +1,707 @@
+[
+  {
+    "id": "syntax",
+    "title": "Syntax and Variables",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "Python uses indentation to define blocks and provides readable syntax for variables, expressions and statements.",
+    "learningPoints": [
+      "Explain the main idea of Python: Syntax and Variables and why it matters.",
+      "Identify the rule that applies to Python: Syntax and Variables and describe when it is useful.",
+      "Trace the Python: Syntax and Variables example and explain what each important part contributes.",
+      "Write a short script that stores a learner name and score, then prints a formatted summary.",
+      "Test a typical and an edge case for Python: Syntax and Variables, then compare the results."
+    ],
+    "syntax": "name = \"Wasim\"\nage = 20\nprint(name, age)",
+    "examples": [
+      {
+        "title": "Syntax and Variables — practical example",
+        "code": "name = \"Wasim\"\nage = 20\nprint(name, age)"
+      }
+    ],
+    "tryCode": "name = \"Wasim\"\nage = 20\nprint(name, age)",
+    "mistakes": [
+      "In the Python: Syntax and Variables example, identify each step before adapting it.",
+      "For Python: Syntax and Variables, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Python: Syntax and Variables, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Python: Syntax and Variables for the problem it addresses, and explain why it fits.",
+      "For Python: Syntax and Variables, verify one typical case and one edge case.",
+      "When a test for Python: Syntax and Variables fails, use the error to guide one focused correction.",
+      "Adapt the Python: Syntax and Variables example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Syntax and Variables in Python?",
+      "options": [
+        "No output",
+        "A syntax error will occur",
+        "Wasim 20",
+        "Python uses indentation to define blocks and provides readable syntax for variables, expressions…"
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Syntax and Variables: Python uses indentation to define blocks and provides readable syntax for variables, expressions and statements."
+    },
+    "explanation": "<p><strong>What this means:</strong> Python uses indentation to define blocks and provides readable syntax for variables, expressions and statements.</p><p><strong>How to study it:</strong> In this Python example, identify the input, the Syntax and Variables rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>name = &quot;Wasim&quot;\nage = 20\nprint(name, age)</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Write a short script that stores a learner name and score, then prints a formatted summary.</p><p><strong>Self-check:</strong> Explain how the Syntax and Variables example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Write a short script that stores a learner name and score, then prints a formatted summary.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Syntax and Variables</h3><p><strong>What will you learn?</strong> In this lesson, you will learn python uses indentation to define blocks and provides readable syntax for variables, expressions and statements.</p><p><strong>Why is this useful?</strong> This Python lesson shows how Syntax and Variables applies and what its result means.</p><p><strong>How should you study?</strong> For Syntax and Variables, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Write a short script that stores a learner name and score, then prints a formatted summary.</p></section>"
+  },
+  {
+    "id": "types",
+    "title": "Data Types",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "Python includes numbers, strings, booleans, lists, tuples, sets, dictionaries and None.",
+    "learningPoints": [
+      "Explain the main idea of Python: Data Types and why it matters.",
+      "Identify the rule that applies to Python: Data Types and describe when it is useful.",
+      "Trace the Python: Data Types example and explain what each important part contributes.",
+      "Convert a text value such as \"42\" to an integer and handle a value that cannot be converted.",
+      "Test a typical and an edge case for Python: Data Types, then compare the results."
+    ],
+    "syntax": "age = int(\"20\")\nskills = [\"HTML\", \"Python\"]\nuser = {\"name\": \"Wasim\"}",
+    "examples": [
+      {
+        "title": "Data Types — practical example",
+        "code": "age = int(\"20\")\nskills = [\"HTML\", \"Python\"]\nuser = {\"name\": \"Wasim\"}"
+      }
+    ],
+    "tryCode": "age = int(\"20\")\nskills = [\"HTML\", \"Python\"]\nuser = {\"name\": \"Wasim\"}",
+    "mistakes": [
+      "In the Python: Data Types example, identify each step before adapting it.",
+      "For Python: Data Types, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Python: Data Types, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Python: Data Types for the problem it addresses, and explain why it fits.",
+      "For Python: Data Types, verify one typical case and one edge case.",
+      "When a test for Python: Data Types fails, use the error to guide one focused correction.",
+      "Adapt the Python: Data Types example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Data Types in Python?",
+      "options": [
+        "Automated tests verify behavior and protect against regressions. pytest is commonly used for readable Python tests.",
+        "Python includes numbers, strings, booleans, lists, tuples, sets, dictionaries and None.",
+        "Python collections model ordered data, immutable sequences, unique values and key-value relationships.",
+        "The pathlib module provides a modern API for paths, while with ensures files are closed safely."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Data Types: Python includes numbers, strings, booleans, lists, tuples, sets, dictionaries and None."
+    },
+    "explanation": "<p><strong>What this means:</strong> Python includes numbers, strings, booleans, lists, tuples, sets, dictionaries and None.</p><p><strong>How to study it:</strong> In this Python example, identify the input, the Data Types rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>age = int(&quot;20&quot;)\nskills = [&quot;HTML&quot;, &quot;Python&quot;]\nuser = {&quot;name&quot;: &quot;Wasim&quot;}</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Convert a text value such as &quot;42&quot; to an integer and handle a value that cannot be converted.</p><p><strong>Self-check:</strong> Explain how the Data Types example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Convert a text value such as \"42\" to an integer and handle a value that cannot be converted.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Data Types</h3><p><strong>What will you learn?</strong> In this lesson, you will learn python includes numbers, strings, booleans, lists, tuples, sets, dictionaries and none.</p><p><strong>Why is this useful?</strong> This Python lesson shows how Data Types applies and what its result means.</p><p><strong>How should you study?</strong> For Data Types, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Convert a text value such as &quot;42&quot; to an integer and handle a value that cannot be converted.</p></section>"
+  },
+  {
+    "id": "conditions",
+    "title": "Conditions",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "if, elif and else control program decisions using truthy and falsy values.",
+    "learningPoints": [
+      "Explain the main idea of Python: Conditions and why it matters.",
+      "Identify the rule that applies to Python: Conditions and describe when it is useful.",
+      "Trace the Python: Conditions example and explain what each important part contributes.",
+      "Classify a score as pass or fail using a boundary value of 40.",
+      "Test a typical and an edge case for Python: Conditions, then compare the results."
+    ],
+    "syntax": "age = 20\nif age >= 18:\n    print(\"Adult\")\nelse:\n    print(\"Minor\")",
+    "examples": [
+      {
+        "title": "Conditions — practical example",
+        "code": "age = 20\nif age >= 18:\n    print(\"Adult\")\nelse:\n    print(\"Minor\")"
+      }
+    ],
+    "tryCode": "age = 20\nif age >= 18:\n    print(\"Adult\")\nelse:\n    print(\"Minor\")",
+    "mistakes": [
+      "In the Python: Conditions example, identify each step before adapting it.",
+      "For Python: Conditions, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Python: Conditions, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Python: Conditions for the problem it addresses, and explain why it fits.",
+      "For Python: Conditions, verify one typical case and one edge case.",
+      "When a test for Python: Conditions fails, use the error to guide one focused correction.",
+      "Adapt the Python: Conditions example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Conditions in Python?",
+      "options": [
+        "if, elif and else control program decisions using truthy and falsy values.",
+        "Modules split Python code into reusable files and packages organize larger applications.",
+        "asyncio supports cooperative concurrency for I/O-bound work. async functions pause at await points while other tasks can progress.",
+        "Python includes numbers, strings, booleans, lists, tuples, sets, dictionaries and None."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Conditions: if, elif and else control program decisions using truthy and falsy values."
+    },
+    "explanation": "<p><strong>What this means:</strong> if, elif and else control program decisions using truthy and falsy values.</p><p><strong>How to study it:</strong> In this Python example, identify the input, the Conditions rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>age = 20\nif age &gt;= 18:\n    print(&quot;Adult&quot;)\nelse:\n    print(&quot;Minor&quot;)</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Classify a score as pass or fail using a boundary value of 40.</p><p><strong>Self-check:</strong> Explain how the Conditions example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Classify a score as pass or fail using a boundary value of 40.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Conditions</h3><p><strong>What will you learn?</strong> In this lesson, you will learn if, elif and else control program decisions using truthy and falsy values.</p><p><strong>Why is this useful?</strong> This Python lesson shows how Conditions applies and what its result means.</p><p><strong>How should you study?</strong> For Conditions, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Classify a score as pass or fail using a boundary value of 40.</p></section>"
+  },
+  {
+    "id": "loops",
+    "title": "Loops",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "for iterates over items while while repeats while a condition remains true.",
+    "learningPoints": [
+      "Explain the main idea of Python: Loops and why it matters.",
+      "Identify the rule that applies to Python: Loops and describe when it is useful.",
+      "Trace the Python: Loops example and explain what each important part contributes.",
+      "Print the first five multiples of a number and verify the loop stops at the right point.",
+      "Test a typical and an edge case for Python: Loops, then compare the results."
+    ],
+    "syntax": "skills = [\"HTML\", \"Python\", \"JavaScript\"]\nfor index, skill in enumerate(skills, start=1):\n    print(index, skill)",
+    "examples": [
+      {
+        "title": "Loops — practical example",
+        "code": "skills = [\"HTML\", \"Python\", \"JavaScript\"]\nfor index, skill in enumerate(skills, start=1):\n    print(index, skill)"
+      }
+    ],
+    "tryCode": "skills = [\"HTML\", \"Python\", \"JavaScript\"]\nfor index, skill in enumerate(skills, start=1):\n    print(index, skill)",
+    "mistakes": [
+      "In the Python: Loops example, identify each step before adapting it.",
+      "For Python: Loops, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Python: Loops, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Python: Loops for the problem it addresses, and explain why it fits.",
+      "For Python: Loops, verify one typical case and one edge case.",
+      "When a test for Python: Loops fails, use the error to guide one focused correction.",
+      "Adapt the Python: Loops example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Loops in Python?",
+      "options": [
+        "Classes combine state and behavior. Python supports inheritance, composition, properties and special methods.",
+        "Python uses indentation to define blocks and provides readable syntax for variables, expressions and statements.",
+        "Exceptions represent failures that normal control flow should handle. try/except can recover or translate errors.",
+        "for iterates over items while while repeats while a condition remains true."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Loops: for iterates over items while while repeats while a condition remains true."
+    },
+    "explanation": "<p><strong>What this means:</strong> for iterates over items while while repeats while a condition remains true.</p><p><strong>How to study it:</strong> In this Python example, identify the input, the Loops rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>skills = [&quot;HTML&quot;, &quot;Python&quot;, &quot;JavaScript&quot;]\nfor index, skill in enumerate(skills, start=1):\n    print(index, skill)</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Print the first five multiples of a number and verify the loop stops at the right point.</p><p><strong>Self-check:</strong> Explain how the Loops example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Print the first five multiples of a number and verify the loop stops at the right point.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Loops</h3><p><strong>What will you learn?</strong> In this lesson, you will learn for iterates over items while while repeats while a condition remains true.</p><p><strong>Why is this useful?</strong> This Python lesson shows how Loops applies and what its result means.</p><p><strong>How should you study?</strong> For Loops, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Print the first five multiples of a number and verify the loop stops at the right point.</p></section>"
+  },
+  {
+    "id": "collections",
+    "title": "Lists, Tuples, Sets and Dictionaries",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Python collections model ordered data, immutable sequences, unique values and key-value relationships.",
+    "learningPoints": [
+      "Explain the main idea of Python: Lists, Tuples, Sets and Dictionaries and why it matters.",
+      "Identify the rule that applies to Python: Lists, Tuples, Sets and Dictionaries and describe when it is useful.",
+      "Trace the Python: Lists, Tuples, Sets and Dictionaries example and explain what each important part contributes.",
+      "Store three subject marks in a dictionary and calculate their average.",
+      "Test a typical and an edge case for Python: Lists, Tuples, Sets and Dictionaries, then compare the results."
+    ],
+    "syntax": "skills = {\"HTML\", \"Python\"}\nprofile = {\"name\":\"Wasim\", \"skills\": list(skills)}",
+    "examples": [
+      {
+        "title": "Lists, Tuples, Sets and Dictionaries — practical example",
+        "code": "skills = {\"HTML\", \"Python\"}\nprofile = {\"name\":\"Wasim\", \"skills\": list(skills)}"
+      }
+    ],
+    "tryCode": "skills = {\"HTML\", \"Python\"}\nprofile = {\"name\":\"Wasim\", \"skills\": list(skills)}",
+    "mistakes": [
+      "In the Python: Lists, Tuples, Sets and Dictionaries example, identify each step before adapting it.",
+      "For Python: Lists, Tuples, Sets and Dictionaries, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Python: Lists, Tuples, Sets and Dictionaries, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Python: Lists, Tuples, Sets and Dictionaries for the problem it addresses, and explain why it fits.",
+      "For Python: Lists, Tuples, Sets and Dictionaries, verify one typical case and one edge case.",
+      "When a test for Python: Lists, Tuples, Sets and Dictionaries fails, use the error to guide one focused correction.",
+      "Adapt the Python: Lists, Tuples, Sets and Dictionaries example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Lists, Tuples, Sets and Dictionaries in Python?",
+      "options": [
+        "List, set and dictionary comprehensions create collections concisely from iterable data.",
+        "This approach changes styling only; it does not change the program's data or logic.",
+        "Python collections model ordered data, immutable sequences, unique values and key-value relationships.",
+        "asyncio supports cooperative concurrency for I/O-bound work. async functions pause at await points while other tasks can progress."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Lists, Tuples, Sets and Dictionaries: Python collections model ordered data, immutable sequences, unique values and key-value relationships."
+    },
+    "explanation": "<p><strong>What this means:</strong> Python collections model ordered data, immutable sequences, unique values and key-value relationships.</p><p><strong>How to study it:</strong> In this Python example, identify the input, the Lists, Tuples, Sets and Dictionaries rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>skills = {&quot;HTML&quot;, &quot;Python&quot;}\nprofile = {&quot;name&quot;:&quot;Wasim&quot;, &quot;skills&quot;: list(skills)}</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Store three subject marks in a dictionary and calculate their average.</p><p><strong>Self-check:</strong> Explain how the Lists, Tuples, Sets and Dictionaries example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Store three subject marks in a dictionary and calculate their average.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Lists, Tuples, Sets and Dictionaries</h3><p><strong>What will you learn?</strong> In this lesson, you will learn python collections model ordered data, immutable sequences, unique values and key-value relationships.</p><p><strong>Why is this useful?</strong> This Python lesson shows how Lists, Tuples, Sets and Dictionaries applies and what its result means.</p><p><strong>How should you study?</strong> For Lists, Tuples, Sets and Dictionaries, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Store three subject marks in a dictionary and calculate their average.</p></section>"
+  },
+  {
+    "id": "functions",
+    "title": "Functions",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Functions group reusable behavior and can accept positional, keyword, default and variable-length arguments.",
+    "learningPoints": [
+      "Explain the main idea of Python: Functions and why it matters.",
+      "Identify the rule that applies to Python: Functions and describe when it is useful.",
+      "Trace the Python: Functions example and explain what each important part contributes.",
+      "Create a function that accepts two numbers and returns their sum; test zero and negative values.",
+      "Test a typical and an edge case for Python: Functions, then compare the results."
+    ],
+    "syntax": "def greet(name, greeting=\"Hello\"):\n    return f\"{greeting}, {name}!\"",
+    "examples": [
+      {
+        "title": "Functions — practical example",
+        "code": "def greet(name, greeting=\"Hello\"):\n    return f\"{greeting}, {name}!\""
+      }
+    ],
+    "tryCode": "def greet(name, greeting=\"Hello\"):\n    return f\"{greeting}, {name}!\"",
+    "mistakes": [
+      "In the Python: Functions example, identify each step before adapting it.",
+      "For Python: Functions, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Python: Functions, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Python: Functions for the problem it addresses, and explain why it fits.",
+      "For Python: Functions, verify one typical case and one edge case.",
+      "When a test for Python: Functions fails, use the error to guide one focused correction.",
+      "Adapt the Python: Functions example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Functions in Python?",
+      "options": [
+        "List, set and dictionary comprehensions create collections concisely from iterable data.",
+        "Functions group reusable behavior and can accept positional, keyword, default and variable-length arguments.",
+        "This approach changes styling only; it does not change the program's data or logic.",
+        "Generators yield values lazily, allowing programs to process large streams without loading everything into memory."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Functions: Functions group reusable behavior and can accept positional, keyword, default and variable-length arguments."
+    },
+    "explanation": "<p><strong>What this means:</strong> Functions group reusable behavior and can accept positional, keyword, default and variable-length arguments.</p><p><strong>How to study it:</strong> In this Python example, identify the input, the Functions rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>def greet(name, greeting=&quot;Hello&quot;):\n    return f&quot;{greeting}, {name}!&quot;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create a function that accepts two numbers and returns their sum; test zero and negative values.</p><p><strong>Self-check:</strong> Explain how the Functions example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Create a function that accepts two numbers and returns their sum; test zero and negative values.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Functions</h3><p><strong>What will you learn?</strong> In this lesson, you will learn functions group reusable behavior and can accept positional, keyword, default and variable-length arguments.</p><p><strong>Why is this useful?</strong> This Python lesson shows how Functions applies and what its result means.</p><p><strong>How should you study?</strong> For Functions, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Create a function that accepts two numbers and returns their sum; test zero and negative values.</p></section>"
+  },
+  {
+    "id": "comprehensions",
+    "title": "Comprehensions",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "List, set and dictionary comprehensions create collections concisely from iterable data.",
+    "learningPoints": [
+      "Explain the main idea of Python: Comprehensions and why it matters.",
+      "Identify the rule that applies to Python: Comprehensions and describe when it is useful.",
+      "Trace the Python: Comprehensions example and explain what each important part contributes.",
+      "Create a list of squares for only the even numbers in a small list.",
+      "Test a typical and an edge case for Python: Comprehensions, then compare the results."
+    ],
+    "syntax": "squares = [n*n for n in range(1, 6)]",
+    "examples": [
+      {
+        "title": "Comprehensions — practical example",
+        "code": "squares = [n*n for n in range(1, 6)]"
+      }
+    ],
+    "tryCode": "squares = [n*n for n in range(1, 6)]",
+    "mistakes": [
+      "In the Python: Comprehensions example, identify each step before adapting it.",
+      "For Python: Comprehensions, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Python: Comprehensions, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Python: Comprehensions for the problem it addresses, and explain why it fits.",
+      "For Python: Comprehensions, verify one typical case and one edge case.",
+      "When a test for Python: Comprehensions fails, use the error to guide one focused correction.",
+      "Adapt the Python: Comprehensions example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Comprehensions in Python?",
+      "options": [
+        "List, set and dictionary comprehensions create collections concisely from iterable data.",
+        "Python includes numbers, strings, booleans, lists, tuples, sets, dictionaries and None.",
+        "This approach changes styling only; it does not change the program's data or logic.",
+        "asyncio supports cooperative concurrency for I/O-bound work. async functions pause at await points while other tasks can progress."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Comprehensions: List, set and dictionary comprehensions create collections concisely from iterable data."
+    },
+    "explanation": "<p><strong>What this means:</strong> List, set and dictionary comprehensions create collections concisely from iterable data.</p><p><strong>How to study it:</strong> In this Python example, identify the input, the Comprehensions rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>squares = [n*n for n in range(1, 6)]</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create a list of squares for only the even numbers in a small list.</p><p><strong>Self-check:</strong> Explain how the Comprehensions example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Create a list of squares for only the even numbers in a small list.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Comprehensions</h3><p><strong>What will you learn?</strong> In this lesson, you will learn list, set and dictionary comprehensions create collections concisely from iterable data.</p><p><strong>Why is this useful?</strong> This Python lesson shows how Comprehensions applies and what its result means.</p><p><strong>How should you study?</strong> For Comprehensions, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Create a list of squares for only the even numbers in a small list.</p></section>"
+  },
+  {
+    "id": "modules",
+    "title": "Modules and Packages",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Modules split Python code into reusable files and packages organize larger applications.",
+    "learningPoints": [
+      "Explain the main idea of Python: Modules and Packages and why it matters.",
+      "Identify the rule that applies to Python: Modules and Packages and describe when it is useful.",
+      "Trace the Python: Modules and Packages example and explain what each important part contributes.",
+      "Move a reusable helper into a separate module and import it from a small script.",
+      "Test a typical and an edge case for Python: Modules and Packages, then compare the results."
+    ],
+    "syntax": "import math\n\nradius = 5\narea = math.pi * radius ** 2\nprint(round(area, 2))",
+    "examples": [
+      {
+        "title": "Modules and Packages — practical example",
+        "code": "import math\n\nradius = 5\narea = math.pi * radius ** 2\nprint(round(area, 2))"
+      }
+    ],
+    "tryCode": "import math\n\nradius = 5\narea = math.pi * radius ** 2\nprint(round(area, 2))",
+    "mistakes": [
+      "In the Python: Modules and Packages example, identify each step before adapting it.",
+      "For Python: Modules and Packages, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Python: Modules and Packages, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Python: Modules and Packages for the problem it addresses, and explain why it fits.",
+      "For Python: Modules and Packages, verify one typical case and one edge case.",
+      "When a test for Python: Modules and Packages fails, use the error to guide one focused correction.",
+      "Adapt the Python: Modules and Packages example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Modules and Packages in Python?",
+      "options": [
+        "Python collections model ordered data, immutable sequences, unique values and key-value relationships.",
+        "for iterates over items while while repeats while a condition remains true.",
+        "if, elif and else control program decisions using truthy and falsy values.",
+        "Modules split Python code into reusable files and packages organize larger applications."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Modules and Packages: Modules split Python code into reusable files and packages organize larger applications."
+    },
+    "explanation": "<p><strong>What this means:</strong> Modules split Python code into reusable files and packages organize larger applications.</p><p><strong>How to study it:</strong> In this Python example, identify the input, the Modules and Packages rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>import math\n\nradius = 5\narea = math.pi * radius ** 2\nprint(round(area, 2))</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Move a reusable helper into a separate module and import it from a small script.</p><p><strong>Self-check:</strong> Explain how the Modules and Packages example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Move a reusable helper into a separate module and import it from a small script.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Modules and Packages</h3><p><strong>What will you learn?</strong> In this lesson, you will learn modules split python code into reusable files and packages organize larger applications.</p><p><strong>Why is this useful?</strong> This Python lesson shows how Modules and Packages applies and what its result means.</p><p><strong>How should you study?</strong> For Modules and Packages, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Move a reusable helper into a separate module and import it from a small script.</p></section>"
+  },
+  {
+    "id": "files",
+    "title": "Files and Paths",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "The pathlib module provides a modern API for paths, while with ensures files are closed safely.",
+    "learningPoints": [
+      "Explain the main idea of Python: Files and Paths and why it matters.",
+      "Identify the rule that applies to Python: Files and Paths and describe when it is useful.",
+      "Trace the Python: Files and Paths example and explain what each important part contributes.",
+      "Write text to a file, read it back, and handle the case where the file is missing.",
+      "Test a typical and an edge case for Python: Files and Paths, then compare the results."
+    ],
+    "syntax": "from pathlib import Path\npath = Path(\"notes.txt\")\npath.write_text(\"Hello\", encoding=\"utf-8\")",
+    "examples": [
+      {
+        "title": "Files and Paths — practical example",
+        "code": "from pathlib import Path\npath = Path(\"notes.txt\")\npath.write_text(\"Hello\", encoding=\"utf-8\")"
+      }
+    ],
+    "tryCode": "from pathlib import Path\npath = Path(\"notes.txt\")\npath.write_text(\"Hello\", encoding=\"utf-8\")",
+    "mistakes": [
+      "In the Python: Files and Paths example, identify each step before adapting it.",
+      "For Python: Files and Paths, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Python: Files and Paths, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Python: Files and Paths for the problem it addresses, and explain why it fits.",
+      "For Python: Files and Paths, verify one typical case and one edge case.",
+      "When a test for Python: Files and Paths fails, use the error to guide one focused correction.",
+      "Adapt the Python: Files and Paths example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Files and Paths in Python?",
+      "options": [
+        "Exceptions represent failures that normal control flow should handle. try/except can recover or translate errors.",
+        "Classes combine state and behavior. Python supports inheritance, composition, properties and special methods.",
+        "The pathlib module provides a modern API for paths, while with ensures files are closed safely.",
+        "Modules split Python code into reusable files and packages organize larger applications."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Files and Paths: The pathlib module provides a modern API for paths, while with ensures files are closed safely."
+    },
+    "explanation": "<p><strong>What this means:</strong> The pathlib module provides a modern API for paths, while with ensures files are closed safely.</p><p><strong>How to study it:</strong> In this Python example, identify the input, the Files and Paths rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>from pathlib import Path\npath = Path(&quot;notes.txt&quot;)\npath.write_text(&quot;Hello&quot;, encoding=&quot;utf-8&quot;)</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Write text to a file, read it back, and handle the case where the file is missing.</p><p><strong>Self-check:</strong> Explain how the Files and Paths example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Write text to a file, read it back, and handle the case where the file is missing.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Files and Paths</h3><p><strong>What will you learn?</strong> In this lesson, you will learn the pathlib module provides a modern api for paths, while with ensures files are closed safely.</p><p><strong>Why is this useful?</strong> This Python lesson shows how Files and Paths applies and what its result means.</p><p><strong>How should you study?</strong> For Files and Paths, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Write text to a file, read it back, and handle the case where the file is missing.</p></section>"
+  },
+  {
+    "id": "exceptions",
+    "title": "Exceptions",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Exceptions represent failures that normal control flow should handle. try/except can recover or translate errors.",
+    "learningPoints": [
+      "Explain the main idea of Python: Exceptions and why it matters.",
+      "Identify the rule that applies to Python: Exceptions and describe when it is useful.",
+      "Trace the Python: Exceptions example and explain what each important part contributes.",
+      "Convert user-provided text to a number and display a helpful message for invalid input.",
+      "Test a typical and an edge case for Python: Exceptions, then compare the results."
+    ],
+    "syntax": "text = \"not a number\"\ntry:\n    value = int(text)\nexcept ValueError:\n    print(\"Please enter a whole number.\")\n    value = 0",
+    "examples": [
+      {
+        "title": "Exceptions — practical example",
+        "code": "text = \"not a number\"\ntry:\n    value = int(text)\nexcept ValueError:\n    print(\"Please enter a whole number.\")\n    value = 0"
+      }
+    ],
+    "tryCode": "text = \"not a number\"\ntry:\n    value = int(text)\nexcept ValueError:\n    print(\"Please enter a whole number.\")\n    value = 0",
+    "mistakes": [
+      "In the Python: Exceptions example, identify each step before adapting it.",
+      "For Python: Exceptions, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Python: Exceptions, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Python: Exceptions for the problem it addresses, and explain why it fits.",
+      "For Python: Exceptions, verify one typical case and one edge case.",
+      "When a test for Python: Exceptions fails, use the error to guide one focused correction.",
+      "Adapt the Python: Exceptions example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Exceptions in Python?",
+      "options": [
+        "Broad exceptions hide programming mistakes and make debugging harder.",
+        "Exceptions represent failures that normal control flow should handle. try/except can recover or translate errors.",
+        "Generators yield values lazily, allowing programs to process large streams without loading everything into memory.",
+        "Virtual environments isolate dependencies, while pyproject.toml describes modern Python projects and tooling."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Exceptions: Exceptions represent failures that normal control flow should handle. try/except can recover or translate errors."
+    },
+    "explanation": "<p><strong>What this means:</strong> Exceptions represent failures that normal control flow should handle. try/except can recover or translate errors.</p><p><strong>How to study it:</strong> In this Python example, identify the input, the Exceptions rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>text = &quot;not a number&quot;\ntry:\n    value = int(text)\nexcept ValueError:\n    print(&quot;Please enter a whole number.&quot;)\n    value = 0</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Convert user-provided text to a number and display a helpful message for invalid input.</p><p><strong>Self-check:</strong> Explain how the Exceptions example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Convert user-provided text to a number and display a helpful message for invalid input.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Exceptions</h3><p><strong>What will you learn?</strong> In this lesson, you will learn exceptions represent failures that normal control flow should handle. try/except can recover or translate errors.</p><p><strong>Why is this useful?</strong> This Python lesson shows how Exceptions applies and what its result means.</p><p><strong>How should you study?</strong> For Exceptions, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Convert user-provided text to a number and display a helpful message for invalid input.</p></section>"
+  },
+  {
+    "id": "classes",
+    "title": "Classes and OOP",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Classes combine state and behavior. Python supports inheritance, composition, properties and special methods.",
+    "learningPoints": [
+      "Explain the main idea of Python: Classes and OOP and why it matters.",
+      "Identify the rule that applies to Python: Classes and OOP and describe when it is useful.",
+      "Trace the Python: Classes and OOP example and explain what each important part contributes.",
+      "Create a Student class with a name and marks, then add a method that reports the result.",
+      "Test a typical and an edge case for Python: Classes and OOP, then compare the results."
+    ],
+    "syntax": "class User:\n    def __init__(self, name):\n        self.name = name\n\n    def greet(self):\n        return f\"Hi {self.name}\"",
+    "examples": [
+      {
+        "title": "Classes and OOP — practical example",
+        "code": "class User:\n    def __init__(self, name):\n        self.name = name\n\n    def greet(self):\n        return f\"Hi {self.name}\""
+      }
+    ],
+    "tryCode": "class User:\n    def __init__(self, name):\n        self.name = name\n\n    def greet(self):\n        return f\"Hi {self.name}\"",
+    "mistakes": [
+      "In the Python: Classes and OOP example, identify each step before adapting it.",
+      "For Python: Classes and OOP, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Python: Classes and OOP, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Python: Classes and OOP for the problem it addresses, and explain why it fits.",
+      "For Python: Classes and OOP, verify one typical case and one edge case.",
+      "When a test for Python: Classes and OOP fails, use the error to guide one focused correction.",
+      "Adapt the Python: Classes and OOP example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Classes and OOP in Python?",
+      "options": [
+        "Classes combine state and behavior. Python supports inheritance, composition, properties and special methods.",
+        "Virtual environments isolate dependencies, while pyproject.toml describes modern Python projects and tooling.",
+        "Python includes numbers, strings, booleans, lists, tuples, sets, dictionaries and None.",
+        "List, set and dictionary comprehensions create collections concisely from iterable data."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Classes and OOP: Classes combine state and behavior. Python supports inheritance, composition, properties and special methods."
+    },
+    "explanation": "<p><strong>What this means:</strong> Classes combine state and behavior. Python supports inheritance, composition, properties and special methods.</p><p><strong>How to study it:</strong> In this Python example, identify the input, the Classes and OOP rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>class User:\n    def __init__(self, name):\n        self.name = name\n\n    def greet(self):\n        return f&quot;Hi {self.name}&quot;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create a Student class with a name and marks, then add a method that reports the result.</p><p><strong>Self-check:</strong> Explain how the Classes and OOP example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Create a Student class with a name and marks, then add a method that reports the result.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Classes and OOP</h3><p><strong>What will you learn?</strong> In this lesson, you will learn classes combine state and behavior. python supports inheritance, composition, properties and special methods.</p><p><strong>Why is this useful?</strong> This Python lesson shows how Classes and OOP applies and what its result means.</p><p><strong>How should you study?</strong> For Classes and OOP, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Create a Student class with a name and marks, then add a method that reports the result.</p></section>"
+  },
+  {
+    "id": "iterators",
+    "title": "Iterators and Generators",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Generators yield values lazily, allowing programs to process large streams without loading everything into memory.",
+    "learningPoints": [
+      "Explain the main idea of Python: Iterators and Generators and why it matters.",
+      "Identify the rule that applies to Python: Iterators and Generators and describe when it is useful.",
+      "Trace the Python: Iterators and Generators example and explain what each important part contributes.",
+      "Build a generator that yields a few values one at a time and observe when each value is produced.",
+      "Test a typical and an edge case for Python: Iterators and Generators, then compare the results."
+    ],
+    "syntax": "def numbers(limit):\n    for n in range(limit):\n        yield n",
+    "examples": [
+      {
+        "title": "Iterators and Generators — practical example",
+        "code": "def numbers(limit):\n    for n in range(limit):\n        yield n"
+      }
+    ],
+    "tryCode": "def numbers(limit):\n    for n in range(limit):\n        yield n",
+    "mistakes": [
+      "In the Python: Iterators and Generators example, identify each step before adapting it.",
+      "For Python: Iterators and Generators, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Python: Iterators and Generators, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Python: Iterators and Generators for the problem it addresses, and explain why it fits.",
+      "For Python: Iterators and Generators, verify one typical case and one edge case.",
+      "When a test for Python: Iterators and Generators fails, use the error to guide one focused correction.",
+      "Adapt the Python: Iterators and Generators example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Iterators and Generators in Python?",
+      "options": [
+        "A generator loads every value into memory before it is returned.",
+        "List, set and dictionary comprehensions create collections concisely from iterable data.",
+        "Virtual environments isolate dependencies, while pyproject.toml describes modern Python projects and tooling.",
+        "Generators yield values lazily, allowing programs to process large streams without loading everything into memory."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Iterators and Generators: Generators yield values lazily, allowing programs to process large streams without loading everything into memory."
+    },
+    "explanation": "<p><strong>What this means:</strong> Generators yield values lazily, allowing programs to process large streams without loading everything into memory.</p><p><strong>How to study it:</strong> In this Python example, identify the input, the Iterators and Generators rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>def numbers(limit):\n    for n in range(limit):\n        yield n</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a generator that yields a few values one at a time and observe when each value is produced.</p><p><strong>Self-check:</strong> Explain how the Iterators and Generators example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a generator that yields a few values one at a time and observe when each value is produced.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Iterators and Generators</h3><p><strong>What will you learn?</strong> In this lesson, you will learn generators yield values lazily, allowing programs to process large streams without loading everything into memory.</p><p><strong>Why is this useful?</strong> This Python lesson shows how Iterators and Generators applies and what its result means.</p><p><strong>How should you study?</strong> For Iterators and Generators, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a generator that yields a few values one at a time and observe when each value is produced.</p></section>"
+  },
+  {
+    "id": "testing",
+    "title": "Testing",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Automated tests verify behavior and protect against regressions. pytest is commonly used for readable Python tests.",
+    "learningPoints": [
+      "Explain the main idea of Python: Testing and why it matters.",
+      "Identify the rule that applies to Python: Testing and describe when it is useful.",
+      "Trace the Python: Testing example and explain what each important part contributes.",
+      "Write tests for a function using a normal input, a boundary input, and an invalid input.",
+      "Test a typical and an edge case for Python: Testing, then compare the results."
+    ],
+    "syntax": "def add(a,b): return a+b\n\ndef test_add():\n    assert add(2,3) == 5",
+    "examples": [
+      {
+        "title": "Testing — practical example",
+        "code": "def add(a,b): return a+b\n\ndef test_add():\n    assert add(2,3) == 5"
+      }
+    ],
+    "tryCode": "def add(a,b): return a+b\n\ndef test_add():\n    assert add(2,3) == 5",
+    "mistakes": [
+      "In the Python: Testing example, identify each step before adapting it.",
+      "For Python: Testing, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Python: Testing, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Python: Testing for the problem it addresses, and explain why it fits.",
+      "For Python: Testing, verify one typical case and one edge case.",
+      "When a test for Python: Testing fails, use the error to guide one focused correction.",
+      "Adapt the Python: Testing example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Testing in Python?",
+      "options": [
+        "Generators yield values lazily, allowing programs to process large streams without loading everything into memory.",
+        "for iterates over items while while repeats while a condition remains true.",
+        "Automated tests verify behavior and protect against regressions. pytest is commonly used for readable Python tests.",
+        "if, elif and else control program decisions using truthy and falsy values."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Testing: Automated tests verify behavior and protect against regressions. pytest is commonly used for readable Python tests."
+    },
+    "explanation": "<p><strong>What this means:</strong> Automated tests verify behavior and protect against regressions. pytest is commonly used for readable Python tests.</p><p><strong>How to study it:</strong> In this Python example, identify the input, the Testing rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>def add(a,b): return a+b\n\ndef test_add():\n    assert add(2,3) == 5</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Write tests for a function using a normal input, a boundary input, and an invalid input.</p><p><strong>Self-check:</strong> Explain how the Testing example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Write tests for a function using a normal input, a boundary input, and an invalid input.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Testing</h3><p><strong>What will you learn?</strong> In this lesson, you will learn automated tests verify behavior and protect against regressions. pytest is commonly used for readable python tests.</p><p><strong>Why is this useful?</strong> This Python lesson shows how Testing applies and what its result means.</p><p><strong>How should you study?</strong> For Testing, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Write tests for a function using a normal input, a boundary input, and an invalid input.</p></section>"
+  },
+  {
+    "id": "async",
+    "title": "Asyncio and Concurrency",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "asyncio supports cooperative concurrency for I/O-bound work. async functions pause at await points while other tasks can progress.",
+    "learningPoints": [
+      "Explain the main idea of Python: Asyncio and Concurrency and why it matters.",
+      "Identify the rule that applies to Python: Asyncio and Concurrency and describe when it is useful.",
+      "Trace the Python: Asyncio and Concurrency example and explain what each important part contributes.",
+      "Write two small async tasks and compare sequential waiting with awaiting them together.",
+      "Test a typical and an edge case for Python: Asyncio and Concurrency, then compare the results."
+    ],
+    "syntax": "import asyncio\n\nasync def main():\n    await asyncio.sleep(1)\n    print(\"done\")\n\nasyncio.run(main())",
+    "examples": [
+      {
+        "title": "Asyncio and Concurrency — practical example",
+        "code": "import asyncio\n\nasync def main():\n    await asyncio.sleep(1)\n    print(\"done\")\n\nasyncio.run(main())"
+      }
+    ],
+    "tryCode": "import asyncio\n\nasync def main():\n    await asyncio.sleep(1)\n    print(\"done\")\n\nasyncio.run(main())",
+    "mistakes": [
+      "In the Python: Asyncio and Concurrency example, identify each step before adapting it.",
+      "For Python: Asyncio and Concurrency, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Python: Asyncio and Concurrency, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Python: Asyncio and Concurrency for the problem it addresses, and explain why it fits.",
+      "For Python: Asyncio and Concurrency, verify one typical case and one edge case.",
+      "When a test for Python: Asyncio and Concurrency fails, use the error to guide one focused correction.",
+      "Adapt the Python: Asyncio and Concurrency example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Asyncio and Concurrency in Python?",
+      "options": [
+        "Classes combine state and behavior. Python supports inheritance, composition, properties and special methods.",
+        "asyncio supports cooperative concurrency for I/O-bound work. async functions pause at await points while other tasks can progress.",
+        "Functions group reusable behavior and can accept positional, keyword, default and variable-length arguments.",
+        "asyncio.run() cannot be called inside an already running event loop."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Asyncio and Concurrency: asyncio supports cooperative concurrency for I/O-bound work. async functions pause at await points while other tasks can progress."
+    },
+    "explanation": "<p><strong>What this means:</strong> asyncio supports cooperative concurrency for I/O-bound work. async functions pause at await points while other tasks can progress.</p><p><strong>How to study it:</strong> In this Python example, identify the input, the Asyncio and Concurrency rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>import asyncio\n\nasync def main():\n    await asyncio.sleep(1)\n    print(&quot;done&quot;)\n\nasyncio.run(main())</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Write two small async tasks and compare sequential waiting with awaiting them together.</p><p><strong>Self-check:</strong> Explain how the Asyncio and Concurrency example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Write two small async tasks and compare sequential waiting with awaiting them together.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Asyncio and Concurrency</h3><p><strong>What will you learn?</strong> In this lesson, you will learn asyncio supports cooperative concurrency for i/o-bound work. async functions pause at await points while other tasks can progress.</p><p><strong>Why is this useful?</strong> This Python lesson shows how Asyncio and Concurrency applies and what its result means.</p><p><strong>How should you study?</strong> For Asyncio and Concurrency, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Write two small async tasks and compare sequential waiting with awaiting them together.</p></section>"
+  },
+  {
+    "id": "packaging",
+    "title": "Virtual Environments and Packaging",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Virtual environments isolate dependencies, while pyproject.toml describes modern Python projects and tooling.",
+    "learningPoints": [
+      "Explain the main idea of Python: Virtual Environments and Packaging and why it matters.",
+      "Identify the rule that applies to Python: Virtual Environments and Packaging and describe when it is useful.",
+      "Trace the Python: Virtual Environments and Packaging example and explain what each important part contributes.",
+      "Create a virtual environment, install one dependency, and record it in a requirements file.",
+      "Test a typical and an edge case for Python: Virtual Environments and Packaging, then compare the results."
+    ],
+    "syntax": "python -m venv .venv\n# activate the environment, then:\npython -m pip install requests",
+    "examples": [
+      {
+        "title": "Virtual Environments and Packaging — practical example",
+        "code": "python -m venv .venv\n# activate the environment, then:\npython -m pip install requests"
+      }
+    ],
+    "tryCode": "import sys\n\nif sys.prefix != sys.base_prefix:\n    print(\"A virtual environment is active.\")\nelse:\n    print(\"No virtual environment is active.\")",
+    "mistakes": [
+      "In the Python: Virtual Environments and Packaging example, identify each step before adapting it.",
+      "For Python: Virtual Environments and Packaging, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging Python: Virtual Environments and Packaging, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use Python: Virtual Environments and Packaging for the problem it addresses, and explain why it fits.",
+      "For Python: Virtual Environments and Packaging, verify one typical case and one edge case.",
+      "When a test for Python: Virtual Environments and Packaging fails, use the error to guide one focused correction.",
+      "Adapt the Python: Virtual Environments and Packaging example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Virtual Environments and Packaging in Python?",
+      "options": [
+        "Virtual environments isolate dependencies, while pyproject.toml describes modern Python projects and tooling.",
+        "The pathlib module provides a modern API for paths, while with ensures files are closed safely.",
+        "Python collections model ordered data, immutable sequences, unique values and key-value relationships.",
+        "Python uses indentation to define blocks and provides readable syntax for variables, expressions and statements."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Virtual Environments and Packaging: Virtual environments isolate dependencies, while pyproject.toml describes modern Python projects and tooling."
+    },
+    "explanation": "<p><strong>What this means:</strong> Virtual environments isolate dependencies, while pyproject.toml describes modern Python projects and tooling.</p><p><strong>How to study it:</strong> In this Python example, identify the input, the Virtual Environments and Packaging rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>python -m venv .venv\n# activate the environment, then:\npython -m pip install requests</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Create a virtual environment, install one dependency, and record it in a requirements file.</p><p><strong>Self-check:</strong> Explain how the Virtual Environments and Packaging example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Create a virtual environment, install one dependency, and record it in a requirements file.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Virtual Environments and Packaging</h3><p><strong>What will you learn?</strong> In this lesson, you will learn virtual environments isolate dependencies, while pyproject.toml describes modern python projects and tooling.</p><p><strong>Why is this useful?</strong> This Python lesson shows how Virtual Environments and Packaging applies and what its result means.</p><p><strong>How should you study?</strong> For Virtual Environments and Packaging, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Create a virtual environment, install one dependency, and record it in a requirements file.</p></section>"
+  }
+]

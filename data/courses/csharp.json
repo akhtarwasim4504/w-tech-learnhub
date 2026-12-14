@@ -1,0 +1,660 @@
+[
+  {
+    "id": "basics",
+    "title": "Program Basics",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "C# is a strongly typed .NET language with classes, structs, interfaces and rich libraries.",
+    "learningPoints": [
+      "Explain the main idea of C#: Program Basics and why it matters.",
+      "Identify the rule that applies to C#: Program Basics and describe when it is useful.",
+      "Trace the C#: Program Basics example and explain what each important part contributes.",
+      "Build a small C# and .NET example for Program Basics. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C#: Program Basics, then compare the results."
+    ],
+    "syntax": "Console.WriteLine(\"Hello, Wasim\");",
+    "examples": [
+      {
+        "title": "Program Basics — practical example",
+        "code": "Console.WriteLine(\"Hello, Wasim\");"
+      }
+    ],
+    "tryCode": "Console.WriteLine(\"Hello, Wasim\");",
+    "mistakes": [
+      "In the C#: Program Basics example, identify each step before adapting it.",
+      "For C#: Program Basics, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C#: Program Basics, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C#: Program Basics for the problem it addresses, and explain why it fits.",
+      "For C#: Program Basics, verify one typical case and one edge case.",
+      "When a test for C#: Program Basics fails, use the error to guide one focused correction.",
+      "Adapt the C#: Program Basics example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Program Basics in C#?",
+      "options": [
+        "Methods can be overloaded, static or instance members and can return values or tuples.",
+        "List, Dictionary, HashSet and LINQ provide expressive data processing.",
+        "C# is a strongly typed .NET language with classes, structs, interfaces and rich libraries.",
+        "C# has value types and reference types plus nullable types."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Program Basics: C# is a strongly typed .NET language with classes, structs, interfaces and rich libraries."
+    },
+    "explanation": "<p><strong>What this means:</strong> C# is a strongly typed .NET language with classes, structs, interfaces and rich libraries.</p><p><strong>How to study it:</strong> In this C# example, identify the input, the Program Basics rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>Console.WriteLine(&quot;Hello, Wasim&quot;);</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C# and .NET example for Program Basics. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Program Basics example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C# and .NET example for Program Basics. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Program Basics</h3><p><strong>What will you learn?</strong> In this lesson, you will learn c# is a strongly typed .net language with classes, structs, interfaces and rich libraries.</p><p><strong>Why is this useful?</strong> This C# lesson shows how Program Basics applies and what its result means.</p><p><strong>How should you study?</strong> For Program Basics, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C# and .NET example for Program Basics. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "types",
+    "title": "Types and Variables",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "C# has value types and reference types plus nullable types.",
+    "learningPoints": [
+      "Explain the main idea of C#: Types and Variables and why it matters.",
+      "Identify the rule that applies to C#: Types and Variables and describe when it is useful.",
+      "Trace the C#: Types and Variables example and explain what each important part contributes.",
+      "Build a small C# and .NET example for Types and Variables. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C#: Types and Variables, then compare the results."
+    ],
+    "syntax": "int age = 20;\nstring name = \"Wasim\";\nbool active = true;",
+    "examples": [
+      {
+        "title": "Types and Variables — practical example",
+        "code": "int age = 20;\nstring name = \"Wasim\";\nbool active = true;"
+      }
+    ],
+    "tryCode": "int age = 20;\nstring name = \"Wasim\";\nbool active = true;",
+    "mistakes": [
+      "In the C#: Types and Variables example, identify each step before adapting it.",
+      "For C#: Types and Variables, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C#: Types and Variables, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C#: Types and Variables for the problem it addresses, and explain why it fits.",
+      "For C#: Types and Variables, verify one typical case and one edge case.",
+      "When a test for C#: Types and Variables fails, use the error to guide one focused correction.",
+      "Adapt the C#: Types and Variables example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Types and Variables in C#?",
+      "options": [
+        "Unit, integration and end-to-end tests provide confidence in services and APIs.",
+        "C# has value types and reference types plus nullable types.",
+        "Classes encapsulate state and behavior. Properties provide controlled access to data.",
+        "Generics create reusable, type-safe algorithms and collections."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Types and Variables: C# has value types and reference types plus nullable types."
+    },
+    "explanation": "<p><strong>What this means:</strong> C# has value types and reference types plus nullable types.</p><p><strong>How to study it:</strong> In this C# example, identify the input, the Types and Variables rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>int age = 20;\nstring name = &quot;Wasim&quot;;\nbool active = true;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C# and .NET example for Types and Variables. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Types and Variables example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C# and .NET example for Types and Variables. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Types and Variables</h3><p><strong>What will you learn?</strong> In this lesson, you will learn c# has value types and reference types plus nullable types.</p><p><strong>Why is this useful?</strong> This C# lesson shows how Types and Variables applies and what its result means.</p><p><strong>How should you study?</strong> For Types and Variables, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C# and .NET example for Types and Variables. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "control",
+    "title": "Conditions and Loops",
+    "difficulty": "🟢 Beginner",
+    "duration": "⏱️ 12 min",
+    "subtitle": "if, switch expressions and loops control program flow.",
+    "learningPoints": [
+      "Explain the main idea of C#: Conditions and Loops and why it matters.",
+      "Identify the rule that applies to C#: Conditions and Loops and describe when it is useful.",
+      "Trace the C#: Conditions and Loops example and explain what each important part contributes.",
+      "Build a small C# and .NET example for Conditions and Loops. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C#: Conditions and Loops, then compare the results."
+    ],
+    "syntax": "string label = age >= 18 ? \"Adult\" : \"Minor\";",
+    "examples": [
+      {
+        "title": "Conditions and Loops — practical example",
+        "code": "string label = age >= 18 ? \"Adult\" : \"Minor\";"
+      }
+    ],
+    "tryCode": "string label = age >= 18 ? \"Adult\" : \"Minor\";",
+    "mistakes": [
+      "In the C#: Conditions and Loops example, identify each step before adapting it.",
+      "For C#: Conditions and Loops, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C#: Conditions and Loops, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C#: Conditions and Loops for the problem it addresses, and explain why it fits.",
+      "For C#: Conditions and Loops, verify one typical case and one edge case.",
+      "When a test for C#: Conditions and Loops fails, use the error to guide one focused correction.",
+      "Adapt the C#: Conditions and Loops example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Conditions and Loops in C#?",
+      "options": [
+        "if, switch expressions and loops control program flow.",
+        "Task-based async programming keeps I/O operations non-blocking.",
+        "Modern .NET performance depends on allocations, async I/O, caching and efficient data access.",
+        "Methods can be overloaded, static or instance members and can return values or tuples."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Conditions and Loops: if, switch expressions and loops control program flow."
+    },
+    "explanation": "<p><strong>What this means:</strong> if, switch expressions and loops control program flow.</p><p><strong>How to study it:</strong> In this C# example, identify the input, the Conditions and Loops rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>string label = age &gt;= 18 ? &quot;Adult&quot; : &quot;Minor&quot;;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C# and .NET example for Conditions and Loops. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Conditions and Loops example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C# and .NET example for Conditions and Loops. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Conditions and Loops</h3><p><strong>What will you learn?</strong> In this lesson, you will learn if, switch expressions and loops control program flow.</p><p><strong>Why is this useful?</strong> This C# lesson shows how Conditions and Loops applies and what its result means.</p><p><strong>How should you study?</strong> For Conditions and Loops, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C# and .NET example for Conditions and Loops. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "methods",
+    "title": "Methods",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Methods can be overloaded, static or instance members and can return values or tuples.",
+    "learningPoints": [
+      "Explain the main idea of C#: Methods and why it matters.",
+      "Identify the rule that applies to C#: Methods and describe when it is useful.",
+      "Trace the C#: Methods example and explain what each important part contributes.",
+      "Build a small C# and .NET example for Methods. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C#: Methods, then compare the results."
+    ],
+    "syntax": "static int Add(int a, int b) => a + b;",
+    "examples": [
+      {
+        "title": "Methods — practical example",
+        "code": "static int Add(int a, int b) => a + b;"
+      }
+    ],
+    "tryCode": "static int Add(int a, int b) => a + b;",
+    "mistakes": [
+      "In the C#: Methods example, identify each step before adapting it.",
+      "For C#: Methods, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C#: Methods, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C#: Methods for the problem it addresses, and explain why it fits.",
+      "For C#: Methods, verify one typical case and one edge case.",
+      "When a test for C#: Methods fails, use the error to guide one focused correction.",
+      "Adapt the C#: Methods example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Methods in C#?",
+      "options": [
+        "Common .NET architecture separates presentation, application, domain and infrastructure responsibilities.",
+        "C# has value types and reference types plus nullable types.",
+        "C# is a strongly typed .NET language with classes, structs, interfaces and rich libraries.",
+        "Methods can be overloaded, static or instance members and can return values or tuples."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Methods: Methods can be overloaded, static or instance members and can return values or tuples."
+    },
+    "explanation": "<p><strong>What this means:</strong> Methods can be overloaded, static or instance members and can return values or tuples.</p><p><strong>How to study it:</strong> In this C# example, identify the input, the Methods rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>static int Add(int a, int b) =&gt; a + b;</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C# and .NET example for Methods. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Methods example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C# and .NET example for Methods. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Methods</h3><p><strong>What will you learn?</strong> In this lesson, you will learn methods can be overloaded, static or instance members and can return values or tuples.</p><p><strong>Why is this useful?</strong> This C# lesson shows how Methods applies and what its result means.</p><p><strong>How should you study?</strong> For Methods, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C# and .NET example for Methods. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "classes",
+    "title": "Classes and Objects",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Classes encapsulate state and behavior. Properties provide controlled access to data.",
+    "learningPoints": [
+      "Explain the main idea of C#: Classes and Objects and why it matters.",
+      "Identify the rule that applies to C#: Classes and Objects and describe when it is useful.",
+      "Trace the C#: Classes and Objects example and explain what each important part contributes.",
+      "Build a small C# and .NET example for Classes and Objects. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C#: Classes and Objects, then compare the results."
+    ],
+    "syntax": "public sealed class User { public string Name { get; init; } = \"\"; }",
+    "examples": [
+      {
+        "title": "Classes and Objects — practical example",
+        "code": "public sealed class User { public string Name { get; init; } = \"\"; }"
+      }
+    ],
+    "tryCode": "public sealed class User { public string Name { get; init; } = \"\"; }",
+    "mistakes": [
+      "In the C#: Classes and Objects example, identify each step before adapting it.",
+      "For C#: Classes and Objects, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C#: Classes and Objects, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C#: Classes and Objects for the problem it addresses, and explain why it fits.",
+      "For C#: Classes and Objects, verify one typical case and one edge case.",
+      "When a test for C#: Classes and Objects fails, use the error to guide one focused correction.",
+      "Adapt the C#: Classes and Objects example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Classes and Objects in C#?",
+      "options": [
+        "Task-based async programming keeps I/O operations non-blocking.",
+        "C# is a strongly typed .NET language with classes, structs, interfaces and rich libraries.",
+        "Classes encapsulate state and behavior. Properties provide controlled access to data.",
+        "Modern .NET performance depends on allocations, async I/O, caching and efficient data access."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Classes and Objects: Classes encapsulate state and behavior. Properties provide controlled access to data."
+    },
+    "explanation": "<p><strong>What this means:</strong> Classes encapsulate state and behavior. Properties provide controlled access to data.</p><p><strong>How to study it:</strong> In this C# example, identify the input, the Classes and Objects rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>public sealed class User { public string Name { get; init; } = &quot;&quot;; }</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C# and .NET example for Classes and Objects. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Classes and Objects example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C# and .NET example for Classes and Objects. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Classes and Objects</h3><p><strong>What will you learn?</strong> In this lesson, you will learn classes encapsulate state and behavior. properties provide controlled access to data.</p><p><strong>Why is this useful?</strong> This C# lesson shows how Classes and Objects applies and what its result means.</p><p><strong>How should you study?</strong> For Classes and Objects, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C# and .NET example for Classes and Objects. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "collections",
+    "title": "Collections and LINQ",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "List, Dictionary, HashSet and LINQ provide expressive data processing.",
+    "learningPoints": [
+      "Explain the main idea of C#: Collections and LINQ and why it matters.",
+      "Identify the rule that applies to C#: Collections and LINQ and describe when it is useful.",
+      "Trace the C#: Collections and LINQ example and explain what each important part contributes.",
+      "Build a small C# and .NET example for Collections and LINQ. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C#: Collections and LINQ, then compare the results."
+    ],
+    "syntax": "var names = users.Where(u => u.Active).Select(u => u.Name).ToList();",
+    "examples": [
+      {
+        "title": "Collections and LINQ — practical example",
+        "code": "var names = users.Where(u => u.Active).Select(u => u.Name).ToList();"
+      }
+    ],
+    "tryCode": "var names = users.Where(u => u.Active).Select(u => u.Name).ToList();",
+    "mistakes": [
+      "In the C#: Collections and LINQ example, identify each step before adapting it.",
+      "For C#: Collections and LINQ, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C#: Collections and LINQ, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C#: Collections and LINQ for the problem it addresses, and explain why it fits.",
+      "For C#: Collections and LINQ, verify one typical case and one edge case.",
+      "When a test for C#: Collections and LINQ fails, use the error to guide one focused correction.",
+      "Adapt the C#: Collections and LINQ example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Collections and LINQ in C#?",
+      "options": [
+        "Generics create reusable, type-safe algorithms and collections.",
+        "List, Dictionary, HashSet and LINQ provide expressive data processing.",
+        "This code does not execute. It only organizes content in the document.",
+        "Unit, integration and end-to-end tests provide confidence in services and APIs."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Collections and LINQ: List, Dictionary, HashSet and LINQ provide expressive data processing."
+    },
+    "explanation": "<p><strong>What this means:</strong> List, Dictionary, HashSet and LINQ provide expressive data processing.</p><p><strong>How to study it:</strong> In this C# example, identify the input, the Collections and LINQ rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>var names = users.Where(u =&gt; u.Active).Select(u =&gt; u.Name).ToList();</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C# and .NET example for Collections and LINQ. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Collections and LINQ example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C# and .NET example for Collections and LINQ. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Collections and LINQ</h3><p><strong>What will you learn?</strong> In this lesson, you will learn list, dictionary, hashset and linq provide expressive data processing.</p><p><strong>Why is this useful?</strong> This C# lesson shows how Collections and LINQ applies and what its result means.</p><p><strong>How should you study?</strong> For Collections and LINQ, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C# and .NET example for Collections and LINQ. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "exceptions",
+    "title": "Exceptions",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Exceptions communicate failures that callers can handle.",
+    "learningPoints": [
+      "Explain the main idea of C#: Exceptions and why it matters.",
+      "Identify the rule that applies to C#: Exceptions and describe when it is useful.",
+      "Trace the C#: Exceptions example and explain what each important part contributes.",
+      "Build a small C# and .NET example for Exceptions. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C#: Exceptions, then compare the results."
+    ],
+    "syntax": "try { Save(); } catch (IOException ex) { Console.Error.WriteLine(ex.Message); }",
+    "examples": [
+      {
+        "title": "Exceptions — practical example",
+        "code": "try { Save(); } catch (IOException ex) { Console.Error.WriteLine(ex.Message); }"
+      }
+    ],
+    "tryCode": "try { Save(); } catch (IOException ex) { Console.Error.WriteLine(ex.Message); }",
+    "mistakes": [
+      "In the C#: Exceptions example, identify each step before adapting it.",
+      "For C#: Exceptions, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C#: Exceptions, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C#: Exceptions for the problem it addresses, and explain why it fits.",
+      "For C#: Exceptions, verify one typical case and one edge case.",
+      "When a test for C#: Exceptions fails, use the error to guide one focused correction.",
+      "Adapt the C#: Exceptions example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Exceptions in C#?",
+      "options": [
+        "Exceptions communicate failures that callers can handle.",
+        "if, switch expressions and loops control program flow.",
+        "C# is a strongly typed .NET language with classes, structs, interfaces and rich libraries.",
+        "This approach changes styling only; it does not change the program's data or logic."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Exceptions: Exceptions communicate failures that callers can handle."
+    },
+    "explanation": "<p><strong>What this means:</strong> Exceptions communicate failures that callers can handle.</p><p><strong>How to study it:</strong> In this C# example, identify the input, the Exceptions rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>try { Save(); } catch (IOException ex) { Console.Error.WriteLine(ex.Message); }</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C# and .NET example for Exceptions. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Exceptions example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C# and .NET example for Exceptions. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Exceptions</h3><p><strong>What will you learn?</strong> In this lesson, you will learn exceptions communicate failures that callers can handle.</p><p><strong>Why is this useful?</strong> This C# lesson shows how Exceptions applies and what its result means.</p><p><strong>How should you study?</strong> For Exceptions, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C# and .NET example for Exceptions. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "async",
+    "title": "Async/Await",
+    "difficulty": "🟡 Intermediate",
+    "duration": "⏱️ 18 min",
+    "subtitle": "Task-based async programming keeps I/O operations non-blocking.",
+    "learningPoints": [
+      "Explain the main idea of C#: Async/Await and why it matters.",
+      "Identify the rule that applies to C#: Async/Await and describe when it is useful.",
+      "Trace the C#: Async/Await example and explain what each important part contributes.",
+      "Build a small C# and .NET example for Async/Await. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C#: Async/Await, then compare the results."
+    ],
+    "syntax": "async Task<string> LoadAsync() { return await client.GetStringAsync(url); }",
+    "examples": [
+      {
+        "title": "Async/Await — practical example",
+        "code": "async Task<string> LoadAsync() { return await client.GetStringAsync(url); }"
+      }
+    ],
+    "tryCode": "async Task<string> LoadAsync() { return await client.GetStringAsync(url); }",
+    "mistakes": [
+      "In the C#: Async/Await example, identify each step before adapting it.",
+      "For C#: Async/Await, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C#: Async/Await, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C#: Async/Await for the problem it addresses, and explain why it fits.",
+      "For C#: Async/Await, verify one typical case and one edge case.",
+      "When a test for C#: Async/Await fails, use the error to guide one focused correction.",
+      "Adapt the C#: Async/Await example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Async/Await in C#?",
+      "options": [
+        "List, Dictionary, HashSet and LINQ provide expressive data processing.",
+        "C# is a strongly typed .NET language with classes, structs, interfaces and rich libraries.",
+        "C# has value types and reference types plus nullable types.",
+        "Task-based async programming keeps I/O operations non-blocking."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of Async/Await: Task-based async programming keeps I/O operations non-blocking."
+    },
+    "explanation": "<p><strong>What this means:</strong> Task-based async programming keeps I/O operations non-blocking.</p><p><strong>How to study it:</strong> In this C# example, identify the input, the Async/Await rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>async Task&lt;string&gt; LoadAsync() { return await client.GetStringAsync(url); }</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C# and .NET example for Async/Await. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Async/Await example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C# and .NET example for Async/Await. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Async/Await</h3><p><strong>What will you learn?</strong> In this lesson, you will learn task-based async programming keeps i/o operations non-blocking.</p><p><strong>Why is this useful?</strong> This C# lesson shows how Async/Await applies and what its result means.</p><p><strong>How should you study?</strong> For Async/Await, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C# and .NET example for Async/Await. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "generics",
+    "title": "Generics",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Generics create reusable, type-safe algorithms and collections.",
+    "learningPoints": [
+      "Explain the main idea of C#: Generics and why it matters.",
+      "Identify the rule that applies to C#: Generics and describe when it is useful.",
+      "Trace the C#: Generics example and explain what each important part contributes.",
+      "Build a small C# and .NET example for Generics. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C#: Generics, then compare the results."
+    ],
+    "syntax": "static T First<T>(IReadOnlyList<T> items) => items[0];",
+    "examples": [
+      {
+        "title": "Generics — practical example",
+        "code": "static T First<T>(IReadOnlyList<T> items) => items[0];"
+      }
+    ],
+    "tryCode": "static T First<T>(IReadOnlyList<T> items) => items[0];",
+    "mistakes": [
+      "In the C#: Generics example, identify each step before adapting it.",
+      "For C#: Generics, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C#: Generics, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C#: Generics for the problem it addresses, and explain why it fits.",
+      "For C#: Generics, verify one typical case and one edge case.",
+      "When a test for C#: Generics fails, use the error to guide one focused correction.",
+      "Adapt the C#: Generics example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Generics in C#?",
+      "options": [
+        "Secure .NET applications validate input, protect secrets, use authorization policies and avoid unsafe deserialization.",
+        "Modern .NET performance depends on allocations, async I/O, caching and efficient data access.",
+        "Generics create reusable, type-safe algorithms and collections.",
+        "Interfaces define contracts and dependency injection supplies implementations from outside a class."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Generics: Generics create reusable, type-safe algorithms and collections."
+    },
+    "explanation": "<p><strong>What this means:</strong> Generics create reusable, type-safe algorithms and collections.</p><p><strong>How to study it:</strong> In this C# example, identify the input, the Generics rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>static T First&lt;T&gt;(IReadOnlyList&lt;T&gt; items) =&gt; items[0];</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C# and .NET example for Generics. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Generics example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C# and .NET example for Generics. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Generics</h3><p><strong>What will you learn?</strong> In this lesson, you will learn generics create reusable, type-safe algorithms and collections.</p><p><strong>Why is this useful?</strong> This C# lesson shows how Generics applies and what its result means.</p><p><strong>How should you study?</strong> For Generics, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C# and .NET example for Generics. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "interfaces",
+    "title": "Interfaces and Dependency Injection",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Interfaces define contracts and dependency injection supplies implementations from outside a class.",
+    "learningPoints": [
+      "Explain the main idea of C#: Interfaces and Dependency Injection and why it matters.",
+      "Identify the rule that applies to C#: Interfaces and Dependency Injection and describe when it is useful.",
+      "Trace the C#: Interfaces and Dependency Injection example and explain what each important part contributes.",
+      "Build a small C# and .NET example for Interfaces and Dependency Injection. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C#: Interfaces and Dependency Injection, then compare the results."
+    ],
+    "syntax": "public interface IEmailSender { Task SendAsync(string to); }",
+    "examples": [
+      {
+        "title": "Interfaces and Dependency Injection — practical example",
+        "code": "public interface IEmailSender { Task SendAsync(string to); }"
+      }
+    ],
+    "tryCode": "public interface IEmailSender { Task SendAsync(string to); }",
+    "mistakes": [
+      "In the C#: Interfaces and Dependency Injection example, identify each step before adapting it.",
+      "For C#: Interfaces and Dependency Injection, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C#: Interfaces and Dependency Injection, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C#: Interfaces and Dependency Injection for the problem it addresses, and explain why it fits.",
+      "For C#: Interfaces and Dependency Injection, verify one typical case and one edge case.",
+      "When a test for C#: Interfaces and Dependency Injection fails, use the error to guide one focused correction.",
+      "Adapt the C#: Interfaces and Dependency Injection example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Interfaces and Dependency Injection in C#?",
+      "options": [
+        "Methods can be overloaded, static or instance members and can return values or tuples.",
+        "Interfaces define contracts and dependency injection supplies implementations from outside a class.",
+        "Unit, integration and end-to-end tests provide confidence in services and APIs.",
+        "This code does not execute. It only organizes content in the document."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Interfaces and Dependency Injection: Interfaces define contracts and dependency injection supplies implementations from outside a class."
+    },
+    "explanation": "<p><strong>What this means:</strong> Interfaces define contracts and dependency injection supplies implementations from outside a class.</p><p><strong>How to study it:</strong> In this C# example, identify the input, the Interfaces and Dependency Injection rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>public interface IEmailSender { Task SendAsync(string to); }</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C# and .NET example for Interfaces and Dependency Injection. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Interfaces and Dependency Injection example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C# and .NET example for Interfaces and Dependency Injection. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Interfaces and Dependency Injection</h3><p><strong>What will you learn?</strong> In this lesson, you will learn interfaces define contracts and dependency injection supplies implementations from outside a class.</p><p><strong>Why is this useful?</strong> This C# lesson shows how Interfaces and Dependency Injection applies and what its result means.</p><p><strong>How should you study?</strong> For Interfaces and Dependency Injection, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C# and .NET example for Interfaces and Dependency Injection. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "patterns",
+    "title": "Patterns and Architecture",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Common .NET architecture separates presentation, application, domain and infrastructure responsibilities.",
+    "learningPoints": [
+      "Explain the main idea of C#: Patterns and Architecture and why it matters.",
+      "Identify the rule that applies to C#: Patterns and Architecture and describe when it is useful.",
+      "Trace the C#: Patterns and Architecture example and explain what each important part contributes.",
+      "Build a small C# and .NET example for Patterns and Architecture. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C#: Patterns and Architecture, then compare the results."
+    ],
+    "syntax": "public sealed record CreateUser(string Name, string Email);",
+    "examples": [
+      {
+        "title": "Patterns and Architecture — practical example",
+        "code": "public sealed record CreateUser(string Name, string Email);"
+      }
+    ],
+    "tryCode": "public sealed record CreateUser(string Name, string Email);",
+    "mistakes": [
+      "In the C#: Patterns and Architecture example, identify each step before adapting it.",
+      "For C#: Patterns and Architecture, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C#: Patterns and Architecture, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C#: Patterns and Architecture for the problem it addresses, and explain why it fits.",
+      "For C#: Patterns and Architecture, verify one typical case and one edge case.",
+      "When a test for C#: Patterns and Architecture fails, use the error to guide one focused correction.",
+      "Adapt the C#: Patterns and Architecture example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Patterns and Architecture in C#?",
+      "options": [
+        "Common .NET architecture separates presentation, application, domain and infrastructure responsibilities.",
+        "This approach changes styling only; it does not change the program's data or logic.",
+        "Classes encapsulate state and behavior. Properties provide controlled access to data.",
+        "Secure .NET applications validate input, protect secrets, use authorization policies and avoid unsafe deserialization."
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is based on the main idea of Patterns and Architecture: Common .NET architecture separates presentation, application, domain and infrastructure responsibilities."
+    },
+    "explanation": "<p><strong>What this means:</strong> Common .NET architecture separates presentation, application, domain and infrastructure responsibilities.</p><p><strong>How to study it:</strong> In this C# example, identify the input, the Patterns and Architecture rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>public sealed record CreateUser(string Name, string Email);</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C# and .NET example for Patterns and Architecture. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Patterns and Architecture example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C# and .NET example for Patterns and Architecture. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Patterns and Architecture</h3><p><strong>What will you learn?</strong> In this lesson, you will learn common .net architecture separates presentation, application, domain and infrastructure responsibilities.</p><p><strong>Why is this useful?</strong> This C# lesson shows how Patterns and Architecture applies and what its result means.</p><p><strong>How should you study?</strong> For Patterns and Architecture, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C# and .NET example for Patterns and Architecture. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "security",
+    "title": "C# and .NET Security",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Secure .NET applications validate input, protect secrets, use authorization policies and avoid unsafe deserialization.",
+    "learningPoints": [
+      "Explain the main idea of C#: C# and .NET Security and why it matters.",
+      "Identify the rule that applies to C#: C# and .NET Security and describe when it is useful.",
+      "Trace the C#: C# and .NET Security example and explain what each important part contributes.",
+      "Build a small C# and .NET example for C# and .NET Security. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C#: C# and .NET Security, then compare the results."
+    ],
+    "syntax": "[Authorize(Policy = \"AdminOnly\")]\npublic IActionResult Admin() => Ok();",
+    "examples": [
+      {
+        "title": "C# and .NET Security — practical example",
+        "code": "[Authorize(Policy = \"AdminOnly\")]\npublic IActionResult Admin() => Ok();"
+      }
+    ],
+    "tryCode": "[Authorize(Policy = \"AdminOnly\")]\npublic IActionResult Admin() => Ok();",
+    "mistakes": [
+      "In the C#: C# and .NET Security example, identify each step before adapting it.",
+      "For C#: C# and .NET Security, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C#: C# and .NET Security, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C#: C# and .NET Security for the problem it addresses, and explain why it fits.",
+      "For C#: C# and .NET Security, verify one typical case and one edge case.",
+      "When a test for C#: C# and .NET Security fails, use the error to guide one focused correction.",
+      "Adapt the C#: C# and .NET Security example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of C# and .NET Security in C#?",
+      "options": [
+        "C# has value types and reference types plus nullable types.",
+        "Interfaces define contracts and dependency injection supplies implementations from outside a class.",
+        "C# is a strongly typed .NET language with classes, structs, interfaces and rich libraries.",
+        "Secure .NET applications validate input, protect secrets, use authorization policies and avoid unsafe deserialization."
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is based on the main idea of C# and .NET Security: Secure .NET applications validate input, protect secrets, use authorization policies and avoid unsafe deserialization."
+    },
+    "explanation": "<p><strong>What this means:</strong> Secure .NET applications validate input, protect secrets, use authorization policies and avoid unsafe deserialization.</p><p><strong>How to study it:</strong> In this C# example, identify the input, the C# and .NET Security rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>[Authorize(Policy = &quot;AdminOnly&quot;)]\npublic IActionResult Admin() =&gt; Ok();</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C# and .NET example for C# and .NET Security. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the C# and .NET Security example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C# and .NET example for C# and .NET Security. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to C# and .NET Security</h3><p><strong>What will you learn?</strong> In this lesson, you will learn secure .net applications validate input, protect secrets, use authorization policies and avoid unsafe deserialization.</p><p><strong>Why is this useful?</strong> This C# lesson shows how C# and .NET Security applies and what its result means.</p><p><strong>How should you study?</strong> For C# and .NET Security, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C# and .NET example for C# and .NET Security. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "testing",
+    "title": "Testing .NET",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Unit, integration and end-to-end tests provide confidence in services and APIs.",
+    "learningPoints": [
+      "Explain the main idea of C#: Testing .NET and why it matters.",
+      "Identify the rule that applies to C#: Testing .NET and describe when it is useful.",
+      "Trace the C#: Testing .NET example and explain what each important part contributes.",
+      "Build a small C# and .NET example for Testing .NET. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C#: Testing .NET, then compare the results."
+    ],
+    "syntax": "[Fact]\npublic void Add_Works() => Assert.Equal(5, Add(2,3));",
+    "examples": [
+      {
+        "title": "Testing .NET — practical example",
+        "code": "[Fact]\npublic void Add_Works() => Assert.Equal(5, Add(2,3));"
+      }
+    ],
+    "tryCode": "[Fact]\npublic void Add_Works() => Assert.Equal(5, Add(2,3));",
+    "mistakes": [
+      "In the C#: Testing .NET example, identify each step before adapting it.",
+      "For C#: Testing .NET, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C#: Testing .NET, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C#: Testing .NET for the problem it addresses, and explain why it fits.",
+      "For C#: Testing .NET, verify one typical case and one edge case.",
+      "When a test for C#: Testing .NET fails, use the error to guide one focused correction.",
+      "Adapt the C#: Testing .NET example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Testing .NET in C#?",
+      "options": [
+        "This approach changes styling only; it does not change the program's data or logic.",
+        "Generics create reusable, type-safe algorithms and collections.",
+        "Unit, integration and end-to-end tests provide confidence in services and APIs.",
+        "Classes encapsulate state and behavior. Properties provide controlled access to data."
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is based on the main idea of Testing .NET: Unit, integration and end-to-end tests provide confidence in services and APIs."
+    },
+    "explanation": "<p><strong>What this means:</strong> Unit, integration and end-to-end tests provide confidence in services and APIs.</p><p><strong>How to study it:</strong> In this C# example, identify the input, the Testing .NET rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>[Fact]\npublic void Add_Works() =&gt; Assert.Equal(5, Add(2,3));</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C# and .NET example for Testing .NET. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Testing .NET example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C# and .NET example for Testing .NET. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Testing .NET</h3><p><strong>What will you learn?</strong> In this lesson, you will learn unit, integration and end-to-end tests provide confidence in services and apis.</p><p><strong>Why is this useful?</strong> This C# lesson shows how Testing .NET applies and what its result means.</p><p><strong>How should you study?</strong> For Testing .NET, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C# and .NET example for Testing .NET. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  },
+  {
+    "id": "performance",
+    "title": "Performance and Deployment",
+    "difficulty": "🔴 Advanced",
+    "duration": "⏱️ 24 min",
+    "subtitle": "Modern .NET performance depends on allocations, async I/O, caching and efficient data access.",
+    "learningPoints": [
+      "Explain the main idea of C#: Performance and Deployment and why it matters.",
+      "Identify the rule that applies to C#: Performance and Deployment and describe when it is useful.",
+      "Trace the C#: Performance and Deployment example and explain what each important part contributes.",
+      "Build a small C# and .NET example for Performance and Deployment. Change one input or setting, compare the result, and note one edge case.",
+      "Test a typical and an edge case for C#: Performance and Deployment, then compare the results."
+    ],
+    "syntax": "dotnet test\ndotnet publish -c Release",
+    "examples": [
+      {
+        "title": "Performance and Deployment — practical example",
+        "code": "dotnet test\ndotnet publish -c Release"
+      }
+    ],
+    "tryCode": "dotnet test\ndotnet publish -c Release",
+    "mistakes": [
+      "In the C#: Performance and Deployment example, identify each step before adapting it.",
+      "For C#: Performance and Deployment, check expected inputs, syntax, and edge cases before trusting the result.",
+      "When debugging C#: Performance and Deployment, change one part at a time to isolate the cause."
+    ],
+    "important": [
+      "Use C#: Performance and Deployment for the problem it addresses, and explain why it fits.",
+      "For C#: Performance and Deployment, verify one typical case and one edge case.",
+      "When a test for C#: Performance and Deployment fails, use the error to guide one focused correction.",
+      "Adapt the C#: Performance and Deployment example to a new case instead of copying it unchanged."
+    ],
+    "quiz": {
+      "question": "What is the central idea of Performance and Deployment in C#?",
+      "options": [
+        "This code does not execute. It only organizes content in the document.",
+        "Modern .NET performance depends on allocations, async I/O, caching and efficient data access.",
+        "Task-based async programming keeps I/O operations non-blocking.",
+        "Methods can be overloaded, static or instance members and can return values or tuples."
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is based on the main idea of Performance and Deployment: Modern .NET performance depends on allocations, async I/O, caching and efficient data access."
+    },
+    "explanation": "<p><strong>What this means:</strong> Modern .NET performance depends on allocations, async I/O, caching and efficient data access.</p><p><strong>How to study it:</strong> In this C# example, identify the input, the Performance and Deployment rule, and the expected result; change one value at a time to see its effect.</p><p><strong>Example:</strong></p><pre><code>dotnet test\ndotnet publish -c Release</code></pre><p>Before running the example, predict the result. Then run it and compare the result with your prediction.</p><p><strong>Practice task:</strong> Build a small C# and .NET example for Performance and Deployment. Change one input or setting, compare the result, and note one edge case.</p><p><strong>Self-check:</strong> Explain how the Performance and Deployment example works, then test one typical case and one edge case.</p>",
+    "practiceTask": "Build a small C# and .NET example for Performance and Deployment. Change one input or setting, compare the result, and note one edge case.",
+    "introduction": "<section class=\"course-introduction\"><h3>Easy introduction to Performance and Deployment</h3><p><strong>What will you learn?</strong> In this lesson, you will learn modern .net performance depends on allocations, async i/o, caching and efficient data access.</p><p><strong>Why is this useful?</strong> This C# lesson shows how Performance and Deployment applies and what its result means.</p><p><strong>How should you study?</strong> For Performance and Deployment, predict what the example will do, run it, and change one relevant detail to compare the outcome.</p><p><strong>Practise:</strong> Build a small C# and .NET example for Performance and Deployment. Change one input or setting, compare the result, and note one edge case.</p></section>"
+  }
+]
