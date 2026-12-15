@@ -8,7 +8,13 @@ const pool = mysql.createPool({
   user: process.env.MYSQL_USER,
   password: process.env.MYSQL_PASSWORD || "",
   database: process.env.MYSQL_DATABASE,
-  waitForConnections: true,
+
+// MySQL SSL/TLS Configuration for TiDB Cloud
+ssl: {
+  minVersion: "TLSv1.2"
+},
+
+waitForConnections: true,
   connectionLimit: 5,
   queueLimit: 0
 });
