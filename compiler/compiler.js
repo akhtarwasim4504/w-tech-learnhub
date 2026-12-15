@@ -141,7 +141,7 @@
     if (status) status.textContent = 'Running online...';
     frame.srcdoc = pageDoc('<main style="font:14px system-ui;padding:18px;color:#dbeafe">The code is running in the online compiler...</main>');
     try {
-      const apiUrl = location.port === '3000' ? '/api/run-code' : 'http://localhost:3000/api/run-code';
+      const apiUrl = `${WTECH_API_BASE}/api/run-code`;
       const response = await fetch(apiUrl, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
