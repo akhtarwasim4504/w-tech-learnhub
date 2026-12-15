@@ -32,6 +32,30 @@ app.use(cors({
   credentials: true
 }));
 
+// =================================
+// BACKEND HEALTH CHECK
+// =================================
+
+app.get("/api/health", async (req, res) => {
+  try {
+    await db.execute("SELECT 1");
+
+    res.status(200).json({
+      status: "ok",
+      server: "running",
+      database: "connected"
+    });
+  } catch (error) {
+    console.error("Health check failed:", error.message);
+
+    res.status(503).json({
+      status: "error",
+      server: "running",
+      database: "disconnected"
+    });
+  }
+});
+
 const SESSION_DAYS = 7;
 const SESSION_COOKIE = "wtech_session";
 const COOKIE_SECURE = process.env.NODE_ENV === "production";
@@ -47,10 +71,10 @@ const setSessionCookie = (res, token, maxAge) => {
   const secure = COOKIE_SECURE ? "; Secure" : "";
   const sameSite = COOKIE_SECURE ? "None" : "Lax";
 
-res.setHeader(
-  "Set-Cookie",
-  `${SESSION_COOKIE}=${encodeURIComponent(token)}; HttpOnly; SameSite=${sameSite}; Path=/; Max-Age=${maxAge}${secure}`
-);
+  res.setHeader(
+    "Set-Cookie",
+    `${SESSION_COOKIE}=${encodeURIComponent(token)}; HttpOnly; SameSite=${sameSite}; Path=/; Max-Age=${maxAge}${secure}`
+  );
 };
 const publicUser = (user) => ({
   id: user.id,
@@ -111,7 +135,7 @@ const onlineCompilerByCourse = {
 };
 
 app.post("/api/run-code", limitRequests(20, 60_000), async (req, res) => {
-  
+
   const course = String(req.body.course || "").toLowerCase();
   const language = String(req.body.language || "").toLowerCase();
   const code = typeof req.body.code === "string" ? req.body.code : "";
@@ -247,9 +271,9 @@ app.post("/api/register", limitRequests(5, 60_000), async (req, res) => {
   const dob = new Date(`${String(date_of_birth)}T00:00:00.000Z`);
   const validDob = /^\d{4}-\d{2}-\d{2}$/.test(String(date_of_birth)) && !Number.isNaN(dob.getTime()) && dob.toISOString().slice(0, 10) === String(date_of_birth);
   if (cleanName.length < 2 || cleanName.length > 100 || cleanEmail.length > 254 || cleanPassword.length < 8 || cleanPassword.length > 128 ||
-      !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(cleanEmail) || String(phone).length > 40 ||
-      String(qualification).length > 120 || String(course).length > 120 || String(gender).length > 40 ||
-      !validDob) {
+    !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(cleanEmail) || String(phone).length > 40 ||
+    String(qualification).length > 120 || String(course).length > 120 || String(gender).length > 40 ||
+    !validDob) {
     return res.status(400).json({ message: "Registration details check kijiye; password 8 se 128 characters ka hona chahiye." });
   }
 
