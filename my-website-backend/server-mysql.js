@@ -190,25 +190,41 @@ app.post("/api/run-code", limitRequests(20, 60_000), async (req, res) => {
     }
   }
 
-  const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), 30000);
+  const transientContainerFailure = /(?:OCI runtime error:\s*)?crun:\s*clone:\s*Resource temporarily unavailable|(?:fork|vfork):\s*Resource temporarily unavailable/i;
   try {
-    const response = await fetch("https://wandbox.org/api/compile.json", {
-      method: "POST",
-      headers: { "Content-Type": "application/json", Accept: "application/json" },
-      body: JSON.stringify({ compiler: runtime.compiler, code: codeToRun }),
-      signal: controller.signal,
-    });
-    if (!response.ok) {
-      return res.status(502).json({ message: "Online compiler abhi jawab nahi de raha. Thodi der baad phir Run kijiye." });
+    let result;
+    for (let attempt = 0; attempt < 3; attempt += 1) {
+      const controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), 30000);
+      let response;
+      try {
+        response = await fetch("https://wandbox.org/api/compile.json", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify({ compiler: runtime.compiler, code: codeToRun }),
+          signal: controller.signal,
+        });
+      } finally {
+        clearTimeout(timeout);
+      }
+      if (!response.ok) {
+        return res.status(502).json({ message: "Online compiler abhi jawab nahi de raha. Thodi der baad phir Run kijiye." });
+      }
+      result = await response.json();
+      const runnerOutput = [result.compiler_output, result.compiler_error, result.program_output, result.program_error].join("\n");
+      if (!transientContainerFailure.test(runnerOutput) || attempt === 2) break;
+      await new Promise(resolve => setTimeout(resolve, 400 * (attempt + 1)));
     }
-    const result = await response.json();
+    const runnerOutput = [result.compiler_output, result.compiler_error, result.program_output, result.program_error].join("\n");
+    const containerBusy = transientContainerFailure.test(runnerOutput);
     return res.json({
       language: runtime.language,
       compiler: runtime.compiler,
-      status: String(result.status || ""),
-      compilerOutput: String(result.compiler_output || result.compiler_error || "").slice(0, 12000),
-      programOutput: String(result.program_output || result.program_error || "").slice(0, 12000),
+      status: containerBusy ? "1" : String(result.status || ""),
+      compilerOutput: containerBusy
+        ? "The online compiler is temporarily busy starting its execution container. Please wait a few seconds and run again."
+        : String(result.compiler_output || result.compiler_error || "").slice(0, 12000),
+      programOutput: containerBusy ? "" : String(result.program_output || result.program_error || "").slice(0, 12000),
     });
   } catch (error) {
     console.error("Online code runner error:", error.message);
@@ -216,8 +232,6 @@ app.post("/api/run-code", limitRequests(20, 60_000), async (req, res) => {
       ? "Code chalane mein 30 seconds se zyada lage. Chhota code karke dobara koshish kijiye."
       : "Online compiler se connection nahi ho saka. Internet connection check karke dobara Run kijiye.";
     return res.status(502).json({ message });
-  } finally {
-    clearTimeout(timeout);
   }
 });
 
