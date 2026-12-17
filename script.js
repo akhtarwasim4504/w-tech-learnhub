@@ -3085,6 +3085,7 @@ if (document.documentElement.dataset.course === "advanced-web") {
 (function initWTechAuthDemo() {
   'use strict';
   const CURRENT_KEY = 'wtechWasimCurrentStudentDemoV1';
+  let authStateRevision = 0;
   const $ = (id) => document.getElementById(id);
   const cleanEmail = (value) => String(value || '').trim().toLowerCase();
   function toDatabaseDate(value) {
@@ -3360,18 +3361,22 @@ if (document.documentElement.dataset.course === "advanced-web") {
   function openStudent(student){
     // Cache only a non-secret identifier. The authenticated cookie and /api/me
     // response are authoritative; private profile fields stay out of storage.
+    authStateRevision += 1;
     localStorage.setItem(CURRENT_KEY,JSON.stringify({id:student.id,email:student.email}));
     renderHeaderProfile(student);
     renderDashboard(student);
   }
   async function refreshDashboard(){
+    const requestRevision = authStateRevision;
     try {
       const response = await fetch(`${WTECH_API_BASE}/api/me`, { credentials: 'include', cache: 'no-store' });
       if (!response.ok) throw new Error('No active session');
         const result = await response.json();
         if (!result.user) throw new Error('No active session');
+        if (requestRevision !== authStateRevision) return;
         openStudent(result.user);
       } catch (_) {
+        if (requestRevision !== authStateRevision) return;
         localStorage.removeItem(CURRENT_KEY);
         renderHeaderProfile(null);
       }
@@ -3554,21 +3559,16 @@ if (document.documentElement.dataset.course === "advanced-web") {
               throw new Error(result.message || "Account save nahi ho saka.");
             }
 
-            if (message) {
-              message.textContent = result.message;
-              message.classList.add("is-visible", "is-success");
-            } else {
-              setNotice(result.message, true);
-            }
-
             form.reset();
+            openStudent(result.user);
 
             if (formId === "registerPanel") {
-              showTab("signin");
-              setNotice(
-                "Account ban gaya! Ab apne email aur password se login kijiye.",
-                true
-              );
+              setNotice("Account ban gaya! Aap automatically login ho gaye hain.", true);
+            } else if (message) {
+              message.textContent = "Account ban gaya! Aap automatically login ho gaye hain.";
+              message.classList.add("is-visible", "is-success");
+            } else {
+              setNotice(result.message || "Account ban gaya! Aap automatically login ho gaye hain.", true);
             }
           } catch (error) {
             if (message) {

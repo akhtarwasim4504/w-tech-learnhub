@@ -295,13 +295,28 @@ app.post("/api/register", limitRequests(5, 60_000), async (req, res) => {
   try {
     const passwordHash = await bcrypt.hash(cleanPassword, 12);
 
-    await db.execute(`
+    const [insertResult] = await db.execute(`
       INSERT INTO users
       (name, email, password_hash, qualification, course, phone, gender, date_of_birth)
       VALUES (?, ?, ?, ?, ?, ?, ?, ?)
     `, [cleanName, cleanEmail, passwordHash, qualification || "", course || "", phone || "", gender || "", date_of_birth || ""]);
 
-    res.status(201).json({ message: "Account ban gaya!" });
+    const user = {
+      id: insertResult.insertId,
+      name: cleanName,
+      email: cleanEmail,
+      qualification: qualification.trim(),
+      course: course.trim(),
+      phone: phone.trim(),
+      gender: gender.trim(),
+      date_of_birth: date_of_birth.trim(),
+      profile_photo: "",
+    };
+    await createSession(user.id, res);
+    res.status(201).json({
+      message: "Account ban gaya! Aap login ho gaye hain.",
+      user: publicUser(user),
+    });
   } catch (error) {
     if (error.code === "ER_DUP_ENTRY") {
       return res.status(409).json({
