@@ -7,8 +7,17 @@ const WTECH_SCRIPT_BASE = new URL('.', document.currentScript?.src || location.h
 // =================================
 // BACKEND API BASE URL
 // =================================
-const WTECH_API_BASE = location.hostname === 'akhtarwasim4504.github.io'
-  ? 'https://w-tech-learnhub.onrender.com' : '';
+const WTECH_RENDER_ORIGIN = 'https://w-tech-learnhub.onrender.com';
+const WTECH_IS_GITHUB_PAGES = location.hostname === 'akhtarwasim4504.github.io';
+const WTECH_API_BASE = WTECH_IS_GITHUB_PAGES ? WTECH_RENDER_ORIGIN : '';
+
+// Keep the frontend and API on one site so browsers accept the HttpOnly
+// session cookie as a first-party cookie instead of treating it as third-party.
+if (WTECH_IS_GITHUB_PAGES) {
+  const sitePath = location.pathname.replace(/^\/w-tech-learnhub(?=\/|$)/, '') || '/';
+  const renderUrl = new URL(`${sitePath}${location.search}${location.hash}`, WTECH_RENDER_ORIGIN);
+  location.replace(renderUrl.href);
+}
 
 window.WTechOpenOutput = function (srcdoc) {
   const outputWindow = window.open('', '_blank');
@@ -3570,6 +3579,7 @@ if (document.documentElement.dataset.course === "advanced-web") {
             } else {
               setNotice(result.message || "Account ban gaya! Aap automatically login ho gaye hain.", true);
             }
+            window.location.replace(new URL('/index.html#home', location.origin).href);
           } catch (error) {
             if (message) {
               message.textContent =
@@ -3648,6 +3658,7 @@ if (document.documentElement.dataset.course === "advanced-web") {
 
               openStudent(result.user);
               setNotice("Signed in successfully.", true);
+              window.location.replace(new URL('/index.html#home', location.origin).href);
             } catch (error) {
               setNotice(error.message || "Backend se connection nahi ho saka.", false);
             }

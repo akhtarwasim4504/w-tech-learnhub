@@ -3,13 +3,15 @@ W.Tech LearnHub Learning Website
 
 ## Hosting
 
-### Frontend: GitHub Pages
+### Website and backend: Render
 
-The static website is served from the repository root. In GitHub, open **Settings → Pages**, choose **Deploy from a branch**, then select the `main` branch and `/ (root)`. No build command is needed. The published site URL is:
+The existing Render web service serves both the API and the static website from the repository root. Use this as the main website URL:
 
-`https://akhtarwasim4504.github.io/w-tech-learnhub/`
+`https://w-tech-learnhub.onrender.com/`
 
-### Backend: Render
+The GitHub Pages URL redirects to Render. Keeping the website and API on the same origin lets the browser use the secure login session cookie as a first-party cookie.
+
+### Render settings
 
 Use the existing Render web service connected to this repository. Its settings should be:
 
@@ -36,6 +38,6 @@ After saving environment settings, redeploy the Render service. Check `https://w
 
 ### Deployment check
 
-1. Open the GitHub Pages URL and confirm the homepage and course pages load.
+1. Open the Render website URL and confirm the homepage and course pages load.
 2. Confirm the Render health endpoint reports a connected database.
-3. Test registration, sign-in, and sign-out on the hosted site. These use cross-origin session cookies, so keep `NODE_ENV=production` and set `FRONTEND_ORIGIN` exactly as shown above.
+3. Test registration, sign-in, and sign-out on the hosted site. Keep `NODE_ENV=production` so the session cookie uses `Secure` and `SameSite=None` attributes.
