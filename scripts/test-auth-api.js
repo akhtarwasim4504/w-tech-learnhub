@@ -1,5 +1,8 @@
 const crypto = require('node:crypto');
-const db = require('../my-website-backend/db');
+const path = require('node:path');
+// mysql-db.js loads dotenv from the current working directory.
+process.chdir(path.resolve(__dirname, '../my-website-backend'));
+const db = require('../my-website-backend/mysql-db');
 const base = process.env.WTECH_TEST_URL || 'http://127.0.0.1:3000';
 const email = `qa_${crypto.randomBytes(6).toString('hex')}@example.test`;
 const password = `Qa-${crypto.randomBytes(12).toString('hex')}`;
@@ -60,9 +63,22 @@ async function request(route, body, cookie, method = (body ? 'POST' : 'GET')) {
     console.error('FAIL:', error.message);
     process.exitCode = 1;
   } finally {
-    const user = db.prepare('SELECT id FROM users WHERE email = ?').get(email);
-    if (user) db.prepare('DELETE FROM sessions WHERE user_id = ?').run(user.id);
-    db.prepare('DELETE FROM users WHERE email = ?').run(email);
-    db.close();
+    try {
+      const [users] = await db.execute('SELECT id FROM users WHERE email = ?', [email]);
+      if (users[0]) {
+        await db.execute('DELETE FROM sessions WHERE user_id = ?', [users[0].id]);
+        await db.execute('DELETE FROM users WHERE id = ?', [users[0].id]);
+      }
+    } catch (error) {
+      console.error('Cleanup failed:', error.message);
+      process.exitCode = 1;
+    } finally {
+      try {
+        await db.end();
+      } catch (error) {
+        console.error('MySQL pool close failed:', error.message);
+        process.exitCode = 1;
+      }
+    }
   }
 })();

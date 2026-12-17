@@ -113,7 +113,7 @@
         "code": "for (const auto& skill : skills) {\n  std::cout << skill << \"\\n\";\n}"
       }
     ],
-    "tryCode": "for (const auto& skill : skills) {\n  std::cout << skill << \"\\n\";\n}",
+    "tryCode": "#include <iostream>\n#include <string>\n\nint main() {\n  const std::string skills[] = {\"HTML\", \"C++\", \"JavaScript\"};\n  for (const auto& skill : skills) {\n    std::cout << skill << '\\n';\n  }\n  return 0;\n}",
     "mistakes": [
       "In the C++: Control Flow example, identify each step before adapting it.",
       "For C++: Control Flow, check expected inputs, syntax, and edge cases before trusting the result.",
@@ -254,7 +254,7 @@
         "code": "std::vector<int> nums{1,2,3};\nstd::sort(nums.begin(), nums.end());"
       }
     ],
-    "tryCode": "std::vector<int> nums{1,2,3};\nstd::sort(nums.begin(), nums.end());",
+    "tryCode": "#include <algorithm>\n#include <iostream>\n#include <vector>\n\nint main() {\n  std::vector<int> nums{3, 1, 2};\n  std::sort(nums.begin(), nums.end());\n  for (int num : nums) std::cout << num << ' ';\n  std::cout << '\\n';\n  return 0;\n}",
     "mistakes": [
       "In the C++: STL Containers and Algorithms example, identify each step before adapting it.",
       "For C++: STL Containers and Algorithms, check expected inputs, syntax, and edge cases before trusting the result.",
@@ -301,7 +301,7 @@
         "code": "void update(User& user) { /* ... */ }"
       }
     ],
-    "tryCode": "void update(User& user) { /* ... */ }",
+    "tryCode": "#include <iostream>\n\nstruct User {\n  int score = 0;\n};\n\nvoid update(User& user) {\n  user.score = 10;\n}\n\nint main() {\n  User user;\n  update(user);\n  std::cout << user.score << '\\n';\n  return 0;\n}",
     "mistakes": [
       "In the C++: Pointers and References example, identify each step before adapting it.",
       "For C++: Pointers and References, check expected inputs, syntax, and edge cases before trusting the result.",
@@ -348,7 +348,7 @@
         "code": "auto user = std::make_unique<User>(\"Wasim\");"
       }
     ],
-    "tryCode": "auto user = std::make_unique<User>(\"Wasim\");",
+    "tryCode": "#include <iostream>\n#include <memory>\n#include <string>\n\nint main() {\n  auto user = std::make_unique<std::string>(\"Wasim\");\n  std::cout << *user << '\\n';\n  return 0;\n}",
     "mistakes": [
       "In the C++: Smart Pointers and RAII example, identify each step before adapting it.",
       "For C++: Smart Pointers and RAII, check expected inputs, syntax, and edge cases before trusting the result.",
@@ -395,7 +395,7 @@
         "code": "template <typename T>\nT maxValue(T a, T b) { return a > b ? a : b; }"
       }
     ],
-    "tryCode": "template <typename T>\nT maxValue(T a, T b) { return a > b ? a : b; }",
+    "tryCode": "#include <iostream>\n\ntemplate <typename T>\nT maxValue(T a, T b) { return a > b ? a : b; }\n\nint main() {\n  std::cout << maxValue(3, 5) << '\\n';\n  return 0;\n}",
     "mistakes": [
       "In the C++: Templates example, identify each step before adapting it.",
       "For C++: Templates, check expected inputs, syntax, and edge cases before trusting the result.",
@@ -489,7 +489,7 @@
         "code": "std::thread t([] { /* work */ });\nt.join();"
       }
     ],
-    "tryCode": "std::thread t([] { /* work */ });\nt.join();",
+    "tryCode": "#include <iostream>\n#include <thread>\n\nint main() {\n  std::thread worker([] {});\n  worker.join();\n  std::cout << \"Worker completed\\n\";\n  return 0;\n}",
     "mistakes": [
       "In the C++: Concurrency example, identify each step before adapting it.",
       "For C++: Concurrency, check expected inputs, syntax, and edge cases before trusting the result.",
@@ -536,7 +536,7 @@
         "code": "try { work(); } catch (const std::exception& e) { std::cerr << e.what(); }"
       }
     ],
-    "tryCode": "try { work(); } catch (const std::exception& e) { std::cerr << e.what(); }",
+    "tryCode": "#include <iostream>\n#include <stdexcept>\n\nint main() {\n  try {\n    throw std::runtime_error(\"Example error\");\n  } catch (const std::exception& error) {\n    std::cerr << error.what() << '\\n';\n  }\n  return 0;\n}",
     "mistakes": [
       "In the C++: Error Handling example, identify each step before adapting it.",
       "For C++: Error Handling, check expected inputs, syntax, and edge cases before trusting the result.",
@@ -584,6 +584,8 @@
       }
     ],
     "tryCode": "cmake_minimum_required(VERSION 3.20)\nproject(App LANGUAGES CXX)",
+    "runMode": "source",
+    "runnerNote": "CMake build configuration needs a project build environment, so this snippet is shown as reference instead of compiled as C++.",
     "mistakes": [
       "In the C++: Modern C++ Modules and Build example, identify each step before adapting it.",
       "For C++: Modern C++ Modules and Build, check expected inputs, syntax, and edge cases before trusting the result.",
@@ -631,6 +633,8 @@
       }
     ],
     "tryCode": "-fsanitize=address,undefined -fno-omit-frame-pointer",
+    "runMode": "source",
+    "runnerNote": "Sanitizer options are compiler flags, not C++ source code, so this snippet is shown as reference instead of compiled.",
     "mistakes": [
       "In the C++: Testing and Debugging example, identify each step before adapting it.",
       "For C++: Testing and Debugging, check expected inputs, syntax, and edge cases before trusting the result.",

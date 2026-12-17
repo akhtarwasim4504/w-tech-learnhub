@@ -141,7 +141,10 @@
     if (status) status.textContent = 'Running online...';
     frame.srcdoc = pageDoc('<main style="font:14px system-ui;padding:18px;color:#dbeafe">The code is running in the online compiler...</main>');
     try {
-      const apiUrl = `${WTECH_API_BASE}/api/run-code`;
+      const apiBase = typeof WTECH_API_BASE === 'undefined'
+        ? (location.hostname === 'akhtarwasim4504.github.io' ? 'https://w-tech-learnhub.onrender.com' : '')
+        : WTECH_API_BASE;
+      const apiUrl = `${apiBase}/api/run-code`;
       const response = await fetch(apiUrl, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -151,9 +154,8 @@
       if (!response.ok) throw new Error(result.message || 'The code could not run.');
       const failed = result.status !== '0';
       const sections = [
-        ['Output', result.output],
-        ['Compiler Output', result.compilerOutput],
-        ['Standard Error', result.standardError]
+        ['Output', result.programOutput],
+        ['Compiler Output', result.compilerOutput]
       ].map(([title, value]) => value ? `<section><h3>${escapeHtml(title)}</h3><pre>${escapeHtml(value)}</pre></section>` : '').join('');
       frame.srcdoc = pageDoc(
         `<main class="${failed ? 'runner-failed' : ''}" style="padding:18px;font:14px/1.55 system-ui"><h2 style="color:${failed ? '#ff9a9a' : '#4ee3c0'}">${failed ? 'Run failed' : 'Run complete'}</h2><p>${escapeHtml(result.language)} · ${escapeHtml(result.compiler)}</p>${sections}</main>`
@@ -171,8 +173,16 @@
     const frame = options.frame;
     const status = options.status;
     if (!frame) return;
-    if (options.runMode === 'source') {
-      frame.srcdoc = pageDoc(`<main style="font:15px/1.5 system-ui;padding:16px"><h2>${escapeHtml(names[course] || course)} Reference Example</h2><p>${escapeHtml(options.runnerNote || 'This lesson is a reference example and is not executable.')}</p><pre style="white-space:pre-wrap;overflow-wrap:anywhere;background:#111827;color:#e5e7eb;padding:14px;border-radius:8px">${escapeHtml(code)}</pre></main>`);
+    frame.setAttribute('sandbox', 'allow-scripts');
+    const cmakeReference = course === 'cpp' && /^\s*cmake_minimum_required\s*\(/m.test(code);
+    const compilerFlagsReference = course === 'cpp' && /^\s*-fsanitize\b/m.test(code);
+    if (options.runMode === 'source' || cmakeReference || compilerFlagsReference) {
+      const defaultNote = cmakeReference
+        ? 'CMake build configuration needs a project build environment, so this snippet is shown as reference instead of compiled as C++.'
+        : compilerFlagsReference
+          ? 'Sanitizer options are compiler flags, not C++ source code, so this snippet is shown as reference instead of compiled.'
+          : 'This lesson is a reference example and is not executable.';
+      frame.srcdoc = pageDoc(`<main style="font:15px/1.5 system-ui;padding:16px"><h2>${escapeHtml(names[course] || course)} Reference Example</h2><p>${escapeHtml(options.runnerNote || defaultNote)}</p><pre style="white-space:pre-wrap;overflow-wrap:anywhere;background:#111827;color:#e5e7eb;padding:14px;border-radius:8px">${escapeHtml(code)}</pre></main>`);
       if (status) status.textContent = 'Reference example';
       return;
     }

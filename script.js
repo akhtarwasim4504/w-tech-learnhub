@@ -10,6 +10,35 @@ const WTECH_SCRIPT_BASE = new URL('.', document.currentScript?.src || location.h
 const WTECH_API_BASE = location.hostname === 'akhtarwasim4504.github.io'
   ? 'https://w-tech-learnhub.onrender.com' : '';
 
+window.WTechOpenOutput = function (srcdoc) {
+  const outputWindow = window.open('', '_blank');
+  if (!outputWindow) return false;
+  outputWindow.document.open();
+  outputWindow.document.write('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"></head><body style="margin:0"></body></html>');
+  outputWindow.document.close();
+  const frame = outputWindow.document.createElement('iframe');
+  frame.title = 'Code output';
+  frame.setAttribute('sandbox', 'allow-scripts');
+  frame.style.cssText = 'display:block;width:100%;height:100vh;border:0';
+  outputWindow.document.body.appendChild(frame);
+  frame.srcdoc = String(srcdoc || '');
+  return true;
+};
+
+document.addEventListener('click', event => {
+  const openButton = event.target.closest('#openOutputBtn');
+  if (!openButton) return;
+  event.preventDefault();
+  event.stopImmediatePropagation();
+  const courseId = document.documentElement.dataset.course ||
+    new URLSearchParams(location.search).get('id') || '';
+  if (courseId.toLowerCase() === 'excel') document.getElementById('runCodeBtn')?.click();
+  const outputFrame = document.getElementById('codeOutput');
+  if (outputFrame && !window.WTechOpenOutput(outputFrame.srcdoc)) {
+    alert('Please allow pop-ups in your browser.');
+  }
+}, true);
+
 const WTECH_COURSE_DATA_CACHE = new Map();
 if (!window.WTechCompiler) {
   const compilerScript = document.createElement('script');
@@ -1414,26 +1443,13 @@ if (document.documentElement.dataset.course === "html") {
       const code =
         codeEditor.value;
 
-      const newWindow =
-        window.open(
-          "",
-          "_blank"
-        );
-
-      if (!newWindow) {
+      if (!window.WTechOpenOutput(code)) {
 
         alert(
           "Please allow pop-ups in your browser."
         );
 
-        return;
       }
-
-      newWindow.document.open();
-
-      newWindow.document.write(code);
-
-      newWindow.document.close();
 
     }
 
@@ -3637,7 +3653,7 @@ if (document.documentElement.dataset.course === "advanced-web") {
             }
           });
         }
-        if ($('signOutBtn')) $('signOutBtn').addEventListener('click', () => { fetch(`${WTECH_API_BASE}/api/logout`, { method: 'POST', credentials: 'include' }).catch(() => { }); localStorage.removeItem(CURRENT_KEY); renderHeaderProfile(null); showTab('signin'); setNotice('You have signed out.', true); });
+        if ($('signOutBtn')) $('signOutBtn').addEventListener('click', () => { fetch(`${WTECH_API_BASE}/api/logout`, { method: 'POST', credentials: 'include' }).catch(() => {}); localStorage.removeItem(CURRENT_KEY); renderHeaderProfile(null); showTab('signin'); setNotice('You have signed out.', true); });
         const params = new URLSearchParams(window.location.search);
         if (params.get('mode') === 'register') showTab('register'); else showTab('signin');
         if (params.get('registered') === '1') setNotice('Registration completed. Please sign in with your new account.', true);
@@ -4236,19 +4252,14 @@ if (document.documentElement.dataset.course === "advanced-web") {
       const copy = event.target.closest('#copyEditorCode');
       const reset = event.target.closest('#resetEditorCode');
       const open = event.target.closest('#openOutputBtn');
-      if (!run && !copy && !reset && !(open && activeCourse() === 'excel')) return;
+      if (!run && !copy && !reset && !open) return;
       event.preventDefault(); event.stopPropagation(); event.stopImmediatePropagation();
       if (run) runCode();
       else if (copy) copyCode(copy);
       else if (reset) resetCode(reset);
       else if (open) {
-        runCode();
-        const workbookWindow = window.open('', '_blank');
-        if (workbookWindow) {
-          workbookWindow.document.open();
-          workbookWindow.document.write(output.srcdoc);
-          workbookWindow.document.close();
-        }
+        if (activeCourse() === 'excel') runCode();
+        window.WTechOpenOutput(output.srcdoc);
       }
     }, true);
     const titleNode = $('lessonTitle');

@@ -165,30 +165,39 @@
             }
         }
 
+        function previewLessonIfLocal(lesson) {
+            const language = String(course.language || course.id).toLowerCase();
+            if (lesson.runMode !== 'source' && window.WTechCompiler?.onlineCourses?.has(language)) {
+                $('codeOutput').srcdoc = '<!doctype html><html><body style="font:14px system-ui;padding:18px">Press Run to compile this lesson.</body></html>';
+                $('runStatus').textContent = 'Ready';
+                return;
+            }
+            runCode();
+        }
+
         let runFeedbackTimer;
-        $('runCodeBtn').addEventListener('click', () => {
+        $('runCodeBtn').addEventListener('click', async () => {
             const button = $('runCodeBtn');
             const status = $('runStatus');
+            const originalLabel = button.textContent;
             window.clearTimeout(runFeedbackTimer);
             button.disabled = true;
             button.textContent = '⏳ Running...';
             status.textContent = 'Running your code...';
-            runFeedbackTimer = window.setTimeout(() => {
-                try {
-                    runCode();
-                    button.textContent = '✓ Run complete';
-                    status.textContent = 'Run complete';
-                } catch (error) {
-                    console.error('[WTech] Could not run course code:', error);
-                    button.textContent = '⚠ Run failed';
-                    status.textContent = 'Run failed. Check the browser console.';
-                }
+            try {
+                await runCode();
+                if (status.textContent === 'Running your code...') status.textContent = 'Run complete';
+            } catch (error) {
+                console.error('[WTech] Could not run course code:', error);
+                status.textContent = 'Run failed. Check the browser console.';
+            } finally {
                 button.disabled = false;
+                button.textContent = status.textContent.includes('failed') ? '⚠ Run failed' : '✓ Run complete';
                 runFeedbackTimer = window.setTimeout(() => {
-                    button.textContent = '▶ Run';
+                    button.textContent = originalLabel;
                     if (status.textContent === 'Run complete') status.textContent = 'Ready';
                 }, 1200);
-            }, 1200);
+            }
         });
 
         function starterCodeFor(lesson) {
@@ -260,7 +269,7 @@
                     document.querySelectorAll('.topic-group .topic-submenu').forEach(item => item.style.display = item.parentElement.classList.contains('open') ? 'block' : 'none');
                 }
             });
-            runCode();
+            previewLessonIfLocal(lesson);
             history.replaceState(null, '', `?id=${encodeURIComponent(course.id)}&lesson=${encodeURIComponent(lesson.id)}`);
             scrollLessonToTop();
         }
@@ -290,7 +299,7 @@
             });
         });
         $('codeEditor').addEventListener('input', () => localStorage.setItem(draftKey(currentIndex), $('codeEditor').value));
-        $('resetEditorCode').addEventListener('click', () => { $('codeEditor').value = withoutDoctype(lessons[currentIndex].tryCode || starterCodeFor(lessons[currentIndex])); localStorage.removeItem(draftKey(currentIndex)); $('codeEditor').dispatchEvent(new Event('wtech:editor-content-change')); runCode(); });
+        $('resetEditorCode').addEventListener('click', () => { $('codeEditor').value = withoutDoctype(lessons[currentIndex].tryCode || starterCodeFor(lessons[currentIndex])); localStorage.removeItem(draftKey(currentIndex)); $('codeEditor').dispatchEvent(new Event('wtech:editor-content-change')); previewLessonIfLocal(lessons[currentIndex]); });
         $('copyEditorCode').addEventListener('click', async () => { try { await navigator.clipboard.writeText($('codeEditor').value); $('copyEditorCode').textContent = '✓ Copied!'; setTimeout(() => $('copyEditorCode').textContent = '📋 Copy', 1200); } catch { $('copyEditorCode').textContent = 'Select and copy'; } });
         $('openOutputBtn').addEventListener('click', () => { const win = window.open('', '_blank'); if (win) { win.document.write($('codeOutput').srcdoc); win.document.close(); } });
         $('previousLesson').addEventListener('click', () => loadLesson(currentIndex - 1));
