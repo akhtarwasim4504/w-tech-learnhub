@@ -1,50 +1,5 @@
 [
   {
-    "id": "html",
-    "title": "HTML",
-    "icon": "🌐",
-    "description": "Learn the structure of web pages from the beginning.",
-    "dataFile": "html.json",
-    "page": "courses/course.html?id=html",
-    "language": "html"
-  },
-  {
-    "id": "css",
-    "title": "CSS",
-    "icon": "🎨",
-    "description": "Style websites with layouts, colours and responsive design.",
-    "dataFile": "css.json",
-    "page": "courses/course.html?id=css",
-    "language": "css"
-  },
-  {
-    "id": "javascript",
-    "title": "JavaScript",
-    "icon": "⚙️",
-    "description": "Add interaction and behaviour to web pages.",
-    "dataFile": "javascript.json",
-    "page": "courses/course.html?id=javascript",
-    "language": "javascript"
-  },
-  {
-    "id": "python",
-    "title": "Python",
-    "icon": "🐍",
-    "description": "Practise beginner-friendly programming concepts.",
-    "dataFile": "python.json",
-    "page": "courses/course.html?id=python",
-    "language": "python"
-  },
-  {
-    "id": "java",
-    "title": "Java",
-    "icon": "☕",
-    "description": "Understand object-oriented programming.",
-    "dataFile": "java.json",
-    "page": "courses/course.html?id=java",
-    "language": "java"
-  },
-  {
     "id": "advanced-web",
     "title": "Advanced Web",
     "icon": "🧩",
@@ -53,60 +8,17 @@
     "page": "courses/course.html?id=advanced-web",
     "language": "html"
   },
+
   {
-    "id": "php",
-    "title": "PHP",
-    "icon": "🐘",
-    "description": "Learn server-side web programming basics.",
-    "dataFile": "php.json",
-    "page": "courses/course.html?id=php",
-    "language": "php"
+    "id": "android",
+    "title": "Android Development",
+    "icon": "🤖",
+    "description": "Learn to build Android applications step by step.",
+    "dataFile": "android.json",
+    "page": "courses/course.html?id=android",
+    "language": "kotlin"
   },
-  {
-    "id": "c",
-    "title": "C",
-    "icon": "💻",
-    "description": "Build programming foundations with C.",
-    "dataFile": "c.json",
-    "page": "courses/course.html?id=c",
-    "language": "c"
-  },
-  {
-    "id": "cpp",
-    "title": "C++",
-    "icon": "🔧",
-    "description": "Practise structured and object-oriented coding.",
-    "dataFile": "cpp.json",
-    "page": "courses/course.html?id=cpp",
-    "language": "cpp"
-  },
-  {
-    "id": "csharp",
-    "title": "C#",
-    "icon": "#️⃣",
-    "description": "Explore modern programming with C#.",
-    "dataFile": "csharp.json",
-    "page": "courses/course.html?id=csharp",
-    "language": "csharp"
-  },
-  {
-    "id": "excel",
-    "title": "Excel",
-    "icon": "📊",
-    "description": "Practise spreadsheets, formulas and analysis.",
-    "dataFile": "excel.json",
-    "page": "courses/course.html?id=excel",
-    "language": "excel"
-  },
-  {
-    "id": "django",
-    "title": "Django",
-    "icon": "🎯",
-    "description": "Create web apps with the Python framework.",
-    "dataFile": "django.json",
-    "page": "courses/course.html?id=django",
-    "language": "django"
-  },
+
   {
     "id": "backend",
     "title": "Backend Development",
@@ -116,15 +28,127 @@
     "page": "courses/course.html?id=backend",
     "language": "backend"
   },
-  {
-    "id": "android",
-    "title": "Android Development",
-    "icon": "🤖",
-    "description": "Learn to build Android applications step by step.",
-    "dataFile": "android.json",
-    "page": "courses/course.html?id=android",
-    "language": "kotlin"
-  }
 
+  {
+    "id": "c",
+    "title": "C",
+    "icon": "💻",
+    "description": "Build programming foundations with C.",
+    "dataFile": "c.json",
+    "page": "courses/course.html?id=c",
+    "language": "c"
+  },
+
+  {
+    "id": "cpp",
+    "title": "C++",
+    "icon": "🔧",
+    "description": "Practise structured and object-oriented coding.",
+    "dataFile": "cpp.json",
+    "page": "courses/course.html?id=cpp",
+    "language": "cpp"
+  },
+
+  {
+    "id": "csharp",
+    "title": "C#",
+    "icon": "#️⃣",
+    "description": "Explore modern programming with C#.",
+    "dataFile": "csharp.json",
+    "page": "courses/course.html?id=csharp",
+    "language": "csharp"
+  },
+
+  {
+    "id": "css",
+    "title": "CSS",
+    "icon": "🎨",
+    "description": "Style websites with layouts, colours and responsive design.",
+    "dataFile": "css.json",
+    "page": "courses/course.html?id=css",
+    "language": "css"
+  },
+
+  {
+    "id": "django",
+    "title": "Django",
+    "icon": "🎯",
+    "description": "Create web apps with the Python framework.",
+    "dataFile": "django.json",
+    "page": "courses/course.html?id=django",
+    "language": "django"
+  },
+
+  {
+    "id": "excel",
+    "title": "Excel",
+    "icon": "📊",
+    "description": "Practise spreadsheets, formulas and analysis.",
+    "dataFile": "excel.json",
+    "page": "courses/course.html?id=excel",
+    "language": "excel"
+  },
+
+
+  {
+    "id": "html",
+    "title": "HTML",
+    "icon": "🌐",
+    "description": "Learn the structure of web pages from the beginning.",
+    "dataFile": "html.json",
+    "page": "courses/course.html?id=html",
+    "language": "html"
+  },
+
+  {
+    "id": "java",
+    "title": "Java",
+    "icon": "☕",
+    "description": "Understand object-oriented programming.",
+    "dataFile": "java.json",
+    "page": "courses/course.html?id=java",
+    "language": "java"
+  },
+  
+  {
+    "id": "javascript",
+    "title": "JavaScript",
+    "icon": "⚙️",
+    "description": "Add interaction and behaviour to web pages.",
+    "dataFile": "javascript.json",
+    "page": "courses/course.html?id=javascript",
+    "language": "javascript"
+  },
+  
+  {
+    "id": "kotlin",
+    "title": "Kotlin Development",
+    "icon": "🅺",
+    "description": "Learn modern Kotlin programming from beginner to advanced level, including Android development.",
+    "dataFile": "kotlin.json",
+    "page": "courses/course.html?id=kotlin",
+    "language": "kotlin"
+  },
+  
+  {
+    "id": "php",
+    "title": "PHP",
+    "icon": "🐘",
+    "description": "Learn server-side web programming basics.",
+    "dataFile": "php.json",
+    "page": "courses/course.html?id=php",
+    "language": "php"
+  },
+  
+  {
+    "id": "python",
+    "title": "Python",
+    "icon": "🐍",
+    "description": "Practise beginner-friendly programming concepts.",
+    "dataFile": "python.json",
+    "page": "courses/course.html?id=python",
+    "language": "python"
+  }
+  
 ]
 
